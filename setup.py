@@ -29,7 +29,7 @@ setup(
         "importlib-resources<7.0; python_version == '3.7'",
         "importlib-resources; python_version >= '3.8'",
         "six",
-        "urllib3-future",
+        "urllib3>=1.26",
         "jwcrypto",
         "cryptography",
         "pgpy",
