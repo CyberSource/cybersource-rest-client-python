@@ -56,7 +56,7 @@ class Iccv1instructionsinstructionIdcredentialsPaymentOptions(object):
     def dpa_dynamic_data_ttl_minutes(self):
         """
         Gets the dpa_dynamic_data_ttl_minutes of this Iccv1instructionsinstructionIdcredentialsPaymentOptions.
-        Requested \"Time to Live\" (expiry period) of the Dynamic Data, specified in minutes.
+        (Optional) Requested \"Time to Live\" (expiry period) of the Dynamic Data, specified in minutes. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The dpa_dynamic_data_ttl_minutes of this Iccv1instructionsinstructionIdcredentialsPaymentOptions.
         :rtype: str
@@ -67,7 +67,7 @@ class Iccv1instructionsinstructionIdcredentialsPaymentOptions(object):
     def dpa_dynamic_data_ttl_minutes(self, dpa_dynamic_data_ttl_minutes):
         """
         Sets the dpa_dynamic_data_ttl_minutes of this Iccv1instructionsinstructionIdcredentialsPaymentOptions.
-        Requested \"Time to Live\" (expiry period) of the Dynamic Data, specified in minutes.
+        (Optional) Requested \"Time to Live\" (expiry period) of the Dynamic Data, specified in minutes. Ignored for purchase intents created with Credentials for instruction.
 
         :param dpa_dynamic_data_ttl_minutes: The dpa_dynamic_data_ttl_minutes of this Iccv1instructionsinstructionIdcredentialsPaymentOptions.
         :type: str
@@ -79,7 +79,7 @@ class Iccv1instructionsinstructionIdcredentialsPaymentOptions(object):
     def dynamic_data_type(self):
         """
         Gets the dynamic_data_type of this Iccv1instructionsinstructionIdcredentialsPaymentOptions.
-        Type of Dynamic Data required in the payload   Possible values:     - `TAVV`   - `DAVV`   - `NONE` 
+        (Optional) Type of Dynamic Data required in the payload   Possible values:     - `TAVV`   - `DAVV`   - `NONE`    For purchase intents created with Credentials for instruction, this field also accepts `CARD_APPLICATION_CRYPTOGRAM_SHORT_FORM` (equivalent to `TAVV`) and `DYNAMIC_CARD_SECURITY_CODE` (equivalent to `DAVV`). 
 
         :return: The dynamic_data_type of this Iccv1instructionsinstructionIdcredentialsPaymentOptions.
         :rtype: str
@@ -90,7 +90,7 @@ class Iccv1instructionsinstructionIdcredentialsPaymentOptions(object):
     def dynamic_data_type(self, dynamic_data_type):
         """
         Sets the dynamic_data_type of this Iccv1instructionsinstructionIdcredentialsPaymentOptions.
-        Type of Dynamic Data required in the payload   Possible values:     - `TAVV`   - `DAVV`   - `NONE` 
+        (Optional) Type of Dynamic Data required in the payload   Possible values:     - `TAVV`   - `DAVV`   - `NONE`    For purchase intents created with Credentials for instruction, this field also accepts `CARD_APPLICATION_CRYPTOGRAM_SHORT_FORM` (equivalent to `TAVV`) and `DYNAMIC_CARD_SECURITY_CODE` (equivalent to `DAVV`). 
 
         :param dynamic_data_type: The dynamic_data_type of this Iccv1instructionsinstructionIdcredentialsPaymentOptions.
         :type: str

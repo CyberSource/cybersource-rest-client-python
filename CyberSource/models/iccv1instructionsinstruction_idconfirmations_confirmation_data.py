@@ -31,6 +31,8 @@ class Iccv1instructionsinstructionIdconfirmationsConfirmationData(object):
     """
     swagger_types = {
         'client_reference_information': 'Iccv1instructionsinstructionIdcredentialsClientReferenceInformation',
+        'mandate_reference_data': 'list[Iccv1instructionsinstructionIdconfirmationsMandateReferenceData]',
+        'encrypted_purchase_data': 'str',
         'order_information': 'Iccv1instructionsinstructionIdconfirmationsOrderInformation',
         'merchant_information': 'Iccv1instructionsinstructionIdconfirmationsMerchantInformation',
         'processor_information': 'Iccv1instructionsinstructionIdconfirmationsProcessorInformation'
@@ -38,22 +40,30 @@ class Iccv1instructionsinstructionIdconfirmationsConfirmationData(object):
 
     attribute_map = {
         'client_reference_information': 'clientReferenceInformation',
+        'mandate_reference_data': 'mandateReferenceData',
+        'encrypted_purchase_data': 'encryptedPurchaseData',
         'order_information': 'orderInformation',
         'merchant_information': 'merchantInformation',
         'processor_information': 'processorInformation'
     }
 
-    def __init__(self, client_reference_information=None, order_information=None, merchant_information=None, processor_information=None):
+    def __init__(self, client_reference_information=None, mandate_reference_data=None, encrypted_purchase_data=None, order_information=None, merchant_information=None, processor_information=None):
         """
         Iccv1instructionsinstructionIdconfirmationsConfirmationData - a model defined in Swagger
         """
 
         self._client_reference_information = None
+        self._mandate_reference_data = None
+        self._encrypted_purchase_data = None
         self._order_information = None
         self._merchant_information = None
         self._processor_information = None
 
         self.client_reference_information = client_reference_information
+        if mandate_reference_data is not None:
+          self.mandate_reference_data = mandate_reference_data
+        if encrypted_purchase_data is not None:
+          self.encrypted_purchase_data = encrypted_purchase_data
         if order_information is not None:
           self.order_information = order_information
         if merchant_information is not None:
@@ -80,6 +90,52 @@ class Iccv1instructionsinstructionIdconfirmationsConfirmationData(object):
         """
 
         self._client_reference_information = client_reference_information
+
+    @property
+    def mandate_reference_data(self):
+        """
+        Gets the mandate_reference_data of this Iccv1instructionsinstructionIdconfirmationsConfirmationData.
+        (Conditional) Required with exactly one entry for purchase intents created with Credentials for instruction; optional for other purchase intents. 
+
+        :return: The mandate_reference_data of this Iccv1instructionsinstructionIdconfirmationsConfirmationData.
+        :rtype: list[Iccv1instructionsinstructionIdconfirmationsMandateReferenceData]
+        """
+        return self._mandate_reference_data
+
+    @mandate_reference_data.setter
+    def mandate_reference_data(self, mandate_reference_data):
+        """
+        Sets the mandate_reference_data of this Iccv1instructionsinstructionIdconfirmationsConfirmationData.
+        (Conditional) Required with exactly one entry for purchase intents created with Credentials for instruction; optional for other purchase intents. 
+
+        :param mandate_reference_data: The mandate_reference_data of this Iccv1instructionsinstructionIdconfirmationsConfirmationData.
+        :type: list[Iccv1instructionsinstructionIdconfirmationsMandateReferenceData]
+        """
+
+        self._mandate_reference_data = mandate_reference_data
+
+    @property
+    def encrypted_purchase_data(self):
+        """
+        Gets the encrypted_purchase_data of this Iccv1instructionsinstructionIdconfirmationsConfirmationData.
+        (Optional) For purchase intents created with Credentials for instruction only. Order and shipping data in JWE form; decrypted only in the event of a dispute. Optional even for the VIC V2 bundle API, where the instruction was created by /icc/v1/credentials-for-instruction; send it when you want the order and shipping details kept on record for dispute resolution.
+
+        :return: The encrypted_purchase_data of this Iccv1instructionsinstructionIdconfirmationsConfirmationData.
+        :rtype: str
+        """
+        return self._encrypted_purchase_data
+
+    @encrypted_purchase_data.setter
+    def encrypted_purchase_data(self, encrypted_purchase_data):
+        """
+        Sets the encrypted_purchase_data of this Iccv1instructionsinstructionIdconfirmationsConfirmationData.
+        (Optional) For purchase intents created with Credentials for instruction only. Order and shipping data in JWE form; decrypted only in the event of a dispute. Optional even for the VIC V2 bundle API, where the instruction was created by /icc/v1/credentials-for-instruction; send it when you want the order and shipping details kept on record for dispute resolution.
+
+        :param encrypted_purchase_data: The encrypted_purchase_data of this Iccv1instructionsinstructionIdconfirmationsConfirmationData.
+        :type: str
+        """
+
+        self._encrypted_purchase_data = encrypted_purchase_data
 
     @property
     def order_information(self):

@@ -97,7 +97,7 @@ class Iccv1instructionsinstructionIdcredentialsMerchantInformation(object):
     def merchant_name(self):
         """
         Gets the merchant_name of this Iccv1instructionsinstructionIdcredentialsMerchantInformation.
-        Merchant name. Required for the Network's system to facilitate authentication.
+        (Required) Merchant name. Required for the Network's system to facilitate authentication. Maximum length 40 characters. There is no separate merchantDescriptor.name field — provide the merchant name only here.
 
         :return: The merchant_name of this Iccv1instructionsinstructionIdcredentialsMerchantInformation.
         :rtype: str
@@ -108,7 +108,7 @@ class Iccv1instructionsinstructionIdcredentialsMerchantInformation(object):
     def merchant_name(self, merchant_name):
         """
         Sets the merchant_name of this Iccv1instructionsinstructionIdcredentialsMerchantInformation.
-        Merchant name. Required for the Network's system to facilitate authentication.
+        (Required) Merchant name. Required for the Network's system to facilitate authentication. Maximum length 40 characters. There is no separate merchantDescriptor.name field — provide the merchant name only here.
 
         :param merchant_name: The merchant_name of this Iccv1instructionsinstructionIdcredentialsMerchantInformation.
         :type: str
@@ -120,7 +120,7 @@ class Iccv1instructionsinstructionIdcredentialsMerchantInformation(object):
     def category_code(self):
         """
         Gets the category_code of this Iccv1instructionsinstructionIdcredentialsMerchantInformation.
-        (Conditional) Code associated with Merchant Category. Describes the merchant's type of business, product or service. If it is checked, it has to be valid value. Ex, \"5311\"
+        (Conditional) Code associated with Merchant Category. Describes the merchant's type of business, product or service. If it is checked, it has to be valid value. Ex, \"5311\"   Ignored for purchase intents created with Credentials for instruction. 
 
         :return: The category_code of this Iccv1instructionsinstructionIdcredentialsMerchantInformation.
         :rtype: str
@@ -131,7 +131,7 @@ class Iccv1instructionsinstructionIdcredentialsMerchantInformation(object):
     def category_code(self, category_code):
         """
         Sets the category_code of this Iccv1instructionsinstructionIdcredentialsMerchantInformation.
-        (Conditional) Code associated with Merchant Category. Describes the merchant's type of business, product or service. If it is checked, it has to be valid value. Ex, \"5311\"
+        (Conditional) Code associated with Merchant Category. Describes the merchant's type of business, product or service. If it is checked, it has to be valid value. Ex, \"5311\"   Ignored for purchase intents created with Credentials for instruction. 
 
         :param category_code: The category_code of this Iccv1instructionsinstructionIdcredentialsMerchantInformation.
         :type: str
@@ -187,7 +187,7 @@ class Iccv1instructionsinstructionIdcredentialsMerchantInformation(object):
     def language(self):
         """
         Gets the language of this Iccv1instructionsinstructionIdcredentialsMerchantInformation.
-        Merchant's preferred locale. For example:[\"en_US\",\"fr_CA\"] ISO language country pair. [ISO 639-1 Code] [ISO 3166-1 alpha-2 country code]
+        (Optional) Merchant's preferred locale. For example:[\"en_US\",\"fr_CA\"] ISO language country pair. [ISO 639-1 Code] [ISO 3166-1 alpha-2 country code]
 
         :return: The language of this Iccv1instructionsinstructionIdcredentialsMerchantInformation.
         :rtype: str
@@ -198,7 +198,7 @@ class Iccv1instructionsinstructionIdcredentialsMerchantInformation(object):
     def language(self, language):
         """
         Sets the language of this Iccv1instructionsinstructionIdcredentialsMerchantInformation.
-        Merchant's preferred locale. For example:[\"en_US\",\"fr_CA\"] ISO language country pair. [ISO 639-1 Code] [ISO 3166-1 alpha-2 country code]
+        (Optional) Merchant's preferred locale. For example:[\"en_US\",\"fr_CA\"] ISO language country pair. [ISO 639-1 Code] [ISO 3166-1 alpha-2 country code]
 
         :param language: The language of this Iccv1instructionsinstructionIdcredentialsMerchantInformation.
         :type: str

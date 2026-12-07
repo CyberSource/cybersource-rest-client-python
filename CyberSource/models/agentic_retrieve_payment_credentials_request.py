@@ -32,16 +32,18 @@ class AgenticRetrievePaymentCredentialsRequest(object):
     swagger_types = {
         'client_correlation_id': 'str',
         'payment_information': 'Iccv1tokensPaymentInformation',
-        'transaction_data': 'list[Iccv1instructionsinstructionIdcredentialsTransactionData]'
+        'transaction_data': 'list[Iccv1instructionsinstructionIdcredentialsTransactionData]',
+        'agent': 'Iccv1credentialsforinstructionAgent'
     }
 
     attribute_map = {
         'client_correlation_id': 'clientCorrelationId',
         'payment_information': 'paymentInformation',
-        'transaction_data': 'transactionData'
+        'transaction_data': 'transactionData',
+        'agent': 'agent'
     }
 
-    def __init__(self, client_correlation_id=None, payment_information=None, transaction_data=None):
+    def __init__(self, client_correlation_id=None, payment_information=None, transaction_data=None, agent=None):
         """
         AgenticRetrievePaymentCredentialsRequest - a model defined in Swagger
         """
@@ -49,16 +51,19 @@ class AgenticRetrievePaymentCredentialsRequest(object):
         self._client_correlation_id = None
         self._payment_information = None
         self._transaction_data = None
+        self._agent = None
 
         self.client_correlation_id = client_correlation_id
         self.payment_information = payment_information
         self.transaction_data = transaction_data
+        if agent is not None:
+          self.agent = agent
 
     @property
     def client_correlation_id(self):
         """
         Gets the client_correlation_id of this AgenticRetrievePaymentCredentialsRequest.
-        Client Correlation Id used during the tokenization or during FIDO assertion.
+        (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
 
         :return: The client_correlation_id of this AgenticRetrievePaymentCredentialsRequest.
         :rtype: str
@@ -69,7 +74,7 @@ class AgenticRetrievePaymentCredentialsRequest(object):
     def client_correlation_id(self, client_correlation_id):
         """
         Sets the client_correlation_id of this AgenticRetrievePaymentCredentialsRequest.
-        Client Correlation Id used during the tokenization or during FIDO assertion.
+        (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
 
         :param client_correlation_id: The client_correlation_id of this AgenticRetrievePaymentCredentialsRequest.
         :type: str
@@ -102,7 +107,7 @@ class AgenticRetrievePaymentCredentialsRequest(object):
     def transaction_data(self):
         """
         Gets the transaction_data of this AgenticRetrievePaymentCredentialsRequest.
-        List of transaction data.
+        (Required) List of transaction data.   For purchase intents created with Credentials for instruction, exactly one entry is accepted; sending more than one is rejected with HTTP 400. 
 
         :return: The transaction_data of this AgenticRetrievePaymentCredentialsRequest.
         :rtype: list[Iccv1instructionsinstructionIdcredentialsTransactionData]
@@ -113,13 +118,34 @@ class AgenticRetrievePaymentCredentialsRequest(object):
     def transaction_data(self, transaction_data):
         """
         Sets the transaction_data of this AgenticRetrievePaymentCredentialsRequest.
-        List of transaction data.
+        (Required) List of transaction data.   For purchase intents created with Credentials for instruction, exactly one entry is accepted; sending more than one is rejected with HTTP 400. 
 
         :param transaction_data: The transaction_data of this AgenticRetrievePaymentCredentialsRequest.
         :type: list[Iccv1instructionsinstructionIdcredentialsTransactionData]
         """
 
         self._transaction_data = transaction_data
+
+    @property
+    def agent(self):
+        """
+        Gets the agent of this AgenticRetrievePaymentCredentialsRequest.
+
+        :return: The agent of this AgenticRetrievePaymentCredentialsRequest.
+        :rtype: Iccv1credentialsforinstructionAgent
+        """
+        return self._agent
+
+    @agent.setter
+    def agent(self, agent):
+        """
+        Sets the agent of this AgenticRetrievePaymentCredentialsRequest.
+
+        :param agent: The agent of this AgenticRetrievePaymentCredentialsRequest.
+        :type: Iccv1credentialsforinstructionAgent
+        """
+
+        self._agent = agent
 
     def to_dict(self):
         """

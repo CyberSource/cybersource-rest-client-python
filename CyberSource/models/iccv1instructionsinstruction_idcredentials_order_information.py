@@ -32,7 +32,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformation(object):
     swagger_types = {
         'amount_detail': 'IccAmountDetail',
         'ship_to': 'Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo',
-        'line_items': 'list[Iccv1instructionsinstructionIdcredentialsOrderInformationLineItems]',
+        'line_items': 'list[Iccv1instructionsinstructionIdcredentialsTransactionDataOrderInformationLineItems]',
         'delivery_method': 'str'
     }
 
@@ -107,9 +107,10 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformation(object):
     def line_items(self):
         """
         Gets the line_items of this Iccv1instructionsinstructionIdcredentialsOrderInformation.
+        (Optional) Ignored for purchase intents created with Credentials for instruction.
 
         :return: The line_items of this Iccv1instructionsinstructionIdcredentialsOrderInformation.
-        :rtype: list[Iccv1instructionsinstructionIdcredentialsOrderInformationLineItems]
+        :rtype: list[Iccv1instructionsinstructionIdcredentialsTransactionDataOrderInformationLineItems]
         """
         return self._line_items
 
@@ -117,9 +118,10 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformation(object):
     def line_items(self, line_items):
         """
         Sets the line_items of this Iccv1instructionsinstructionIdcredentialsOrderInformation.
+        (Optional) Ignored for purchase intents created with Credentials for instruction.
 
         :param line_items: The line_items of this Iccv1instructionsinstructionIdcredentialsOrderInformation.
-        :type: list[Iccv1instructionsinstructionIdcredentialsOrderInformationLineItems]
+        :type: list[Iccv1instructionsinstructionIdcredentialsTransactionDataOrderInformationLineItems]
         """
 
         self._line_items = line_items

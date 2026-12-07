@@ -30,22 +30,27 @@ class Ucv1sessionsDataPaymentInformation(object):
                             and the value is json key in definition.
     """
     swagger_types = {
-        'card': 'Ucv1sessionsDataPaymentInformationCard'
+        'card': 'Ucv1sessionsDataPaymentInformationCard',
+        'e_wallet': 'Upv1capturecontextsDataPaymentInformationEWallet'
     }
 
     attribute_map = {
-        'card': 'card'
+        'card': 'card',
+        'e_wallet': 'eWallet'
     }
 
-    def __init__(self, card=None):
+    def __init__(self, card=None, e_wallet=None):
         """
         Ucv1sessionsDataPaymentInformation - a model defined in Swagger
         """
 
         self._card = None
+        self._e_wallet = None
 
         if card is not None:
           self.card = card
+        if e_wallet is not None:
+          self.e_wallet = e_wallet
 
     @property
     def card(self):
@@ -67,6 +72,27 @@ class Ucv1sessionsDataPaymentInformation(object):
         """
 
         self._card = card
+
+    @property
+    def e_wallet(self):
+        """
+        Gets the e_wallet of this Ucv1sessionsDataPaymentInformation.
+
+        :return: The e_wallet of this Ucv1sessionsDataPaymentInformation.
+        :rtype: Upv1capturecontextsDataPaymentInformationEWallet
+        """
+        return self._e_wallet
+
+    @e_wallet.setter
+    def e_wallet(self, e_wallet):
+        """
+        Sets the e_wallet of this Ucv1sessionsDataPaymentInformation.
+
+        :param e_wallet: The e_wallet of this Ucv1sessionsDataPaymentInformation.
+        :type: Upv1capturecontextsDataPaymentInformationEWallet
+        """
+
+        self._e_wallet = e_wallet
 
     def to_dict(self):
         """

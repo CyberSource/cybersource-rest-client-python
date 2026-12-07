@@ -41,7 +41,10 @@ class Ucv1sessionsDataOrderInformationAmountDetails(object):
         'sub_total_amount': 'str',
         'service_fee_amount': 'str',
         'tax_amount': 'str',
-        'tax_details': 'list[Ucv1sessionsDataOrderInformationAmountDetailsTaxDetails]'
+        'tax_details': 'list[Ucv1sessionsDataOrderInformationAmountDetailsTaxDetails]',
+        'insurance_amount': 'str',
+        'exchange_rate': 'str',
+        'exchange_rate_time_stamp': 'str'
     }
 
     attribute_map = {
@@ -56,10 +59,13 @@ class Ucv1sessionsDataOrderInformationAmountDetails(object):
         'sub_total_amount': 'subTotalAmount',
         'service_fee_amount': 'serviceFeeAmount',
         'tax_amount': 'taxAmount',
-        'tax_details': 'taxDetails'
+        'tax_details': 'taxDetails',
+        'insurance_amount': 'insuranceAmount',
+        'exchange_rate': 'exchangeRate',
+        'exchange_rate_time_stamp': 'exchangeRateTimeStamp'
     }
 
-    def __init__(self, total_amount=None, freight_amount=None, duty_amount=None, discount_amount=None, tax_applied_after_discount=None, tax_applied_level=None, currency=None, surcharge=None, sub_total_amount=None, service_fee_amount=None, tax_amount=None, tax_details=None):
+    def __init__(self, total_amount=None, freight_amount=None, duty_amount=None, discount_amount=None, tax_applied_after_discount=None, tax_applied_level=None, currency=None, surcharge=None, sub_total_amount=None, service_fee_amount=None, tax_amount=None, tax_details=None, insurance_amount=None, exchange_rate=None, exchange_rate_time_stamp=None):
         """
         Ucv1sessionsDataOrderInformationAmountDetails - a model defined in Swagger
         """
@@ -76,6 +82,9 @@ class Ucv1sessionsDataOrderInformationAmountDetails(object):
         self._service_fee_amount = None
         self._tax_amount = None
         self._tax_details = None
+        self._insurance_amount = None
+        self._exchange_rate = None
+        self._exchange_rate_time_stamp = None
 
         if total_amount is not None:
           self.total_amount = total_amount
@@ -101,6 +110,12 @@ class Ucv1sessionsDataOrderInformationAmountDetails(object):
           self.tax_amount = tax_amount
         if tax_details is not None:
           self.tax_details = tax_details
+        if insurance_amount is not None:
+          self.insurance_amount = insurance_amount
+        if exchange_rate is not None:
+          self.exchange_rate = exchange_rate
+        if exchange_rate_time_stamp is not None:
+          self.exchange_rate_time_stamp = exchange_rate_time_stamp
 
     @property
     def total_amount(self):
@@ -373,6 +388,75 @@ class Ucv1sessionsDataOrderInformationAmountDetails(object):
         """
 
         self._tax_details = tax_details
+
+    @property
+    def insurance_amount(self):
+        """
+        Gets the insurance_amount of this Ucv1sessionsDataOrderInformationAmountDetails.
+        Amount being charged for the insurance fee.<br><br>  Optional field. 
+
+        :return: The insurance_amount of this Ucv1sessionsDataOrderInformationAmountDetails.
+        :rtype: str
+        """
+        return self._insurance_amount
+
+    @insurance_amount.setter
+    def insurance_amount(self, insurance_amount):
+        """
+        Sets the insurance_amount of this Ucv1sessionsDataOrderInformationAmountDetails.
+        Amount being charged for the insurance fee.<br><br>  Optional field. 
+
+        :param insurance_amount: The insurance_amount of this Ucv1sessionsDataOrderInformationAmountDetails.
+        :type: str
+        """
+
+        self._insurance_amount = insurance_amount
+
+    @property
+    def exchange_rate(self):
+        """
+        Gets the exchange_rate of this Ucv1sessionsDataOrderInformationAmountDetails.
+        Exchange rate returned by the DCC service. Includes a decimal point and a maximum of 4 decimal places.<br><br>  Optional field. 
+
+        :return: The exchange_rate of this Ucv1sessionsDataOrderInformationAmountDetails.
+        :rtype: str
+        """
+        return self._exchange_rate
+
+    @exchange_rate.setter
+    def exchange_rate(self, exchange_rate):
+        """
+        Sets the exchange_rate of this Ucv1sessionsDataOrderInformationAmountDetails.
+        Exchange rate returned by the DCC service. Includes a decimal point and a maximum of 4 decimal places.<br><br>  Optional field. 
+
+        :param exchange_rate: The exchange_rate of this Ucv1sessionsDataOrderInformationAmountDetails.
+        :type: str
+        """
+
+        self._exchange_rate = exchange_rate
+
+    @property
+    def exchange_rate_time_stamp(self):
+        """
+        Gets the exchange_rate_time_stamp of this Ucv1sessionsDataOrderInformationAmountDetails.
+        Time stamp for the exchange rate. This value is returned by the DCC service.<br><br>  Format: `YYYYMMDD~HH:MM` where ~ denotes a space.<br><br>  Optional field. 
+
+        :return: The exchange_rate_time_stamp of this Ucv1sessionsDataOrderInformationAmountDetails.
+        :rtype: str
+        """
+        return self._exchange_rate_time_stamp
+
+    @exchange_rate_time_stamp.setter
+    def exchange_rate_time_stamp(self, exchange_rate_time_stamp):
+        """
+        Sets the exchange_rate_time_stamp of this Ucv1sessionsDataOrderInformationAmountDetails.
+        Time stamp for the exchange rate. This value is returned by the DCC service.<br><br>  Format: `YYYYMMDD~HH:MM` where ~ denotes a space.<br><br>  Optional field. 
+
+        :param exchange_rate_time_stamp: The exchange_rate_time_stamp of this Ucv1sessionsDataOrderInformationAmountDetails.
+        :type: str
+        """
+
+        self._exchange_rate_time_stamp = exchange_rate_time_stamp
 
     def to_dict(self):
         """

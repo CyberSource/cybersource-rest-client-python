@@ -31,26 +31,31 @@ class Ptsv2creditsProcessingInformationRefundOptions(object):
     """
     swagger_types = {
         'reason': 'str',
-        'reconciliation_id_alternate': 'str'
+        'reconciliation_id_alternate': 'str',
+        'skip_fast_refund': 'bool'
     }
 
     attribute_map = {
         'reason': 'reason',
-        'reconciliation_id_alternate': 'reconciliationIdAlternate'
+        'reconciliation_id_alternate': 'reconciliationIdAlternate',
+        'skip_fast_refund': 'skipFastRefund'
     }
 
-    def __init__(self, reason=None, reconciliation_id_alternate=None):
+    def __init__(self, reason=None, reconciliation_id_alternate=None, skip_fast_refund=None):
         """
         Ptsv2creditsProcessingInformationRefundOptions - a model defined in Swagger
         """
 
         self._reason = None
         self._reconciliation_id_alternate = None
+        self._skip_fast_refund = None
 
         if reason is not None:
           self.reason = reason
         if reconciliation_id_alternate is not None:
           self.reconciliation_id_alternate = reconciliation_id_alternate
+        if skip_fast_refund is not None:
+          self.skip_fast_refund = skip_fast_refund
 
     @property
     def reason(self):
@@ -97,6 +102,29 @@ class Ptsv2creditsProcessingInformationRefundOptions(object):
         """
 
         self._reconciliation_id_alternate = reconciliation_id_alternate
+
+    @property
+    def skip_fast_refund(self):
+        """
+        Gets the skip_fast_refund of this Ptsv2creditsProcessingInformationRefundOptions.
+        Indicates whether to skip fast refund processing for this credit request.  Applicable to follow-on refunds for merchants in India that use VPC processors.  Possible values: - `true`: Process the refund as a standard batch file refund. - `false`: Process the refund as a fast refund. 
+
+        :return: The skip_fast_refund of this Ptsv2creditsProcessingInformationRefundOptions.
+        :rtype: bool
+        """
+        return self._skip_fast_refund
+
+    @skip_fast_refund.setter
+    def skip_fast_refund(self, skip_fast_refund):
+        """
+        Sets the skip_fast_refund of this Ptsv2creditsProcessingInformationRefundOptions.
+        Indicates whether to skip fast refund processing for this credit request.  Applicable to follow-on refunds for merchants in India that use VPC processors.  Possible values: - `true`: Process the refund as a standard batch file refund. - `false`: Process the refund as a fast refund. 
+
+        :param skip_fast_refund: The skip_fast_refund of this Ptsv2creditsProcessingInformationRefundOptions.
+        :type: bool
+        """
+
+        self._skip_fast_refund = skip_fast_refund
 
     def to_dict(self):
         """

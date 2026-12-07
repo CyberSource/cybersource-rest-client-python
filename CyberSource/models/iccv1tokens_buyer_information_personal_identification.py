@@ -61,7 +61,7 @@ class Iccv1tokensBuyerInformationPersonalIdentification(object):
     def type(self):
         """
         Gets the type of this Iccv1tokensBuyerInformationPersonalIdentification.
-        The type of the identification
+        (Optional) The type of the identification
 
         :return: The type of this Iccv1tokensBuyerInformationPersonalIdentification.
         :rtype: str
@@ -72,7 +72,7 @@ class Iccv1tokensBuyerInformationPersonalIdentification(object):
     def type(self, type):
         """
         Sets the type of this Iccv1tokensBuyerInformationPersonalIdentification.
-        The type of the identification
+        (Optional) The type of the identification
 
         :param type: The type of this Iccv1tokensBuyerInformationPersonalIdentification.
         :type: str
@@ -84,7 +84,7 @@ class Iccv1tokensBuyerInformationPersonalIdentification(object):
     def id(self):
         """
         Gets the id of this Iccv1tokensBuyerInformationPersonalIdentification.
-        The value of the identification type
+        (Optional) The value of the identification type
 
         :return: The id of this Iccv1tokensBuyerInformationPersonalIdentification.
         :rtype: str
@@ -95,7 +95,7 @@ class Iccv1tokensBuyerInformationPersonalIdentification(object):
     def id(self, id):
         """
         Sets the id of this Iccv1tokensBuyerInformationPersonalIdentification.
-        The value of the identification type
+        (Optional) The value of the identification type
 
         :param id: The id of this Iccv1tokensBuyerInformationPersonalIdentification.
         :type: str
@@ -107,7 +107,7 @@ class Iccv1tokensBuyerInformationPersonalIdentification(object):
     def issued_by(self):
         """
         Gets the issued_by of this Iccv1tokensBuyerInformationPersonalIdentification.
-        The government agency that issued the driver's license or passport.  If `**type** = DRIVER_LICENSE`, this is the State or province where the customer's driver's license was issued.  If `**type** = PASSPORT`, this is the Issuing country for the cardholder's passport. 
+        (Optional) The government agency that issued the driver's license or passport.  If `**type** = DRIVER_LICENSE`, this is the State or province where the customer's driver's license was issued.  If `**type** = PASSPORT`, this is the Issuing country for the cardholder's passport. 
 
         :return: The issued_by of this Iccv1tokensBuyerInformationPersonalIdentification.
         :rtype: str
@@ -118,7 +118,7 @@ class Iccv1tokensBuyerInformationPersonalIdentification(object):
     def issued_by(self, issued_by):
         """
         Sets the issued_by of this Iccv1tokensBuyerInformationPersonalIdentification.
-        The government agency that issued the driver's license or passport.  If `**type** = DRIVER_LICENSE`, this is the State or province where the customer's driver's license was issued.  If `**type** = PASSPORT`, this is the Issuing country for the cardholder's passport. 
+        (Optional) The government agency that issued the driver's license or passport.  If `**type** = DRIVER_LICENSE`, this is the State or province where the customer's driver's license was issued.  If `**type** = PASSPORT`, this is the Issuing country for the cardholder's passport. 
 
         :param issued_by: The issued_by of this Iccv1tokensBuyerInformationPersonalIdentification.
         :type: str

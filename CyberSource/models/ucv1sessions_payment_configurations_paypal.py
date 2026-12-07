@@ -32,16 +32,20 @@ class Ucv1sessionsPaymentConfigurationsPAYPAL(object):
     swagger_types = {
         'vaulting_enabled': 'bool',
         'tokenized_payment_method': 'Ucv1sessionsPaymentConfigurationsPAYPALTokenizedPaymentMethod',
-        'industry_type': 'str'
+        'industry_type': 'str',
+        'sender_information': 'Ucv1sessionsPaymentConfigurationsPAYPALSenderInformation',
+        'merchant_information': 'Ucv1sessionsPaymentConfigurationsPAYPALMerchantInformation'
     }
 
     attribute_map = {
         'vaulting_enabled': 'vaultingEnabled',
         'tokenized_payment_method': 'tokenizedPaymentMethod',
-        'industry_type': 'industryType'
+        'industry_type': 'industryType',
+        'sender_information': 'senderInformation',
+        'merchant_information': 'merchantInformation'
     }
 
-    def __init__(self, vaulting_enabled=None, tokenized_payment_method=None, industry_type=None):
+    def __init__(self, vaulting_enabled=None, tokenized_payment_method=None, industry_type=None, sender_information=None, merchant_information=None):
         """
         Ucv1sessionsPaymentConfigurationsPAYPAL - a model defined in Swagger
         """
@@ -49,6 +53,8 @@ class Ucv1sessionsPaymentConfigurationsPAYPAL(object):
         self._vaulting_enabled = None
         self._tokenized_payment_method = None
         self._industry_type = None
+        self._sender_information = None
+        self._merchant_information = None
 
         if vaulting_enabled is not None:
           self.vaulting_enabled = vaulting_enabled
@@ -56,6 +62,10 @@ class Ucv1sessionsPaymentConfigurationsPAYPAL(object):
           self.tokenized_payment_method = tokenized_payment_method
         if industry_type is not None:
           self.industry_type = industry_type
+        if sender_information is not None:
+          self.sender_information = sender_information
+        if merchant_information is not None:
+          self.merchant_information = merchant_information
 
     @property
     def vaulting_enabled(self):
@@ -123,6 +133,48 @@ class Ucv1sessionsPaymentConfigurationsPAYPAL(object):
         """
 
         self._industry_type = industry_type
+
+    @property
+    def sender_information(self):
+        """
+        Gets the sender_information of this Ucv1sessionsPaymentConfigurationsPAYPAL.
+
+        :return: The sender_information of this Ucv1sessionsPaymentConfigurationsPAYPAL.
+        :rtype: Ucv1sessionsPaymentConfigurationsPAYPALSenderInformation
+        """
+        return self._sender_information
+
+    @sender_information.setter
+    def sender_information(self, sender_information):
+        """
+        Sets the sender_information of this Ucv1sessionsPaymentConfigurationsPAYPAL.
+
+        :param sender_information: The sender_information of this Ucv1sessionsPaymentConfigurationsPAYPAL.
+        :type: Ucv1sessionsPaymentConfigurationsPAYPALSenderInformation
+        """
+
+        self._sender_information = sender_information
+
+    @property
+    def merchant_information(self):
+        """
+        Gets the merchant_information of this Ucv1sessionsPaymentConfigurationsPAYPAL.
+
+        :return: The merchant_information of this Ucv1sessionsPaymentConfigurationsPAYPAL.
+        :rtype: Ucv1sessionsPaymentConfigurationsPAYPALMerchantInformation
+        """
+        return self._merchant_information
+
+    @merchant_information.setter
+    def merchant_information(self, merchant_information):
+        """
+        Sets the merchant_information of this Ucv1sessionsPaymentConfigurationsPAYPAL.
+
+        :param merchant_information: The merchant_information of this Ucv1sessionsPaymentConfigurationsPAYPAL.
+        :type: Ucv1sessionsPaymentConfigurationsPAYPALMerchantInformation
+        """
+
+        self._merchant_information = merchant_information
 
     def to_dict(self):
         """

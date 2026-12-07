@@ -66,7 +66,7 @@ class Iccv1tokensConsentData(object):
     def id(self):
         """
         Gets the id of this Iccv1tokensConsentData.
-        Unique identifier for the consent.
+        (Required) Unique identifier for the consent.
 
         :return: The id of this Iccv1tokensConsentData.
         :rtype: str
@@ -77,7 +77,7 @@ class Iccv1tokensConsentData(object):
     def id(self, id):
         """
         Sets the id of this Iccv1tokensConsentData.
-        Unique identifier for the consent.
+        (Required) Unique identifier for the consent.
 
         :param id: The id of this Iccv1tokensConsentData.
         :type: str
@@ -89,7 +89,7 @@ class Iccv1tokensConsentData(object):
     def type(self):
         """
         Gets the type of this Iccv1tokensConsentData.
-        Type of the consent.   Possible value:     - `PERSONALIZATION` 
+        (Required) Type of the consent.   Possible value:     - `PERSONALIZATION` 
 
         :return: The type of this Iccv1tokensConsentData.
         :rtype: str
@@ -100,7 +100,7 @@ class Iccv1tokensConsentData(object):
     def type(self, type):
         """
         Sets the type of this Iccv1tokensConsentData.
-        Type of the consent.   Possible value:     - `PERSONALIZATION` 
+        (Required) Type of the consent.   Possible value:     - `PERSONALIZATION` 
 
         :param type: The type of this Iccv1tokensConsentData.
         :type: str
@@ -112,7 +112,7 @@ class Iccv1tokensConsentData(object):
     def source(self):
         """
         Gets the source of this Iccv1tokensConsentData.
-        Source of the consent.
+        (Required) Source of the consent.
 
         :return: The source of this Iccv1tokensConsentData.
         :rtype: str
@@ -123,7 +123,7 @@ class Iccv1tokensConsentData(object):
     def source(self, source):
         """
         Sets the source of this Iccv1tokensConsentData.
-        Source of the consent.
+        (Required) Source of the consent.
 
         :param source: The source of this Iccv1tokensConsentData.
         :type: str
@@ -135,7 +135,7 @@ class Iccv1tokensConsentData(object):
     def accepted_time(self):
         """
         Gets the accepted_time of this Iccv1tokensConsentData.
-        Date and time when the consent was accepted by the consumer. UTC time in Unix epoch format.
+        (Required) Date and time when the consent was accepted by the consumer. UTC time in Unix epoch format.
 
         :return: The accepted_time of this Iccv1tokensConsentData.
         :rtype: str
@@ -146,7 +146,7 @@ class Iccv1tokensConsentData(object):
     def accepted_time(self, accepted_time):
         """
         Sets the accepted_time of this Iccv1tokensConsentData.
-        Date and time when the consent was accepted by the consumer. UTC time in Unix epoch format.
+        (Required) Date and time when the consent was accepted by the consumer. UTC time in Unix epoch format.
 
         :param accepted_time: The accepted_time of this Iccv1tokensConsentData.
         :type: str
@@ -158,7 +158,7 @@ class Iccv1tokensConsentData(object):
     def effective_until(self):
         """
         Gets the effective_until of this Iccv1tokensConsentData.
-        Date and time until which the consent remains effective. UTC time in Unix epoch format.
+        (Required) Date and time until which the consent remains effective. UTC time in Unix epoch format.
 
         :return: The effective_until of this Iccv1tokensConsentData.
         :rtype: str
@@ -169,7 +169,7 @@ class Iccv1tokensConsentData(object):
     def effective_until(self, effective_until):
         """
         Sets the effective_until of this Iccv1tokensConsentData.
-        Date and time until which the consent remains effective. UTC time in Unix epoch format.
+        (Required) Date and time until which the consent remains effective. UTC time in Unix epoch format.
 
         :param effective_until: The effective_until of this Iccv1tokensConsentData.
         :type: str

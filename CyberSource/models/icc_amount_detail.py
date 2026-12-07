@@ -74,7 +74,7 @@ class IccAmountDetail(object):
     def total_amount(self):
         """
         Gets the total_amount of this IccAmountDetail.
-        The final amount that the customer needs to pay or paid.
+        (Required) The final amount that the customer needs to pay or paid.
 
         :return: The total_amount of this IccAmountDetail.
         :rtype: str
@@ -85,7 +85,7 @@ class IccAmountDetail(object):
     def total_amount(self, total_amount):
         """
         Sets the total_amount of this IccAmountDetail.
-        The final amount that the customer needs to pay or paid.
+        (Required) The final amount that the customer needs to pay or paid.
 
         :param total_amount: The total_amount of this IccAmountDetail.
         :type: str
@@ -120,7 +120,7 @@ class IccAmountDetail(object):
     def sub_total_amount(self):
         """
         Gets the sub_total_amount of this IccAmountDetail.
-        The total transaction amount before any taxes or discounts are applied.
+        (Optional) The total transaction amount before any taxes or discounts are applied.
 
         :return: The sub_total_amount of this IccAmountDetail.
         :rtype: str
@@ -131,7 +131,7 @@ class IccAmountDetail(object):
     def sub_total_amount(self, sub_total_amount):
         """
         Sets the sub_total_amount of this IccAmountDetail.
-        The total transaction amount before any taxes or discounts are applied.
+        (Optional) The total transaction amount before any taxes or discounts are applied.
 
         :param sub_total_amount: The sub_total_amount of this IccAmountDetail.
         :type: str
@@ -143,7 +143,7 @@ class IccAmountDetail(object):
     def discount_amount(self):
         """
         Gets the discount_amount of this IccAmountDetail.
-        The total discount amount applied to the transaction.
+        (Optional) The total discount amount applied to the transaction.
 
         :return: The discount_amount of this IccAmountDetail.
         :rtype: str
@@ -154,7 +154,7 @@ class IccAmountDetail(object):
     def discount_amount(self, discount_amount):
         """
         Sets the discount_amount of this IccAmountDetail.
-        The total discount amount applied to the transaction.
+        (Optional) The total discount amount applied to the transaction.
 
         :param discount_amount: The discount_amount of this IccAmountDetail.
         :type: str
@@ -166,7 +166,7 @@ class IccAmountDetail(object):
     def shipping_amount(self):
         """
         Gets the shipping_amount of this IccAmountDetail.
-        The total shipping and handling cost(amount) applied to the transaction.
+        (Optional) The total shipping and handling cost(amount) applied to the transaction.
 
         :return: The shipping_amount of this IccAmountDetail.
         :rtype: str
@@ -177,7 +177,7 @@ class IccAmountDetail(object):
     def shipping_amount(self, shipping_amount):
         """
         Sets the shipping_amount of this IccAmountDetail.
-        The total shipping and handling cost(amount) applied to the transaction.
+        (Optional) The total shipping and handling cost(amount) applied to the transaction.
 
         :param shipping_amount: The shipping_amount of this IccAmountDetail.
         :type: str
@@ -189,7 +189,7 @@ class IccAmountDetail(object):
     def handling_amount(self):
         """
         Gets the handling_amount of this IccAmountDetail.
-        The total shipping and handling cost(amount) applied to the transaction.
+        (Optional) The total shipping and handling cost(amount) applied to the transaction.
 
         :return: The handling_amount of this IccAmountDetail.
         :rtype: str
@@ -200,7 +200,7 @@ class IccAmountDetail(object):
     def handling_amount(self, handling_amount):
         """
         Sets the handling_amount of this IccAmountDetail.
-        The total shipping and handling cost(amount) applied to the transaction.
+        (Optional) The total shipping and handling cost(amount) applied to the transaction.
 
         :param handling_amount: The handling_amount of this IccAmountDetail.
         :type: str

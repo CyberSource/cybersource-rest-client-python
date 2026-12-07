@@ -79,8 +79,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
           self.order_date = order_date
         if expected_delivery_date is not None:
           self.expected_delivery_date = expected_delivery_date
-        if amount_detail is not None:
-          self.amount_detail = amount_detail
+        self.amount_detail = amount_detail
         if ship_to is not None:
           self.ship_to = ship_to
         if shipping_details is not None:
@@ -96,7 +95,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
     def order_id(self):
         """
         Gets the order_id of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
-        Unique identifier for the order
+        (Optional) Unique identifier for the order. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The order_id of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
         :rtype: str
@@ -107,7 +106,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
     def order_id(self, order_id):
         """
         Sets the order_id of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
-        Unique identifier for the order
+        (Optional) Unique identifier for the order. Ignored for purchase intents created with Credentials for instruction.
 
         :param order_id: The order_id of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
         :type: str
@@ -119,7 +118,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
     def order_status(self):
         """
         Gets the order_status of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
-        Status of the order
+        (Optional) Status of the order. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The order_status of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
         :rtype: str
@@ -130,7 +129,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
     def order_status(self, order_status):
         """
         Sets the order_status of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
-        Status of the order
+        (Optional) Status of the order. Ignored for purchase intents created with Credentials for instruction.
 
         :param order_status: The order_status of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
         :type: str
@@ -142,7 +141,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
     def order_date(self):
         """
         Gets the order_date of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
-        Order date (UTC time in Epoch format)
+        (Optional) Order date (UTC time in Epoch format). Ignored for purchase intents created with Credentials for instruction.
 
         :return: The order_date of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
         :rtype: str
@@ -153,7 +152,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
     def order_date(self, order_date):
         """
         Sets the order_date of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
-        Order date (UTC time in Epoch format)
+        (Optional) Order date (UTC time in Epoch format). Ignored for purchase intents created with Credentials for instruction.
 
         :param order_date: The order_date of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
         :type: str
@@ -165,7 +164,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
     def expected_delivery_date(self):
         """
         Gets the expected_delivery_date of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
-        Expected delivery date for the order (UTC time in Epoch format)
+        (Optional) Expected delivery date for the order (UTC time in Epoch format). Ignored for purchase intents created with Credentials for instruction.
 
         :return: The expected_delivery_date of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
         :rtype: str
@@ -176,7 +175,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
     def expected_delivery_date(self, expected_delivery_date):
         """
         Sets the expected_delivery_date of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
-        Expected delivery date for the order (UTC time in Epoch format)
+        (Optional) Expected delivery date for the order (UTC time in Epoch format). Ignored for purchase intents created with Credentials for instruction.
 
         :param expected_delivery_date: The expected_delivery_date of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
         :type: str
@@ -251,7 +250,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
     def tracking_id(self):
         """
         Gets the tracking_id of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
-        Tracking ID for the shipment
+        (Optional) Tracking ID for the shipment. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The tracking_id of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
         :rtype: str
@@ -262,7 +261,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
     def tracking_id(self, tracking_id):
         """
         Sets the tracking_id of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
-        Tracking ID for the shipment
+        (Optional) Tracking ID for the shipment. Ignored for purchase intents created with Credentials for instruction.
 
         :param tracking_id: The tracking_id of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
         :type: str
@@ -274,7 +273,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
     def carrier(self):
         """
         Gets the carrier of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
-        Shipping carrier or provider
+        (Optional) Shipping carrier or provider. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The carrier of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
         :rtype: str
@@ -285,7 +284,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
     def carrier(self, carrier):
         """
         Sets the carrier of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
-        Shipping carrier or provider
+        (Optional) Shipping carrier or provider. Ignored for purchase intents created with Credentials for instruction.
 
         :param carrier: The carrier of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
         :type: str
@@ -297,6 +296,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
     def line_items(self):
         """
         Gets the line_items of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
+        (Optional) Ignored for purchase intents created with Credentials for instruction.
 
         :return: The line_items of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
         :rtype: list[Iccv1instructionsinstructionIdcredentialsOrderInformationLineItems]
@@ -307,6 +307,7 @@ class Iccv1instructionsinstructionIdconfirmationsOrderInformation(object):
     def line_items(self, line_items):
         """
         Sets the line_items of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
+        (Optional) Ignored for purchase intents created with Credentials for instruction.
 
         :param line_items: The line_items of this Iccv1instructionsinstructionIdconfirmationsOrderInformation.
         :type: list[Iccv1instructionsinstructionIdcredentialsOrderInformationLineItems]

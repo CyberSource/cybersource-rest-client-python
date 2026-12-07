@@ -79,12 +79,12 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
 
         if dynamic_data_id is not None:
           self.dynamic_data_id = dynamic_data_id
-        self.transaction_type = transaction_type
+        if transaction_type is not None:
+          self.transaction_type = transaction_type
         self.transaction_status = transaction_status
         if response_code is not None:
           self.response_code = response_code
-        if transaction_timestamp is not None:
-          self.transaction_timestamp = transaction_timestamp
+        self.transaction_timestamp = transaction_timestamp
         if approval_code is not None:
           self.approval_code = approval_code
         if retrieval_reference_number is not None:
@@ -104,7 +104,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def dynamic_data_id(self):
         """
         Gets the dynamic_data_id of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        A unique reference ID that represents the dynamic data associated with a transaction
+        (Optional) A unique reference ID that represents the dynamic data associated with a transaction. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The dynamic_data_id of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :rtype: str
@@ -115,7 +115,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def dynamic_data_id(self, dynamic_data_id):
         """
         Sets the dynamic_data_id of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        A unique reference ID that represents the dynamic data associated with a transaction
+        (Optional) A unique reference ID that represents the dynamic data associated with a transaction. Ignored for purchase intents created with Credentials for instruction.
 
         :param dynamic_data_id: The dynamic_data_id of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :type: str
@@ -127,7 +127,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def transaction_type(self):
         """
         Gets the transaction_type of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        Type of payment transaction Possible values:   - 'PURCHASE'   - 'AUTHORIZATION'   - 'CAPTURE'   - 'REFUND'   - 'REVERSAL'   - 'VERIFICATION'   - 'CHARGEBACK'   - 'FRAUD' 
+        (Conditional) Type of payment transaction. Required for other purchase intents; ignored for purchase intents created with Credentials for instruction. Purchase intents created with Credentials for instruction are those whose instruction was created by /icc/v1/credentials-for-instruction (the VIC V2 bundle API), which has no transaction type.   Possible values:   - 'PURCHASE'   - 'AUTHORIZATION'   - 'CAPTURE'   - 'REFUND'   - 'REVERSAL'   - 'VERIFICATION'   - 'CHARGEBACK'   - 'FRAUD' 
 
         :return: The transaction_type of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :rtype: str
@@ -138,7 +138,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def transaction_type(self, transaction_type):
         """
         Sets the transaction_type of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        Type of payment transaction Possible values:   - 'PURCHASE'   - 'AUTHORIZATION'   - 'CAPTURE'   - 'REFUND'   - 'REVERSAL'   - 'VERIFICATION'   - 'CHARGEBACK'   - 'FRAUD' 
+        (Conditional) Type of payment transaction. Required for other purchase intents; ignored for purchase intents created with Credentials for instruction. Purchase intents created with Credentials for instruction are those whose instruction was created by /icc/v1/credentials-for-instruction (the VIC V2 bundle API), which has no transaction type.   Possible values:   - 'PURCHASE'   - 'AUTHORIZATION'   - 'CAPTURE'   - 'REFUND'   - 'REVERSAL'   - 'VERIFICATION'   - 'CHARGEBACK'   - 'FRAUD' 
 
         :param transaction_type: The transaction_type of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :type: str
@@ -150,7 +150,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def transaction_status(self):
         """
         Gets the transaction_status of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        Status of payment transaction Possible values:   - 'APPROVED'   - 'DECLINED'   - 'PENDING'   - 'ERROR'   - 'CANCELLED' 
+        (Required) Status of payment transaction   Possible values:   - 'APPROVED'   - 'DECLINED'   - 'PENDING'   - 'ERROR'   - 'CANCELLED'    For purchase intents created with Credentials for instruction, only `APPROVED`, `DECLINED`, and `CANCELLED` are accepted. 
 
         :return: The transaction_status of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :rtype: str
@@ -161,7 +161,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def transaction_status(self, transaction_status):
         """
         Sets the transaction_status of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        Status of payment transaction Possible values:   - 'APPROVED'   - 'DECLINED'   - 'PENDING'   - 'ERROR'   - 'CANCELLED' 
+        (Required) Status of payment transaction   Possible values:   - 'APPROVED'   - 'DECLINED'   - 'PENDING'   - 'ERROR'   - 'CANCELLED'    For purchase intents created with Credentials for instruction, only `APPROVED`, `DECLINED`, and `CANCELLED` are accepted. 
 
         :param transaction_status: The transaction_status of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :type: str
@@ -173,7 +173,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def response_code(self):
         """
         Gets the response_code of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        2 Digit Response code sent directly from the payment processor
+        (Optional) 2 Digit Response code sent directly from the payment processor. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The response_code of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :rtype: str
@@ -184,7 +184,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def response_code(self, response_code):
         """
         Sets the response_code of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        2 Digit Response code sent directly from the payment processor
+        (Optional) 2 Digit Response code sent directly from the payment processor. Ignored for purchase intents created with Credentials for instruction.
 
         :param response_code: The response_code of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :type: str
@@ -196,7 +196,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def transaction_timestamp(self):
         """
         Gets the transaction_timestamp of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        Date and time of the transaction (UTC time in Epoch format)
+        (Required) Date and time of the transaction (UTC time in Epoch format)
 
         :return: The transaction_timestamp of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :rtype: str
@@ -207,7 +207,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def transaction_timestamp(self, transaction_timestamp):
         """
         Sets the transaction_timestamp of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        Date and time of the transaction (UTC time in Epoch format)
+        (Required) Date and time of the transaction (UTC time in Epoch format)
 
         :param transaction_timestamp: The transaction_timestamp of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :type: str
@@ -219,7 +219,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def approval_code(self):
         """
         Gets the approval_code of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        Authorization code. Returned when the processor returns this value
+        (Optional) Authorization code. Returned when the processor returns this value. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The approval_code of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :rtype: str
@@ -230,7 +230,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def approval_code(self, approval_code):
         """
         Sets the approval_code of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        Authorization code. Returned when the processor returns this value
+        (Optional) Authorization code. Returned when the processor returns this value. Ignored for purchase intents created with Credentials for instruction.
 
         :param approval_code: The approval_code of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :type: str
@@ -242,7 +242,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def retrieval_reference_number(self):
         """
         Gets the retrieval_reference_number of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        Unique number to identify the transaction. It is used with other data elements to identify and track all messages related to a transaction
+        (Optional) Unique number to identify the transaction. It is used with other data elements to identify and track all messages related to a transaction. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The retrieval_reference_number of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :rtype: str
@@ -253,7 +253,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def retrieval_reference_number(self, retrieval_reference_number):
         """
         Sets the retrieval_reference_number of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        Unique number to identify the transaction. It is used with other data elements to identify and track all messages related to a transaction
+        (Optional) Unique number to identify the transaction. It is used with other data elements to identify and track all messages related to a transaction. Ignored for purchase intents created with Credentials for instruction.
 
         :param retrieval_reference_number: The retrieval_reference_number of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :type: str
@@ -265,7 +265,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def system_trace_audit_number(self):
         """
         Gets the system_trace_audit_number of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        System Trace Audit Number. Audit number assigned by the payment network
+        (Optional) System Trace Audit Number. Audit number assigned by the payment network. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The system_trace_audit_number of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :rtype: str
@@ -276,7 +276,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def system_trace_audit_number(self, system_trace_audit_number):
         """
         Sets the system_trace_audit_number of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        System Trace Audit Number. Audit number assigned by the payment network
+        (Optional) System Trace Audit Number. Audit number assigned by the payment network. Ignored for purchase intents created with Credentials for instruction.
 
         :param system_trace_audit_number: The system_trace_audit_number of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :type: str
@@ -288,7 +288,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def acquirer_reference_number(self):
         """
         Gets the acquirer_reference_number of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        Acquirer Reference Number. Reference number assigned by the acquirer
+        (Optional) Acquirer Reference Number. Reference number assigned by the acquirer. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The acquirer_reference_number of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :rtype: str
@@ -299,7 +299,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def acquirer_reference_number(self, acquirer_reference_number):
         """
         Sets the acquirer_reference_number of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        Acquirer Reference Number. Reference number assigned by the acquirer
+        (Optional) Acquirer Reference Number. Reference number assigned by the acquirer. Ignored for purchase intents created with Credentials for instruction.
 
         :param acquirer_reference_number: The acquirer_reference_number of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :type: str
@@ -332,7 +332,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def entry_mode(self):
         """
         Gets the entry_mode of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        Method of entering payment card information Possible values:     - 'EMV'   - 'CONTACTLESS'   - 'MANUAL'   - 'ECOMMERCE'   - 'WALLET' 
+        (Optional) Method of entering payment card information   Possible values:     - 'EMV'   - 'CONTACTLESS'   - 'MANUAL'   - 'ECOMMERCE'   - 'WALLET'    Ignored for purchase intents created with Credentials for instruction. 
 
         :return: The entry_mode of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :rtype: str
@@ -343,7 +343,7 @@ class Iccv1instructionsinstructionIdconfirmationsProcessorInformation(object):
     def entry_mode(self, entry_mode):
         """
         Sets the entry_mode of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
-        Method of entering payment card information Possible values:     - 'EMV'   - 'CONTACTLESS'   - 'MANUAL'   - 'ECOMMERCE'   - 'WALLET' 
+        (Optional) Method of entering payment card information   Possible values:     - 'EMV'   - 'CONTACTLESS'   - 'MANUAL'   - 'ECOMMERCE'   - 'WALLET'    Ignored for purchase intents created with Credentials for instruction. 
 
         :param entry_mode: The entry_mode of this Iccv1instructionsinstructionIdconfirmationsProcessorInformation.
         :type: str

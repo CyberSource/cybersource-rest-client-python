@@ -194,6 +194,10 @@ class MutualAuthUpload:
                 endpoint_url,
                 headers=headers,
                 fields={field_name: (filename, file_data, content_type)},
+                timeout=urllib3.Timeout(
+                    connect=GlobalLabelParameters.DEFAULT_CONNECT_TIMEOUT_SECONDS,
+                    read=GlobalLabelParameters.DEFAULT_READ_TIMEOUT_SECONDS
+                ),
             )
         except urllib3.exceptions.HTTPError:
             if self.logger is not None:

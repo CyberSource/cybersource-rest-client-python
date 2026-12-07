@@ -61,7 +61,7 @@ class Iccv1tokensBuyerInformation(object):
     def merchant_customer_id(self):
         """
         Gets the merchant_customer_id of this Iccv1tokensBuyerInformation.
-        Reference identifier of the Consumer.
+        (Optional) Reference identifier of the Consumer.
 
         :return: The merchant_customer_id of this Iccv1tokensBuyerInformation.
         :rtype: str
@@ -72,7 +72,7 @@ class Iccv1tokensBuyerInformation(object):
     def merchant_customer_id(self, merchant_customer_id):
         """
         Sets the merchant_customer_id of this Iccv1tokensBuyerInformation.
-        Reference identifier of the Consumer.
+        (Optional) Reference identifier of the Consumer.
 
         :param merchant_customer_id: The merchant_customer_id of this Iccv1tokensBuyerInformation.
         :type: str
@@ -84,6 +84,7 @@ class Iccv1tokensBuyerInformation(object):
     def personal_identification(self):
         """
         Gets the personal_identification of this Iccv1tokensBuyerInformation.
+        (Optional)
 
         :return: The personal_identification of this Iccv1tokensBuyerInformation.
         :rtype: list[Iccv1tokensBuyerInformationPersonalIdentification]
@@ -94,6 +95,7 @@ class Iccv1tokensBuyerInformation(object):
     def personal_identification(self, personal_identification):
         """
         Sets the personal_identification of this Iccv1tokensBuyerInformation.
+        (Optional)
 
         :param personal_identification: The personal_identification of this Iccv1tokensBuyerInformation.
         :type: list[Iccv1tokensBuyerInformationPersonalIdentification]

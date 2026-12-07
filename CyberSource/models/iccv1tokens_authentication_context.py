@@ -51,7 +51,7 @@ class Iccv1tokensAuthenticationContext(object):
     def action(self):
         """
         Gets the action of this Iccv1tokensAuthenticationContext.
-        Authentication Context action.
+        (Optional) Authentication Context action.
 
         :return: The action of this Iccv1tokensAuthenticationContext.
         :rtype: str
@@ -62,7 +62,7 @@ class Iccv1tokensAuthenticationContext(object):
     def action(self, action):
         """
         Sets the action of this Iccv1tokensAuthenticationContext.
-        Authentication Context action.
+        (Optional) Authentication Context action.
 
         :param action: The action of this Iccv1tokensAuthenticationContext.
         :type: str

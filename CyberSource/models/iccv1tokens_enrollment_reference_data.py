@@ -55,7 +55,7 @@ class Iccv1tokensEnrollmentReferenceData(object):
     def enrollment_reference_type(self):
         """
         Gets the enrollment_reference_type of this Iccv1tokensEnrollmentReferenceData.
-        Type of Enrollment Reference Data.
+        (Required) Type of Enrollment Reference Data.
 
         :return: The enrollment_reference_type of this Iccv1tokensEnrollmentReferenceData.
         :rtype: str
@@ -66,7 +66,7 @@ class Iccv1tokensEnrollmentReferenceData(object):
     def enrollment_reference_type(self, enrollment_reference_type):
         """
         Sets the enrollment_reference_type of this Iccv1tokensEnrollmentReferenceData.
-        Type of Enrollment Reference Data.
+        (Required) Type of Enrollment Reference Data.
 
         :param enrollment_reference_type: The enrollment_reference_type of this Iccv1tokensEnrollmentReferenceData.
         :type: str
@@ -78,7 +78,7 @@ class Iccv1tokensEnrollmentReferenceData(object):
     def enrollment_reference_provider(self):
         """
         Gets the enrollment_reference_provider of this Iccv1tokensEnrollmentReferenceData.
-        Provider of Enrollment Reference Data.
+        (Optional) Provider of Enrollment Reference Data.
 
         :return: The enrollment_reference_provider of this Iccv1tokensEnrollmentReferenceData.
         :rtype: str
@@ -89,7 +89,7 @@ class Iccv1tokensEnrollmentReferenceData(object):
     def enrollment_reference_provider(self, enrollment_reference_provider):
         """
         Sets the enrollment_reference_provider of this Iccv1tokensEnrollmentReferenceData.
-        Provider of Enrollment Reference Data.
+        (Optional) Provider of Enrollment Reference Data.
 
         :param enrollment_reference_provider: The enrollment_reference_provider of this Iccv1tokensEnrollmentReferenceData.
         :type: str

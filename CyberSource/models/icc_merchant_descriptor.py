@@ -54,7 +54,7 @@ class IccMerchantDescriptor(object):
     def country(self):
         """
         Gets the country of this IccMerchantDescriptor.
-        ISO 3166-1 alpha-2 country code.
+        (Required) ISO 3166-1 alpha-2 country code of the merchant. This is the merchant's own country — it is not derived from the consumer's IP address or device country.
 
         :return: The country of this IccMerchantDescriptor.
         :rtype: str
@@ -65,7 +65,7 @@ class IccMerchantDescriptor(object):
     def country(self, country):
         """
         Sets the country of this IccMerchantDescriptor.
-        ISO 3166-1 alpha-2 country code.
+        (Required) ISO 3166-1 alpha-2 country code of the merchant. This is the merchant's own country — it is not derived from the consumer's IP address or device country.
 
         :param country: The country of this IccMerchantDescriptor.
         :type: str
@@ -77,7 +77,7 @@ class IccMerchantDescriptor(object):
     def url(self):
         """
         Gets the url of this IccMerchantDescriptor.
-        Merchant URL.
+        (Required) Merchant URL.
 
         :return: The url of this IccMerchantDescriptor.
         :rtype: str
@@ -88,7 +88,7 @@ class IccMerchantDescriptor(object):
     def url(self, url):
         """
         Sets the url of this IccMerchantDescriptor.
-        Merchant URL.
+        (Required) Merchant URL.
 
         :param url: The url of this IccMerchantDescriptor.
         :type: str

@@ -30,7 +30,7 @@ class TssV2TransactionsPost201ResponseEmbedded(object):
                             and the value is json key in definition.
     """
     swagger_types = {
-        'transaction_summaries': 'list[TssV2TransactionsPost201ResponseEmbeddedTransactionSummaries]'
+        'transaction_summaries': 'list[TransactionSummaries]'
     }
 
     attribute_map = {
@@ -54,7 +54,7 @@ class TssV2TransactionsPost201ResponseEmbedded(object):
         transaction search summary
 
         :return: The transaction_summaries of this TssV2TransactionsPost201ResponseEmbedded.
-        :rtype: list[TssV2TransactionsPost201ResponseEmbeddedTransactionSummaries]
+        :rtype: list[TransactionSummaries]
         """
         return self._transaction_summaries
 
@@ -65,7 +65,7 @@ class TssV2TransactionsPost201ResponseEmbedded(object):
         transaction search summary
 
         :param transaction_summaries: The transaction_summaries of this TssV2TransactionsPost201ResponseEmbedded.
-        :type: list[TssV2TransactionsPost201ResponseEmbeddedTransactionSummaries]
+        :type: list[TransactionSummaries]
         """
 
         self._transaction_summaries = transaction_summaries

@@ -32,16 +32,22 @@ class AgenticConfirmTransactionEventsRequest(object):
     swagger_types = {
         'client_correlation_id': 'str',
         'payment_information': 'Iccv1tokensPaymentInformation',
-        'confirmation_data': 'list[Iccv1instructionsinstructionIdconfirmationsConfirmationData]'
+        'confirmation_data': 'list[Iccv1instructionsinstructionIdconfirmationsConfirmationData]',
+        'agent': 'Iccv1credentialsforinstructionAgent',
+        'instruction_completed': 'bool',
+        'mandates_completed': 'bool'
     }
 
     attribute_map = {
         'client_correlation_id': 'clientCorrelationId',
         'payment_information': 'paymentInformation',
-        'confirmation_data': 'confirmationData'
+        'confirmation_data': 'confirmationData',
+        'agent': 'agent',
+        'instruction_completed': 'instructionCompleted',
+        'mandates_completed': 'mandatesCompleted'
     }
 
-    def __init__(self, client_correlation_id=None, payment_information=None, confirmation_data=None):
+    def __init__(self, client_correlation_id=None, payment_information=None, confirmation_data=None, agent=None, instruction_completed=None, mandates_completed=None):
         """
         AgenticConfirmTransactionEventsRequest - a model defined in Swagger
         """
@@ -49,16 +55,25 @@ class AgenticConfirmTransactionEventsRequest(object):
         self._client_correlation_id = None
         self._payment_information = None
         self._confirmation_data = None
+        self._agent = None
+        self._instruction_completed = None
+        self._mandates_completed = None
 
         self.client_correlation_id = client_correlation_id
         self.payment_information = payment_information
         self.confirmation_data = confirmation_data
+        if agent is not None:
+          self.agent = agent
+        if instruction_completed is not None:
+          self.instruction_completed = instruction_completed
+        if mandates_completed is not None:
+          self.mandates_completed = mandates_completed
 
     @property
     def client_correlation_id(self):
         """
         Gets the client_correlation_id of this AgenticConfirmTransactionEventsRequest.
-        Client Correlation Id used during the tokenization or during FIDO assertion.
+        (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
 
         :return: The client_correlation_id of this AgenticConfirmTransactionEventsRequest.
         :rtype: str
@@ -69,7 +84,7 @@ class AgenticConfirmTransactionEventsRequest(object):
     def client_correlation_id(self, client_correlation_id):
         """
         Sets the client_correlation_id of this AgenticConfirmTransactionEventsRequest.
-        Client Correlation Id used during the tokenization or during FIDO assertion.
+        (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
 
         :param client_correlation_id: The client_correlation_id of this AgenticConfirmTransactionEventsRequest.
         :type: str
@@ -120,6 +135,73 @@ class AgenticConfirmTransactionEventsRequest(object):
         """
 
         self._confirmation_data = confirmation_data
+
+    @property
+    def agent(self):
+        """
+        Gets the agent of this AgenticConfirmTransactionEventsRequest.
+
+        :return: The agent of this AgenticConfirmTransactionEventsRequest.
+        :rtype: Iccv1credentialsforinstructionAgent
+        """
+        return self._agent
+
+    @agent.setter
+    def agent(self, agent):
+        """
+        Sets the agent of this AgenticConfirmTransactionEventsRequest.
+
+        :param agent: The agent of this AgenticConfirmTransactionEventsRequest.
+        :type: Iccv1credentialsforinstructionAgent
+        """
+
+        self._agent = agent
+
+    @property
+    def instruction_completed(self):
+        """
+        Gets the instruction_completed of this AgenticConfirmTransactionEventsRequest.
+        (Optional) For purchase intents created with Credentials for instruction only. Set to true to mark the purchase intent COMPLETED and prevent further credential retrievals. Ignored for other purchase intents. Optional even for the VIC V2 bundle API, where the instruction was created by /icc/v1/credentials-for-instruction; when omitted or false, the purchase intent stays ACTIVE. Send true only when no further credential retrievals are needed; it also overrides the mandateReferenceData status values.
+
+        :return: The instruction_completed of this AgenticConfirmTransactionEventsRequest.
+        :rtype: bool
+        """
+        return self._instruction_completed
+
+    @instruction_completed.setter
+    def instruction_completed(self, instruction_completed):
+        """
+        Sets the instruction_completed of this AgenticConfirmTransactionEventsRequest.
+        (Optional) For purchase intents created with Credentials for instruction only. Set to true to mark the purchase intent COMPLETED and prevent further credential retrievals. Ignored for other purchase intents. Optional even for the VIC V2 bundle API, where the instruction was created by /icc/v1/credentials-for-instruction; when omitted or false, the purchase intent stays ACTIVE. Send true only when no further credential retrievals are needed; it also overrides the mandateReferenceData status values.
+
+        :param instruction_completed: The instruction_completed of this AgenticConfirmTransactionEventsRequest.
+        :type: bool
+        """
+
+        self._instruction_completed = instruction_completed
+
+    @property
+    def mandates_completed(self):
+        """
+        Gets the mandates_completed of this AgenticConfirmTransactionEventsRequest.
+        (Optional) For other purchase intents only; ignored for purchase intents created with Credentials for instruction. Set to true to mark all mandates linked to this purchase intent as completed, with your agent treated as the authoritative source for reconciliation.
+
+        :return: The mandates_completed of this AgenticConfirmTransactionEventsRequest.
+        :rtype: bool
+        """
+        return self._mandates_completed
+
+    @mandates_completed.setter
+    def mandates_completed(self, mandates_completed):
+        """
+        Sets the mandates_completed of this AgenticConfirmTransactionEventsRequest.
+        (Optional) For other purchase intents only; ignored for purchase intents created with Credentials for instruction. Set to true to mark all mandates linked to this purchase intent as completed, with your agent treated as the authoritative source for reconciliation.
+
+        :param mandates_completed: The mandates_completed of this AgenticConfirmTransactionEventsRequest.
+        :type: bool
+        """
+
+        self._mandates_completed = mandates_completed
 
     def to_dict(self):
         """

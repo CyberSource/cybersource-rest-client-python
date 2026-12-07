@@ -77,7 +77,7 @@ class Iccv1tokensDeviceInformation(object):
     def user_agent(self):
         """
         Gets the user_agent of this Iccv1tokensDeviceInformation.
-        Base64 Encoded userAgent string of the connecting client application, with no padding.   User agent string of the connecting client application.   Conditionality:   - Required for browsers - Optional for non-browsers 
+        (Conditional) Base64 Encoded userAgent string of the connecting client application, with no padding.   User agent string of the connecting client application.   Maximum length: 2048 characters.   Conditionality:   - Required for browsers - Optional for non-browsers 
 
         :return: The user_agent of this Iccv1tokensDeviceInformation.
         :rtype: str
@@ -88,7 +88,7 @@ class Iccv1tokensDeviceInformation(object):
     def user_agent(self, user_agent):
         """
         Sets the user_agent of this Iccv1tokensDeviceInformation.
-        Base64 Encoded userAgent string of the connecting client application, with no padding.   User agent string of the connecting client application.   Conditionality:   - Required for browsers - Optional for non-browsers 
+        (Conditional) Base64 Encoded userAgent string of the connecting client application, with no padding.   User agent string of the connecting client application.   Maximum length: 2048 characters.   Conditionality:   - Required for browsers - Optional for non-browsers 
 
         :param user_agent: The user_agent of this Iccv1tokensDeviceInformation.
         :type: str
@@ -100,7 +100,7 @@ class Iccv1tokensDeviceInformation(object):
     def application_name(self):
         """
         Gets the application_name of this Iccv1tokensDeviceInformation.
-        Name of the connecting client application.
+        (Required) Name of the calling client or integration application — not necessarily the merchant name.
 
         :return: The application_name of this Iccv1tokensDeviceInformation.
         :rtype: str
@@ -111,7 +111,7 @@ class Iccv1tokensDeviceInformation(object):
     def application_name(self, application_name):
         """
         Sets the application_name of this Iccv1tokensDeviceInformation.
-        Name of the connecting client application.
+        (Required) Name of the calling client or integration application — not necessarily the merchant name.
 
         :param application_name: The application_name of this Iccv1tokensDeviceInformation.
         :type: str
@@ -123,7 +123,7 @@ class Iccv1tokensDeviceInformation(object):
     def fingerprint_session_id(self):
         """
         Gets the fingerprint_session_id of this Iccv1tokensDeviceInformation.
-        Device Fingerprinting Session identifier.
+        (Required) Device Fingerprinting Session identifier.
 
         :return: The fingerprint_session_id of this Iccv1tokensDeviceInformation.
         :rtype: str
@@ -134,7 +134,7 @@ class Iccv1tokensDeviceInformation(object):
     def fingerprint_session_id(self, fingerprint_session_id):
         """
         Sets the fingerprint_session_id of this Iccv1tokensDeviceInformation.
-        Device Fingerprinting Session identifier.
+        (Required) Device Fingerprinting Session identifier.
 
         :param fingerprint_session_id: The fingerprint_session_id of this Iccv1tokensDeviceInformation.
         :type: str
@@ -146,7 +146,7 @@ class Iccv1tokensDeviceInformation(object):
     def country(self):
         """
         Gets the country of this Iccv1tokensDeviceInformation.
-        ISO 3166-1 alpha-2 country code. The country where the Consumer is accessing the service from.
+        (Optional) ISO 3166-1 alpha-2 country code. The country where the Consumer is accessing the service from.
 
         :return: The country of this Iccv1tokensDeviceInformation.
         :rtype: str
@@ -157,7 +157,7 @@ class Iccv1tokensDeviceInformation(object):
     def country(self, country):
         """
         Sets the country of this Iccv1tokensDeviceInformation.
-        ISO 3166-1 alpha-2 country code. The country where the Consumer is accessing the service from.
+        (Optional) ISO 3166-1 alpha-2 country code. The country where the Consumer is accessing the service from.
 
         :param country: The country of this Iccv1tokensDeviceInformation.
         :type: str
@@ -190,7 +190,7 @@ class Iccv1tokensDeviceInformation(object):
     def ip_address(self):
         """
         Gets the ip_address of this Iccv1tokensDeviceInformation.
-        IP address of the consumer's device.
+        (Required) IP address of the consumer's device. Both IPv4 (for example, 192.168.0.100) and IPv6 (for example, 2001:db8::1) addresses are supported.
 
         :return: The ip_address of this Iccv1tokensDeviceInformation.
         :rtype: str
@@ -201,7 +201,7 @@ class Iccv1tokensDeviceInformation(object):
     def ip_address(self, ip_address):
         """
         Sets the ip_address of this Iccv1tokensDeviceInformation.
-        IP address of the consumer's device.
+        (Required) IP address of the consumer's device. Both IPv4 (for example, 192.168.0.100) and IPv6 (for example, 2001:db8::1) addresses are supported.
 
         :param ip_address: The ip_address of this Iccv1tokensDeviceInformation.
         :type: str
@@ -213,7 +213,7 @@ class Iccv1tokensDeviceInformation(object):
     def client_device_id(self):
         """
         Gets the client_device_id of this Iccv1tokensDeviceInformation.
-        Unique identifier of the consumer's device.
+        (Optional) Unique identifier of the consumer's device.
 
         :return: The client_device_id of this Iccv1tokensDeviceInformation.
         :rtype: str
@@ -224,7 +224,7 @@ class Iccv1tokensDeviceInformation(object):
     def client_device_id(self, client_device_id):
         """
         Sets the client_device_id of this Iccv1tokensDeviceInformation.
-        Unique identifier of the consumer's device.
+        (Optional) Unique identifier of the consumer's device.
 
         :param client_device_id: The client_device_id of this Iccv1tokensDeviceInformation.
         :type: str

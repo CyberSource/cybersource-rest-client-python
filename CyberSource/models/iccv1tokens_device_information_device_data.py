@@ -64,7 +64,7 @@ class Iccv1tokensDeviceInformationDeviceData(object):
     def type(self):
         """
         Gets the type of this Iccv1tokensDeviceInformationDeviceData.
-        Type of device being used.   Example values are:   - Mobile Phone - Tablet - Tablet - Laptop - Personal Assistant - Connected Auto - Home Appliance - Wearable - Stationary Computer - E-Reader - Handheld Gaming Devices - Other 
+        (Required) Type of device being used. This is a free-text field; the following are example values, not an exhaustive enumeration.   Channel labels such as PC, H5, or APP are not device types and should not be sent here.   Describe the physical device instead (for example, Stationary Computer, Laptop, or Mobile Phone).   Example values are:   - Mobile Phone - Tablet - Laptop - Personal Assistant - Connected Auto - Home Appliance - Wearable - Stationary Computer - E-Reader - Handheld Gaming Devices - Other 
 
         :return: The type of this Iccv1tokensDeviceInformationDeviceData.
         :rtype: str
@@ -75,7 +75,7 @@ class Iccv1tokensDeviceInformationDeviceData(object):
     def type(self, type):
         """
         Sets the type of this Iccv1tokensDeviceInformationDeviceData.
-        Type of device being used.   Example values are:   - Mobile Phone - Tablet - Tablet - Laptop - Personal Assistant - Connected Auto - Home Appliance - Wearable - Stationary Computer - E-Reader - Handheld Gaming Devices - Other 
+        (Required) Type of device being used. This is a free-text field; the following are example values, not an exhaustive enumeration.   Channel labels such as PC, H5, or APP are not device types and should not be sent here.   Describe the physical device instead (for example, Stationary Computer, Laptop, or Mobile Phone).   Example values are:   - Mobile Phone - Tablet - Laptop - Personal Assistant - Connected Auto - Home Appliance - Wearable - Stationary Computer - E-Reader - Handheld Gaming Devices - Other 
 
         :param type: The type of this Iccv1tokensDeviceInformationDeviceData.
         :type: str
@@ -87,7 +87,7 @@ class Iccv1tokensDeviceInformationDeviceData(object):
     def manufacturer(self):
         """
         Gets the manufacturer of this Iccv1tokensDeviceInformationDeviceData.
-        Manufacturer of the device.
+        (Optional) Manufacturer of the device.
 
         :return: The manufacturer of this Iccv1tokensDeviceInformationDeviceData.
         :rtype: str
@@ -98,7 +98,7 @@ class Iccv1tokensDeviceInformationDeviceData(object):
     def manufacturer(self, manufacturer):
         """
         Sets the manufacturer of this Iccv1tokensDeviceInformationDeviceData.
-        Manufacturer of the device.
+        (Optional) Manufacturer of the device.
 
         :param manufacturer: The manufacturer of this Iccv1tokensDeviceInformationDeviceData.
         :type: str
@@ -110,7 +110,7 @@ class Iccv1tokensDeviceInformationDeviceData(object):
     def brand(self):
         """
         Gets the brand of this Iccv1tokensDeviceInformationDeviceData.
-        Brand name of the device.
+        (Required) Brand name of the device.
 
         :return: The brand of this Iccv1tokensDeviceInformationDeviceData.
         :rtype: str
@@ -121,7 +121,7 @@ class Iccv1tokensDeviceInformationDeviceData(object):
     def brand(self, brand):
         """
         Sets the brand of this Iccv1tokensDeviceInformationDeviceData.
-        Brand name of the device.
+        (Required) Brand name of the device.
 
         :param brand: The brand of this Iccv1tokensDeviceInformationDeviceData.
         :type: str
@@ -133,7 +133,7 @@ class Iccv1tokensDeviceInformationDeviceData(object):
     def model(self):
         """
         Gets the model of this Iccv1tokensDeviceInformationDeviceData.
-        Specific model of the device.
+        (Optional) Specific model of the device.
 
         :return: The model of this Iccv1tokensDeviceInformationDeviceData.
         :rtype: str
@@ -144,7 +144,7 @@ class Iccv1tokensDeviceInformationDeviceData(object):
     def model(self, model):
         """
         Sets the model of this Iccv1tokensDeviceInformationDeviceData.
-        Specific model of the device.
+        (Optional) Specific model of the device.
 
         :param model: The model of this Iccv1tokensDeviceInformationDeviceData.
         :type: str

@@ -161,7 +161,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def district(self):
         """
         Gets the district of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Name of the business; Name of the community; c/o Name etc. Notes - Shipping Address - The final recipient's name will be captured  in deliveryContacts field. Billing Address - The Card Holder or Consumer Name will be recorded as part of Card or Order Information. 
+        (Optional) Name of the business; Name of the community; c/o Name etc. Notes - Shipping Address - The final recipient's name will be captured  in deliveryContacts field. Billing Address - The Card Holder or Consumer Name will be recorded as part of Card or Order Information. 
 
         :return: The district of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: str
@@ -172,7 +172,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def district(self, district):
         """
         Sets the district of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Name of the business; Name of the community; c/o Name etc. Notes - Shipping Address - The final recipient's name will be captured  in deliveryContacts field. Billing Address - The Card Holder or Consumer Name will be recorded as part of Card or Order Information. 
+        (Optional) Name of the business; Name of the community; c/o Name etc. Notes - Shipping Address - The final recipient's name will be captured  in deliveryContacts field. Billing Address - The Card Holder or Consumer Name will be recorded as part of Card or Order Information. 
 
         :param district: The district of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: str
@@ -207,7 +207,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def address2(self):
         """
         Gets the address2 of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Address line 2.
+        (Optional) Address line 2.
 
         :return: The address2 of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: str
@@ -218,7 +218,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def address2(self, address2):
         """
         Sets the address2 of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Address line 2.
+        (Optional) Address line 2.
 
         :param address2: The address2 of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: str
@@ -230,7 +230,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def address3(self):
         """
         Gets the address3 of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Address line 3.
+        (Optional) Address line 3.
 
         :return: The address3 of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: str
@@ -241,7 +241,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def address3(self, address3):
         """
         Sets the address3 of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Address line 3.
+        (Optional) Address line 3.
 
         :param address3: The address3 of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: str
@@ -299,7 +299,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def country(self):
         """
         Gets the country of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Address country code ISO 3166-1 alpha-2 country code.
+        (Required) Address country code ISO 3166-1 alpha-2 country code.
 
         :return: The country of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: str
@@ -310,7 +310,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def country(self, country):
         """
         Sets the country of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Address country code ISO 3166-1 alpha-2 country code.
+        (Required) Address country code ISO 3166-1 alpha-2 country code.
 
         :param country: The country of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: str
@@ -322,7 +322,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def postal_code(self):
         """
         Gets the postal_code of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Address zip/postal code Conditionality - When used with the DPA Registration operation in th Management Service APIs  at least one of the following is required.   - both city and state   - zip Required if this is a shipping address in a valid format for the country and has a postal code or zip code 
+        (Conditional) Address zip/postal code Conditionality - When used with the DPA Registration operation in th Management Service APIs  at least one of the following is required.   - both city and state   - zip Required if this is a shipping address in a valid format for the country and has a postal code or zip code 
 
         :return: The postal_code of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: str
@@ -333,7 +333,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def postal_code(self, postal_code):
         """
         Sets the postal_code of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Address zip/postal code Conditionality - When used with the DPA Registration operation in th Management Service APIs  at least one of the following is required.   - both city and state   - zip Required if this is a shipping address in a valid format for the country and has a postal code or zip code 
+        (Conditional) Address zip/postal code Conditionality - When used with the DPA Registration operation in th Management Service APIs  at least one of the following is required.   - both city and state   - zip Required if this is a shipping address in a valid format for the country and has a postal code or zip code 
 
         :param postal_code: The postal_code of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: str
@@ -345,7 +345,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def create_time(self):
         """
         Gets the create_time of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Date and time the address was created. UTC time in Unix epoch format.
+        (Optional) Date and time the address was created. UTC time in Unix epoch format.
 
         :return: The create_time of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: str
@@ -356,7 +356,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def create_time(self, create_time):
         """
         Sets the create_time of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Date and time the address was created. UTC time in Unix epoch format.
+        (Optional) Date and time the address was created. UTC time in Unix epoch format.
 
         :param create_time: The create_time of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: str
@@ -368,7 +368,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def last_used_time(self):
         """
         Gets the last_used_time of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Date and time the address was last used. UTC time in Unix epoch format.
+        (Optional) Date and time the address was last used. UTC time in Unix epoch format.
 
         :return: The last_used_time of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: str
@@ -379,7 +379,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def last_used_time(self, last_used_time):
         """
         Sets the last_used_time of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Date and time the address was last used. UTC time in Unix epoch format.
+        (Optional) Date and time the address was last used. UTC time in Unix epoch format.
 
         :param last_used_time: The last_used_time of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: str
@@ -391,7 +391,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def first_name(self):
         """
         Gets the first_name of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        First name of the recipient.
+        (Optional) First name of the recipient.
 
         :return: The first_name of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: str
@@ -402,7 +402,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def first_name(self, first_name):
         """
         Sets the first_name of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        First name of the recipient.
+        (Optional) First name of the recipient.
 
         :param first_name: The first_name of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: str
@@ -414,7 +414,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def middle_name(self):
         """
         Gets the middle_name of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Middle name of the recipient.
+        (Optional) Middle name of the recipient.
 
         :return: The middle_name of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: str
@@ -425,7 +425,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def middle_name(self, middle_name):
         """
         Sets the middle_name of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Middle name of the recipient.
+        (Optional) Middle name of the recipient.
 
         :param middle_name: The middle_name of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: str
@@ -437,7 +437,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def last_name(self):
         """
         Gets the last_name of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Last name of the recipient.
+        (Optional) Last name of the recipient.
 
         :return: The last_name of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: str
@@ -448,7 +448,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def last_name(self, last_name):
         """
         Sets the last_name of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Last name of the recipient.
+        (Optional) Last name of the recipient.
 
         :param last_name: The last_name of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: str
@@ -460,7 +460,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def email(self):
         """
         Gets the email of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Consumer-provided email address.
+        (Optional) Consumer-provided email address.
 
         :return: The email of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: str
@@ -471,7 +471,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def email(self, email):
         """
         Sets the email of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Consumer-provided email address.
+        (Optional) Consumer-provided email address.
 
         :param email: The email of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: str
@@ -483,7 +483,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def country_calling_code(self):
         """
         Gets the country_calling_code of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Phone number country code as defined by the International Telecommunication Union.
+        (Required) Phone number country code as defined by the International Telecommunication Union.
 
         :return: The country_calling_code of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: str
@@ -494,7 +494,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def country_calling_code(self, country_calling_code):
         """
         Sets the country_calling_code of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Phone number country code as defined by the International Telecommunication Union.
+        (Required) Phone number country code as defined by the International Telecommunication Union.
 
         :param country_calling_code: The country_calling_code of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: str
@@ -506,7 +506,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def phone_number(self):
         """
         Gets the phone_number of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Phone number without country code.
+        (Required) Phone number without country code.
 
         :return: The phone_number of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: str
@@ -517,7 +517,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def phone_number(self, phone_number):
         """
         Sets the phone_number of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Phone number without country code.
+        (Required) Phone number without country code.
 
         :param phone_number: The phone_number of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: str
@@ -529,7 +529,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def number_is_voice_only(self):
         """
         Gets the number_is_voice_only of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Indicates that the phone number provided is not capable of receiving text messages.
+        (Optional) Indicates that the phone number provided is not capable of receiving text messages.
 
         :return: The number_is_voice_only of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: bool
@@ -540,7 +540,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def number_is_voice_only(self, number_is_voice_only):
         """
         Sets the number_is_voice_only of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Indicates that the phone number provided is not capable of receiving text messages.
+        (Optional) Indicates that the phone number provided is not capable of receiving text messages.
 
         :param number_is_voice_only: The number_is_voice_only of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: bool
@@ -552,7 +552,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def instructions(self):
         """
         Gets the instructions of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Consumer-provided delivery instructions.
+        (Optional) Consumer-provided delivery instructions.
 
         :return: The instructions of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :rtype: str
@@ -563,7 +563,7 @@ class Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo(object):
     def instructions(self, instructions):
         """
         Sets the instructions of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
-        Consumer-provided delivery instructions.
+        (Optional) Consumer-provided delivery instructions.
 
         :param instructions: The instructions of this Iccv1instructionsinstructionIdcredentialsOrderInformationShipTo.
         :type: str

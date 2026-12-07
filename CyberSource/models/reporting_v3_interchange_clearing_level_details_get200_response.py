@@ -32,7 +32,7 @@ class ReportingV3InterchangeClearingLevelDetailsGet200Response(object):
     swagger_types = {
         'start_date': 'datetime',
         'end_date': 'datetime',
-        'interchange_clearing_level_details': 'list[ReportingV3InterchangeClearingLevelDetailsGet200ResponseInterchangeClearingLevelDetails]'
+        'interchange_clearing_level_details': 'list[InterchangeClearingLevelDetails]'
     }
 
     attribute_map = {
@@ -110,7 +110,7 @@ class ReportingV3InterchangeClearingLevelDetailsGet200Response(object):
         List of InterchangeClearingLevelDetail
 
         :return: The interchange_clearing_level_details of this ReportingV3InterchangeClearingLevelDetailsGet200Response.
-        :rtype: list[ReportingV3InterchangeClearingLevelDetailsGet200ResponseInterchangeClearingLevelDetails]
+        :rtype: list[InterchangeClearingLevelDetails]
         """
         return self._interchange_clearing_level_details
 
@@ -121,7 +121,7 @@ class ReportingV3InterchangeClearingLevelDetailsGet200Response(object):
         List of InterchangeClearingLevelDetail
 
         :param interchange_clearing_level_details: The interchange_clearing_level_details of this ReportingV3InterchangeClearingLevelDetailsGet200Response.
-        :type: list[ReportingV3InterchangeClearingLevelDetailsGet200ResponseInterchangeClearingLevelDetails]
+        :type: list[InterchangeClearingLevelDetails]
         """
 
         self._interchange_clearing_level_details = interchange_clearing_level_details

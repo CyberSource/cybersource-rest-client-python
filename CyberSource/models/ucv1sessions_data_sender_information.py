@@ -41,7 +41,8 @@ class Ucv1sessionsDataSenderInformation(object):
         'phone_number': 'str',
         'date_of_birth': 'str',
         'account_type': 'str',
-        'account': 'Ucv1sessionsDataSenderInformationAccount'
+        'account': 'Ucv1sessionsDataSenderInformationAccount',
+        'email': 'str'
     }
 
     attribute_map = {
@@ -56,10 +57,11 @@ class Ucv1sessionsDataSenderInformation(object):
         'phone_number': 'phoneNumber',
         'date_of_birth': 'dateOfBirth',
         'account_type': 'accountType',
-        'account': 'account'
+        'account': 'account',
+        'email': 'email'
     }
 
-    def __init__(self, first_name=None, middle_name=None, last_name=None, address1=None, locality=None, administrative_area=None, postal_code=None, country_code=None, phone_number=None, date_of_birth=None, account_type=None, account=None):
+    def __init__(self, first_name=None, middle_name=None, last_name=None, address1=None, locality=None, administrative_area=None, postal_code=None, country_code=None, phone_number=None, date_of_birth=None, account_type=None, account=None, email=None):
         """
         Ucv1sessionsDataSenderInformation - a model defined in Swagger
         """
@@ -76,6 +78,7 @@ class Ucv1sessionsDataSenderInformation(object):
         self._date_of_birth = None
         self._account_type = None
         self._account = None
+        self._email = None
 
         if first_name is not None:
           self.first_name = first_name
@@ -101,6 +104,8 @@ class Ucv1sessionsDataSenderInformation(object):
           self.account_type = account_type
         if account is not None:
           self.account = account
+        if email is not None:
+          self.email = email
 
     @property
     def first_name(self):
@@ -375,6 +380,29 @@ class Ucv1sessionsDataSenderInformation(object):
         """
 
         self._account = account
+
+    @property
+    def email(self):
+        """
+        Gets the email of this Ucv1sessionsDataSenderInformation.
+        The email address of the sender.<br><br>  Optional field. 
+
+        :return: The email of this Ucv1sessionsDataSenderInformation.
+        :rtype: str
+        """
+        return self._email
+
+    @email.setter
+    def email(self, email):
+        """
+        Sets the email of this Ucv1sessionsDataSenderInformation.
+        The email address of the sender.<br><br>  Optional field. 
+
+        :param email: The email of this Ucv1sessionsDataSenderInformation.
+        :type: str
+        """
+
+        self._email = email
 
     def to_dict(self):
         """

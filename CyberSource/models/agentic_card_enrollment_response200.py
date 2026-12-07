@@ -31,25 +31,30 @@ class AgenticCardEnrollmentResponse200(object):
     """
     swagger_types = {
         'client_correlation_id': 'str',
-        'status': 'str'
+        'status': 'str',
+        'tokenized_card_id': 'str'
     }
 
     attribute_map = {
         'client_correlation_id': 'clientCorrelationId',
-        'status': 'status'
+        'status': 'status',
+        'tokenized_card_id': 'tokenizedCardId'
     }
 
-    def __init__(self, client_correlation_id=None, status=None):
+    def __init__(self, client_correlation_id=None, status=None, tokenized_card_id=None):
         """
         AgenticCardEnrollmentResponse200 - a model defined in Swagger
         """
 
         self._client_correlation_id = None
         self._status = None
+        self._tokenized_card_id = None
 
         self.client_correlation_id = client_correlation_id
         if status is not None:
           self.status = status
+        if tokenized_card_id is not None:
+          self.tokenized_card_id = tokenized_card_id
 
     @property
     def client_correlation_id(self):
@@ -78,7 +83,7 @@ class AgenticCardEnrollmentResponse200(object):
     def status(self):
         """
         Gets the status of this AgenticCardEnrollmentResponse200.
-        Enrollment status.
+        Enrollment status.   Possible values:   - `ACTIVE` - enrollment completed. The card is ready to use as a payment reference in subsequent requests. 
 
         :return: The status of this AgenticCardEnrollmentResponse200.
         :rtype: str
@@ -89,13 +94,36 @@ class AgenticCardEnrollmentResponse200(object):
     def status(self, status):
         """
         Sets the status of this AgenticCardEnrollmentResponse200.
-        Enrollment status.
+        Enrollment status.   Possible values:   - `ACTIVE` - enrollment completed. The card is ready to use as a payment reference in subsequent requests. 
 
         :param status: The status of this AgenticCardEnrollmentResponse200.
         :type: str
         """
 
         self._status = status
+
+    @property
+    def tokenized_card_id(self):
+        """
+        Gets the tokenized_card_id of this AgenticCardEnrollmentResponse200.
+        Resolved tokenizedCardId when the enroll request used paymentInformation.transientToken. Not present when the request used another payment reference. Use this value as paymentInformation.tokenizedCard.id in subsequent purchase-intent and credential operations.
+
+        :return: The tokenized_card_id of this AgenticCardEnrollmentResponse200.
+        :rtype: str
+        """
+        return self._tokenized_card_id
+
+    @tokenized_card_id.setter
+    def tokenized_card_id(self, tokenized_card_id):
+        """
+        Sets the tokenized_card_id of this AgenticCardEnrollmentResponse200.
+        Resolved tokenizedCardId when the enroll request used paymentInformation.transientToken. Not present when the request used another payment reference. Use this value as paymentInformation.tokenizedCard.id in subsequent purchase-intent and credential operations.
+
+        :param tokenized_card_id: The tokenized_card_id of this AgenticCardEnrollmentResponse200.
+        :type: str
+        """
+
+        self._tokenized_card_id = tokenized_card_id
 
     def to_dict(self):
         """

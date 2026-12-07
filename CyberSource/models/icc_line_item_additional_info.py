@@ -56,7 +56,7 @@ class IccLineItemAdditionalInfo(object):
     def key(self):
         """
         Gets the key of this IccLineItemAdditionalInfo.
-        Key for the additional information.
+        (Optional) Key for the additional information.
 
         :return: The key of this IccLineItemAdditionalInfo.
         :rtype: str
@@ -67,7 +67,7 @@ class IccLineItemAdditionalInfo(object):
     def key(self, key):
         """
         Sets the key of this IccLineItemAdditionalInfo.
-        Key for the additional information.
+        (Optional) Key for the additional information.
 
         :param key: The key of this IccLineItemAdditionalInfo.
         :type: str
@@ -79,7 +79,7 @@ class IccLineItemAdditionalInfo(object):
     def value(self):
         """
         Gets the value of this IccLineItemAdditionalInfo.
-        Value for the additional information.
+        (Optional) Value for the additional information.
 
         :return: The value of this IccLineItemAdditionalInfo.
         :rtype: str
@@ -90,7 +90,7 @@ class IccLineItemAdditionalInfo(object):
     def value(self, value):
         """
         Sets the value of this IccLineItemAdditionalInfo.
-        Value for the additional information.
+        (Optional) Value for the additional information.
 
         :param value: The value of this IccLineItemAdditionalInfo.
         :type: str

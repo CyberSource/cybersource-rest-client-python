@@ -83,7 +83,7 @@ class Iccv1tokensBillTo(object):
     def first_name(self):
         """
         Gets the first_name of this Iccv1tokensBillTo.
-        Consumer-provided first name.
+        (Optional) Consumer-provided first name.
 
         :return: The first_name of this Iccv1tokensBillTo.
         :rtype: str
@@ -94,7 +94,7 @@ class Iccv1tokensBillTo(object):
     def first_name(self, first_name):
         """
         Sets the first_name of this Iccv1tokensBillTo.
-        Consumer-provided first name.
+        (Optional) Consumer-provided first name.
 
         :param first_name: The first_name of this Iccv1tokensBillTo.
         :type: str
@@ -106,7 +106,7 @@ class Iccv1tokensBillTo(object):
     def last_name(self):
         """
         Gets the last_name of this Iccv1tokensBillTo.
-        Consumer-provided last name.
+        (Optional) Consumer-provided last name.
 
         :return: The last_name of this Iccv1tokensBillTo.
         :rtype: str
@@ -117,7 +117,7 @@ class Iccv1tokensBillTo(object):
     def last_name(self, last_name):
         """
         Sets the last_name of this Iccv1tokensBillTo.
-        Consumer-provided last name.
+        (Optional) Consumer-provided last name.
 
         :param last_name: The last_name of this Iccv1tokensBillTo.
         :type: str
@@ -129,7 +129,7 @@ class Iccv1tokensBillTo(object):
     def full_name(self):
         """
         Gets the full_name of this Iccv1tokensBillTo.
-        Consumer-provided full name.
+        (Optional) Consumer-provided full name.
 
         :return: The full_name of this Iccv1tokensBillTo.
         :rtype: str
@@ -140,7 +140,7 @@ class Iccv1tokensBillTo(object):
     def full_name(self, full_name):
         """
         Sets the full_name of this Iccv1tokensBillTo.
-        Consumer-provided full name.
+        (Optional) Consumer-provided full name.
 
         :param full_name: The full_name of this Iccv1tokensBillTo.
         :type: str
@@ -152,7 +152,7 @@ class Iccv1tokensBillTo(object):
     def email(self):
         """
         Gets the email of this Iccv1tokensBillTo.
-        Consumer-provided email address.
+        (Optional) Consumer-provided email address.
 
         :return: The email of this Iccv1tokensBillTo.
         :rtype: str
@@ -163,7 +163,7 @@ class Iccv1tokensBillTo(object):
     def email(self, email):
         """
         Sets the email of this Iccv1tokensBillTo.
-        Consumer-provided email address.
+        (Optional) Consumer-provided email address.
 
         :param email: The email of this Iccv1tokensBillTo.
         :type: str
@@ -175,7 +175,7 @@ class Iccv1tokensBillTo(object):
     def country_calling_code(self):
         """
         Gets the country_calling_code of this Iccv1tokensBillTo.
-        Phone number country code as defined by the International Telecommunication Union.
+        (Required) Phone number country code as defined by the International Telecommunication Union.
 
         :return: The country_calling_code of this Iccv1tokensBillTo.
         :rtype: str
@@ -186,7 +186,7 @@ class Iccv1tokensBillTo(object):
     def country_calling_code(self, country_calling_code):
         """
         Sets the country_calling_code of this Iccv1tokensBillTo.
-        Phone number country code as defined by the International Telecommunication Union.
+        (Required) Phone number country code as defined by the International Telecommunication Union.
 
         :param country_calling_code: The country_calling_code of this Iccv1tokensBillTo.
         :type: str
@@ -198,7 +198,7 @@ class Iccv1tokensBillTo(object):
     def phone_number(self):
         """
         Gets the phone_number of this Iccv1tokensBillTo.
-        Phone number without country code.
+        (Required) Phone number without country code.
 
         :return: The phone_number of this Iccv1tokensBillTo.
         :rtype: str
@@ -209,7 +209,7 @@ class Iccv1tokensBillTo(object):
     def phone_number(self, phone_number):
         """
         Sets the phone_number of this Iccv1tokensBillTo.
-        Phone number without country code.
+        (Required) Phone number without country code.
 
         :param phone_number: The phone_number of this Iccv1tokensBillTo.
         :type: str
@@ -221,7 +221,7 @@ class Iccv1tokensBillTo(object):
     def number_is_voice_only(self):
         """
         Gets the number_is_voice_only of this Iccv1tokensBillTo.
-        Indicates that the phone number provided is not capable of receiving text messages.
+        (Optional) Indicates that the phone number provided is not capable of receiving text messages.
 
         :return: The number_is_voice_only of this Iccv1tokensBillTo.
         :rtype: bool
@@ -232,7 +232,7 @@ class Iccv1tokensBillTo(object):
     def number_is_voice_only(self, number_is_voice_only):
         """
         Sets the number_is_voice_only of this Iccv1tokensBillTo.
-        Indicates that the phone number provided is not capable of receiving text messages.
+        (Optional) Indicates that the phone number provided is not capable of receiving text messages.
 
         :param number_is_voice_only: The number_is_voice_only of this Iccv1tokensBillTo.
         :type: bool
@@ -244,7 +244,7 @@ class Iccv1tokensBillTo(object):
     def country(self):
         """
         Gets the country of this Iccv1tokensBillTo.
-        Consumer-provided country code. ISO 3166-1 alpha-2 country code.
+        (Required) Consumer-provided country code. ISO 3166-1 alpha-2 country code.
 
         :return: The country of this Iccv1tokensBillTo.
         :rtype: str
@@ -255,7 +255,7 @@ class Iccv1tokensBillTo(object):
     def country(self, country):
         """
         Sets the country of this Iccv1tokensBillTo.
-        Consumer-provided country code. ISO 3166-1 alpha-2 country code.
+        (Required) Consumer-provided country code. ISO 3166-1 alpha-2 country code.
 
         :param country: The country of this Iccv1tokensBillTo.
         :type: str

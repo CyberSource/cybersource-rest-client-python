@@ -114,7 +114,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData(object):
     def mandate_reference_data(self):
         """
         Gets the mandate_reference_data of this Iccv1instructionsinstructionIdcredentialsTransactionData.
-        Mandate Reference Data.
+        (Conditional) Mandate Reference Data.   Required with exactly one entry for purchase intents created with Credentials for instruction; optional for other purchase intents. 
 
         :return: The mandate_reference_data of this Iccv1instructionsinstructionIdcredentialsTransactionData.
         :rtype: list[Iccv1instructionsinstructionIdcredentialsMandateReferenceData]
@@ -125,7 +125,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData(object):
     def mandate_reference_data(self, mandate_reference_data):
         """
         Sets the mandate_reference_data of this Iccv1instructionsinstructionIdcredentialsTransactionData.
-        Mandate Reference Data.
+        (Conditional) Mandate Reference Data.   Required with exactly one entry for purchase intents created with Credentials for instruction; optional for other purchase intents. 
 
         :param mandate_reference_data: The mandate_reference_data of this Iccv1instructionsinstructionIdcredentialsTransactionData.
         :type: list[Iccv1instructionsinstructionIdcredentialsMandateReferenceData]
@@ -137,7 +137,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData(object):
     def type(self):
         """
         Gets the type of this Iccv1instructionsinstructionIdcredentialsTransactionData.
-        (Conditional) Type of the transaction. This field is used to determine the type of transaction and the associated processing rules.   Possible values:     - `PURCHASE` (Default)   - `BILL_PAYMENT`   - `MONEY_TRANSFER`   - `DISBURSEMENT`   - `P2P` 
+        (Conditional) Type of the transaction. This field is used to determine the type of transaction and the associated processing rules.   Possible values:     - `PURCHASE` (Default)   - `BILL_PAYMENT`   - `MONEY_TRANSFER`   - `DISBURSEMENT`   - `P2P`    Ignored for purchase intents created with Credentials for instruction. 
 
         :return: The type of this Iccv1instructionsinstructionIdcredentialsTransactionData.
         :rtype: str
@@ -148,7 +148,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData(object):
     def type(self, type):
         """
         Sets the type of this Iccv1instructionsinstructionIdcredentialsTransactionData.
-        (Conditional) Type of the transaction. This field is used to determine the type of transaction and the associated processing rules.   Possible values:     - `PURCHASE` (Default)   - `BILL_PAYMENT`   - `MONEY_TRANSFER`   - `DISBURSEMENT`   - `P2P` 
+        (Conditional) Type of the transaction. This field is used to determine the type of transaction and the associated processing rules.   Possible values:     - `PURCHASE` (Default)   - `BILL_PAYMENT`   - `MONEY_TRANSFER`   - `DISBURSEMENT`   - `P2P`    Ignored for purchase intents created with Credentials for instruction. 
 
         :param type: The type of this Iccv1instructionsinstructionIdcredentialsTransactionData.
         :type: str
@@ -181,7 +181,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData(object):
     def payment_service_provider_url(self):
         """
         Gets the payment_service_provider_url of this Iccv1instructionsinstructionIdcredentialsTransactionData.
-        (Conditional) URL of the payment service provider.
+        (Conditional) URL of the payment service provider. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The payment_service_provider_url of this Iccv1instructionsinstructionIdcredentialsTransactionData.
         :rtype: str
@@ -192,7 +192,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData(object):
     def payment_service_provider_url(self, payment_service_provider_url):
         """
         Sets the payment_service_provider_url of this Iccv1instructionsinstructionIdcredentialsTransactionData.
-        (Conditional) URL of the payment service provider.
+        (Conditional) URL of the payment service provider. Ignored for purchase intents created with Credentials for instruction.
 
         :param payment_service_provider_url: The payment_service_provider_url of this Iccv1instructionsinstructionIdcredentialsTransactionData.
         :type: str
@@ -204,7 +204,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData(object):
     def payment_service_provider_name(self):
         """
         Gets the payment_service_provider_name of this Iccv1instructionsinstructionIdcredentialsTransactionData.
-        (Conditional) Name of the payment service provider.
+        (Conditional) Name of the payment service provider. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The payment_service_provider_name of this Iccv1instructionsinstructionIdcredentialsTransactionData.
         :rtype: str
@@ -215,7 +215,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData(object):
     def payment_service_provider_name(self, payment_service_provider_name):
         """
         Sets the payment_service_provider_name of this Iccv1instructionsinstructionIdcredentialsTransactionData.
-        (Conditional) Name of the payment service provider.
+        (Conditional) Name of the payment service provider. Ignored for purchase intents created with Credentials for instruction.
 
         :param payment_service_provider_name: The payment_service_provider_name of this Iccv1instructionsinstructionIdcredentialsTransactionData.
         :type: str
@@ -227,7 +227,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData(object):
     def merchant_order_id(self):
         """
         Gets the merchant_order_id of this Iccv1instructionsinstructionIdcredentialsTransactionData.
-        (Conditional) Digital Payment Application generated order/invoice number corresponding to a Consumer purchase.
+        (Conditional) Digital Payment Application generated order/invoice number corresponding to a Consumer purchase. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The merchant_order_id of this Iccv1instructionsinstructionIdcredentialsTransactionData.
         :rtype: str
@@ -238,7 +238,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData(object):
     def merchant_order_id(self, merchant_order_id):
         """
         Sets the merchant_order_id of this Iccv1instructionsinstructionIdcredentialsTransactionData.
-        (Conditional) Digital Payment Application generated order/invoice number corresponding to a Consumer purchase.
+        (Conditional) Digital Payment Application generated order/invoice number corresponding to a Consumer purchase. Ignored for purchase intents created with Credentials for instruction.
 
         :param merchant_order_id: The merchant_order_id of this Iccv1instructionsinstructionIdcredentialsTransactionData.
         :type: str
@@ -292,6 +292,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData(object):
     def attachments(self):
         """
         Gets the attachments of this Iccv1instructionsinstructionIdcredentialsTransactionData.
+        (Optional) Ignored for purchase intents created with Credentials for instruction.
 
         :return: The attachments of this Iccv1instructionsinstructionIdcredentialsTransactionData.
         :rtype: list[Iccv1instructionsinstructionIdcredentialsAttachments]
@@ -302,6 +303,7 @@ class Iccv1instructionsinstructionIdcredentialsTransactionData(object):
     def attachments(self, attachments):
         """
         Sets the attachments of this Iccv1instructionsinstructionIdcredentialsTransactionData.
+        (Optional) Ignored for purchase intents created with Credentials for instruction.
 
         :param attachments: The attachments of this Iccv1instructionsinstructionIdcredentialsTransactionData.
         :type: list[Iccv1instructionsinstructionIdcredentialsAttachments]

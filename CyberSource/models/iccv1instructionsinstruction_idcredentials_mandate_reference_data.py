@@ -51,7 +51,7 @@ class Iccv1instructionsinstructionIdcredentialsMandateReferenceData(object):
     def mandate_id(self):
         """
         Gets the mandate_id of this Iccv1instructionsinstructionIdcredentialsMandateReferenceData.
-        (Conditional) Unique Mandate identifier associated with the Transaction.
+        (Conditional) Unique Mandate identifier associated with the Transaction. For purchase intents created with Credentials for instruction, must reference a mandate from the original instruction.
 
         :return: The mandate_id of this Iccv1instructionsinstructionIdcredentialsMandateReferenceData.
         :rtype: str
@@ -62,7 +62,7 @@ class Iccv1instructionsinstructionIdcredentialsMandateReferenceData(object):
     def mandate_id(self, mandate_id):
         """
         Sets the mandate_id of this Iccv1instructionsinstructionIdcredentialsMandateReferenceData.
-        (Conditional) Unique Mandate identifier associated with the Transaction.
+        (Conditional) Unique Mandate identifier associated with the Transaction. For purchase intents created with Credentials for instruction, must reference a mandate from the original instruction.
 
         :param mandate_id: The mandate_id of this Iccv1instructionsinstructionIdcredentialsMandateReferenceData.
         :type: str

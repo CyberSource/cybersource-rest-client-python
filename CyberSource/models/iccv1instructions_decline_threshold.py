@@ -47,16 +47,14 @@ class Iccv1instructionsDeclineThreshold(object):
         self._amount = None
         self._currency_code = None
 
-        if amount is not None:
-          self.amount = amount
-        if currency_code is not None:
-          self.currency_code = currency_code
+        self.amount = amount
+        self.currency_code = currency_code
 
     @property
     def amount(self):
         """
         Gets the amount of this Iccv1instructionsDeclineThreshold.
-        Transaction Decline Threshold amount.
+        (Required) Transaction Decline Threshold amount.
 
         :return: The amount of this Iccv1instructionsDeclineThreshold.
         :rtype: str
@@ -67,7 +65,7 @@ class Iccv1instructionsDeclineThreshold(object):
     def amount(self, amount):
         """
         Sets the amount of this Iccv1instructionsDeclineThreshold.
-        Transaction Decline Threshold amount.
+        (Required) Transaction Decline Threshold amount.
 
         :param amount: The amount of this Iccv1instructionsDeclineThreshold.
         :type: str
@@ -79,7 +77,7 @@ class Iccv1instructionsDeclineThreshold(object):
     def currency_code(self):
         """
         Gets the currency_code of this Iccv1instructionsDeclineThreshold.
-        ISO 4217 currency code. Currency in which the Transaction Decline Threshold amount is expressed.
+        (Required) Any 3-character ISO 4217 currency code is accepted; there is no additional currency restriction. Currency in which the Transaction Decline Threshold amount is expressed.
 
         :return: The currency_code of this Iccv1instructionsDeclineThreshold.
         :rtype: str
@@ -90,7 +88,7 @@ class Iccv1instructionsDeclineThreshold(object):
     def currency_code(self, currency_code):
         """
         Sets the currency_code of this Iccv1instructionsDeclineThreshold.
-        ISO 4217 currency code. Currency in which the Transaction Decline Threshold amount is expressed.
+        (Required) Any 3-character ISO 4217 currency code is accepted; there is no additional currency restriction. Currency in which the Transaction Decline Threshold amount is expressed.
 
         :param currency_code: The currency_code of this Iccv1instructionsDeclineThreshold.
         :type: str

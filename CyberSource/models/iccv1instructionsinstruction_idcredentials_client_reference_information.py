@@ -50,7 +50,7 @@ class Iccv1instructionsinstructionIdcredentialsClientReferenceInformation(object
     def code(self):
         """
         Gets the code of this Iccv1instructionsinstructionIdcredentialsClientReferenceInformation.
-        A distinct identifier for this order/line item. This ID will act as a reference to connect this line item with payment details,  payment transactions, and confirmation events. 
+        (Required) A distinct identifier for this order/line item. This ID will act as a reference to connect this line item with payment details,  payment transactions, and confirmation events. 
 
         :return: The code of this Iccv1instructionsinstructionIdcredentialsClientReferenceInformation.
         :rtype: str
@@ -61,7 +61,7 @@ class Iccv1instructionsinstructionIdcredentialsClientReferenceInformation(object
     def code(self, code):
         """
         Sets the code of this Iccv1instructionsinstructionIdcredentialsClientReferenceInformation.
-        A distinct identifier for this order/line item. This ID will act as a reference to connect this line item with payment details,  payment transactions, and confirmation events. 
+        (Required) A distinct identifier for this order/line item. This ID will act as a reference to connect this line item with payment details,  payment transactions, and confirmation events. 
 
         :param code: The code of this Iccv1instructionsinstructionIdcredentialsClientReferenceInformation.
         :type: str

@@ -18,6 +18,7 @@ from urllib.parse import quote
 from authenticationsdk.util.jwt.JWTUtility import get_rsa_public_key_from_jwk
 from authenticationsdk.util.jwt.JWTExceptions import InvalidJwkException
 from CyberSource.configuration import Configuration
+from authenticationsdk.util.GlobalLabelParameters import GlobalLabelParameters
 
 
 def fetch_public_key(kid, run_environment):
@@ -73,7 +74,15 @@ def fetch_public_key(kid, run_environment):
     
     try:
         # Make the HTTP GET request
-        response = http.request('GET', url, headers=headers)
+        response = http.request(
+            'GET',
+            url,
+            headers=headers,
+            timeout=urllib3.Timeout(
+                connect=GlobalLabelParameters.DEFAULT_CONNECT_TIMEOUT_SECONDS,
+                read=GlobalLabelParameters.DEFAULT_READ_TIMEOUT_SECONDS
+            )
+        )
         
         # Check if the request was successful
         if response.status not in range(200, 300):

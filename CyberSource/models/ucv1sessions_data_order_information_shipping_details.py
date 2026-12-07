@@ -31,26 +31,31 @@ class Ucv1sessionsDataOrderInformationShippingDetails(object):
     """
     swagger_types = {
         'shipping_method': 'str',
-        'ship_from_postal_code': 'str'
+        'ship_from_postal_code': 'str',
+        'shipping_preference': 'str'
     }
 
     attribute_map = {
         'shipping_method': 'shippingMethod',
-        'ship_from_postal_code': 'shipFromPostalCode'
+        'ship_from_postal_code': 'shipFromPostalCode',
+        'shipping_preference': 'shippingPreference'
     }
 
-    def __init__(self, shipping_method=None, ship_from_postal_code=None):
+    def __init__(self, shipping_method=None, ship_from_postal_code=None, shipping_preference=None):
         """
         Ucv1sessionsDataOrderInformationShippingDetails - a model defined in Swagger
         """
 
         self._shipping_method = None
         self._ship_from_postal_code = None
+        self._shipping_preference = None
 
         if shipping_method is not None:
           self.shipping_method = shipping_method
         if ship_from_postal_code is not None:
           self.ship_from_postal_code = ship_from_postal_code
+        if shipping_preference is not None:
+          self.shipping_preference = shipping_preference
 
     @property
     def shipping_method(self):
@@ -97,6 +102,29 @@ class Ucv1sessionsDataOrderInformationShippingDetails(object):
         """
 
         self._ship_from_postal_code = ship_from_postal_code
+
+    @property
+    def shipping_preference(self):
+        """
+        Gets the shipping_preference of this Ucv1sessionsDataOrderInformationShippingDetails.
+        Optional field that specifies how the shipping address is handled during PayPal checkout.  Possible values (case-sensitive): - `GET_FROM_FILE`: Uses the shipping address available from the customer's PayPal account. - `SET_PROVIDED_ADDRESS`: Uses the shipping address supplied in the `shipTo` object. The customer cannot change this address during PayPal checkout. A `shipTo` address must be provided when using this value; otherwise, PayPal will not be presented as an available payment option within Unified Checkout. - `NO_SHIPPING`: No shipping address is required. Use this value for transactions such as digital goods or services.  **Default behavior**  If `shippingPreference` is omitted: - If `requestShipping` = `false`, Unified Checkout uses `NO_SHIPPING`. - If `requestShipping` is `true` and a `shipTo` address is provided, Unified Checkout uses `SET_PROVIDED_ADDRESS`. - If `requestShipping` is `true` and no `shipTo` address is provided, Unified Checkout uses `GET_FROM_FILE`. 
+
+        :return: The shipping_preference of this Ucv1sessionsDataOrderInformationShippingDetails.
+        :rtype: str
+        """
+        return self._shipping_preference
+
+    @shipping_preference.setter
+    def shipping_preference(self, shipping_preference):
+        """
+        Sets the shipping_preference of this Ucv1sessionsDataOrderInformationShippingDetails.
+        Optional field that specifies how the shipping address is handled during PayPal checkout.  Possible values (case-sensitive): - `GET_FROM_FILE`: Uses the shipping address available from the customer's PayPal account. - `SET_PROVIDED_ADDRESS`: Uses the shipping address supplied in the `shipTo` object. The customer cannot change this address during PayPal checkout. A `shipTo` address must be provided when using this value; otherwise, PayPal will not be presented as an available payment option within Unified Checkout. - `NO_SHIPPING`: No shipping address is required. Use this value for transactions such as digital goods or services.  **Default behavior**  If `shippingPreference` is omitted: - If `requestShipping` = `false`, Unified Checkout uses `NO_SHIPPING`. - If `requestShipping` is `true` and a `shipTo` address is provided, Unified Checkout uses `SET_PROVIDED_ADDRESS`. - If `requestShipping` is `true` and no `shipTo` address is provided, Unified Checkout uses `GET_FROM_FILE`. 
+
+        :param shipping_preference: The shipping_preference of this Ucv1sessionsDataOrderInformationShippingDetails.
+        :type: str
+        """
+
+        self._shipping_preference = shipping_preference
 
     def to_dict(self):
         """
