@@ -75,6 +75,10 @@ class MerchantConfiguration:
         self.max_pool_size = GlobalLabelParameters.DEFAULT_MAX_POOL_SIZE
         self.max_keep_alive_delay = GlobalLabelParameters.DEFAULT_MAX_KEEP_ALIVE_DELAY
         self.max_keep_alive_idle_window = GlobalLabelParameters.DEFAULT_MAX_KEEP_ALIVE_IDLE_WINDOW
+        # Connect/read timeouts (in seconds) applied to every request so a stalled
+        # connection cannot hang indefinitely (urllib3 treats None as infinite).
+        self.connect_timeout = GlobalLabelParameters.DEFAULT_CONNECT_TIMEOUT_SECONDS
+        self.read_timeout = GlobalLabelParameters.DEFAULT_READ_TIMEOUT_SECONDS
         self.ssl_verify = None
         self.isSDK = False
 
@@ -302,6 +306,20 @@ class MerchantConfiguration:
         if value.get('maxKeepAliveIdleWindow') is not None:
             self.max_keep_alive_idle_window = value['maxKeepAliveIdleWindow']
 
+    def get_ConnectTimeout(self):
+        return self.connect_timeout
+
+    def set_ConnectTimeout(self, value):
+        if value.get('connectTimeout') is not None:
+            self.connect_timeout = value['connectTimeout']
+
+    def get_ReadTimeout(self):
+        return self.read_timeout
+
+    def set_ReadTimeout(self, value):
+        if value.get('readTimeout') is not None:
+            self.read_timeout = value['readTimeout']
+
     def set_SSL_verify(self, value):
         if not (value.get('ssl_verify') is None):
             self.ssl_verify = value['ssl_verify']
@@ -486,6 +504,8 @@ class MerchantConfiguration:
         self.set_MaxPoolSize(val)
         self.set_MaxKeepAliveDelay(val)
         self.set_MaxKeepAliveIdleWindow(val)
+        self.set_ConnectTimeout(val)
+        self.set_ReadTimeout(val)
         self.set_SSL_verify(val)
         self.set_enableResponseMleGlobally(val)
         self.set_responseMleKID(val)
@@ -708,6 +728,14 @@ class MerchantConfiguration:
         if not isinstance(self.max_keep_alive_idle_window, numbers.Number):
             self.max_keep_alive_idle_window = GlobalLabelParameters.DEFAULT_MAX_KEEP_ALIVE_IDLE_WINDOW
             self.logger.error(f"maxKeepAliveIdleWindow is not a number. Using Default Value : {GlobalLabelParameters.DEFAULT_MAX_KEEP_ALIVE_IDLE_WINDOW}")
+
+        if not isinstance(self.connect_timeout, numbers.Number) or self.connect_timeout <= 0:
+            self.connect_timeout = GlobalLabelParameters.DEFAULT_CONNECT_TIMEOUT_SECONDS
+            self.logger.error(f"connectTimeout is not a positive number. Using Default Value : {GlobalLabelParameters.DEFAULT_CONNECT_TIMEOUT_SECONDS}")
+
+        if not isinstance(self.read_timeout, numbers.Number) or self.read_timeout <= 0:
+            self.read_timeout = GlobalLabelParameters.DEFAULT_READ_TIMEOUT_SECONDS
+            self.logger.error(f"readTimeout is not a positive number. Using Default Value : {GlobalLabelParameters.DEFAULT_READ_TIMEOUT_SECONDS}")
 
     def check_key_file(self):
         if not(self.key_file_name and self.key_file_name.strip()):

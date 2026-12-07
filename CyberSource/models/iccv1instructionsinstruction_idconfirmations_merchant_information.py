@@ -32,16 +32,18 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation(object):
     swagger_types = {
         'merchant_id': 'str',
         'merchant_name': 'str',
-        'category_code': 'str'
+        'category_code': 'str',
+        'merchant_descriptor': 'Iccv1instructionsinstructionIdconfirmationsMerchantInformationMerchantDescriptor'
     }
 
     attribute_map = {
         'merchant_id': 'merchantId',
         'merchant_name': 'merchantName',
-        'category_code': 'categoryCode'
+        'category_code': 'categoryCode',
+        'merchant_descriptor': 'merchantDescriptor'
     }
 
-    def __init__(self, merchant_id=None, merchant_name=None, category_code=None):
+    def __init__(self, merchant_id=None, merchant_name=None, category_code=None, merchant_descriptor=None):
         """
         Iccv1instructionsinstructionIdconfirmationsMerchantInformation - a model defined in Swagger
         """
@@ -49,6 +51,7 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation(object):
         self._merchant_id = None
         self._merchant_name = None
         self._category_code = None
+        self._merchant_descriptor = None
 
         if merchant_id is not None:
           self.merchant_id = merchant_id
@@ -56,12 +59,14 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation(object):
           self.merchant_name = merchant_name
         if category_code is not None:
           self.category_code = category_code
+        if merchant_descriptor is not None:
+          self.merchant_descriptor = merchant_descriptor
 
     @property
     def merchant_id(self):
         """
         Gets the merchant_id of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
-        Reference identifier of the Merchant
+        (Optional) Reference identifier of the Merchant
 
         :return: The merchant_id of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
         :rtype: str
@@ -72,7 +77,7 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation(object):
     def merchant_id(self, merchant_id):
         """
         Sets the merchant_id of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
-        Reference identifier of the Merchant
+        (Optional) Reference identifier of the Merchant
 
         :param merchant_id: The merchant_id of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
         :type: str
@@ -84,7 +89,7 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation(object):
     def merchant_name(self):
         """
         Gets the merchant_name of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
-        Merchant name
+        (Optional) Merchant name
 
         :return: The merchant_name of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
         :rtype: str
@@ -95,7 +100,7 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation(object):
     def merchant_name(self, merchant_name):
         """
         Sets the merchant_name of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
-        Merchant name
+        (Optional) Merchant name
 
         :param merchant_name: The merchant_name of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
         :type: str
@@ -107,7 +112,7 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation(object):
     def category_code(self):
         """
         Gets the category_code of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
-        Merchant Category Code (MCC). Describes the merchant's type of business, product or service
+        (Optional) Merchant Category Code (MCC). Describes the merchant's type of business, product or service. Ignored for purchase intents created with Credentials for instruction.
 
         :return: The category_code of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
         :rtype: str
@@ -118,13 +123,34 @@ class Iccv1instructionsinstructionIdconfirmationsMerchantInformation(object):
     def category_code(self, category_code):
         """
         Sets the category_code of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
-        Merchant Category Code (MCC). Describes the merchant's type of business, product or service
+        (Optional) Merchant Category Code (MCC). Describes the merchant's type of business, product or service. Ignored for purchase intents created with Credentials for instruction.
 
         :param category_code: The category_code of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
         :type: str
         """
 
         self._category_code = category_code
+
+    @property
+    def merchant_descriptor(self):
+        """
+        Gets the merchant_descriptor of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
+
+        :return: The merchant_descriptor of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
+        :rtype: Iccv1instructionsinstructionIdconfirmationsMerchantInformationMerchantDescriptor
+        """
+        return self._merchant_descriptor
+
+    @merchant_descriptor.setter
+    def merchant_descriptor(self, merchant_descriptor):
+        """
+        Sets the merchant_descriptor of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
+
+        :param merchant_descriptor: The merchant_descriptor of this Iccv1instructionsinstructionIdconfirmationsMerchantInformation.
+        :type: Iccv1instructionsinstructionIdconfirmationsMerchantInformationMerchantDescriptor
+        """
+
+        self._merchant_descriptor = merchant_descriptor
 
     def to_dict(self):
         """

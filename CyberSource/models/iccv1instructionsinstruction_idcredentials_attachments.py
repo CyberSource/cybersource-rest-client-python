@@ -50,18 +50,15 @@ class Iccv1instructionsinstructionIdcredentialsAttachments(object):
         self._content_type = None
         self._content = None
 
-        if name is not None:
-          self.name = name
-        if content_type is not None:
-          self.content_type = content_type
-        if content is not None:
-          self.content = content
+        self.name = name
+        self.content_type = content_type
+        self.content = content
 
     @property
     def name(self):
         """
         Gets the name of this Iccv1instructionsinstructionIdcredentialsAttachments.
-        Type/Name of the image. For example - product, payment confirmation, cart etc.
+        (Required when an attachment is sent) Type/Name of the image. For example - product, payment confirmation, cart etc.
 
         :return: The name of this Iccv1instructionsinstructionIdcredentialsAttachments.
         :rtype: str
@@ -72,7 +69,7 @@ class Iccv1instructionsinstructionIdcredentialsAttachments(object):
     def name(self, name):
         """
         Sets the name of this Iccv1instructionsinstructionIdcredentialsAttachments.
-        Type/Name of the image. For example - product, payment confirmation, cart etc.
+        (Required when an attachment is sent) Type/Name of the image. For example - product, payment confirmation, cart etc.
 
         :param name: The name of this Iccv1instructionsinstructionIdcredentialsAttachments.
         :type: str
@@ -84,7 +81,7 @@ class Iccv1instructionsinstructionIdcredentialsAttachments(object):
     def content_type(self):
         """
         Gets the content_type of this Iccv1instructionsinstructionIdcredentialsAttachments.
-        Content Type of the image. For example - image/jpeg, image/png, application/pdf etc.
+        (Required when an attachment is sent) Content Type of the image. For example - image/jpeg, image/png, application/pdf etc.
 
         :return: The content_type of this Iccv1instructionsinstructionIdcredentialsAttachments.
         :rtype: str
@@ -95,7 +92,7 @@ class Iccv1instructionsinstructionIdcredentialsAttachments(object):
     def content_type(self, content_type):
         """
         Sets the content_type of this Iccv1instructionsinstructionIdcredentialsAttachments.
-        Content Type of the image. For example - image/jpeg, image/png, application/pdf etc.
+        (Required when an attachment is sent) Content Type of the image. For example - image/jpeg, image/png, application/pdf etc.
 
         :param content_type: The content_type of this Iccv1instructionsinstructionIdcredentialsAttachments.
         :type: str
@@ -107,7 +104,7 @@ class Iccv1instructionsinstructionIdcredentialsAttachments(object):
     def content(self):
         """
         Gets the content of this Iccv1instructionsinstructionIdcredentialsAttachments.
-        Image(Binary) in Base64 encoded with no padding.
+        (Required when an attachment is sent) Image(Binary) in Base64 encoded with no padding.
 
         :return: The content of this Iccv1instructionsinstructionIdcredentialsAttachments.
         :rtype: str
@@ -118,7 +115,7 @@ class Iccv1instructionsinstructionIdcredentialsAttachments(object):
     def content(self, content):
         """
         Sets the content of this Iccv1instructionsinstructionIdcredentialsAttachments.
-        Image(Binary) in Base64 encoded with no padding.
+        (Required when an attachment is sent) Image(Binary) in Base64 encoded with no padding.
 
         :param content: The content of this Iccv1instructionsinstructionIdcredentialsAttachments.
         :type: str

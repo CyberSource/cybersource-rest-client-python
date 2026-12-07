@@ -40,7 +40,7 @@ class VpriTransactionInsightsAdditionalDataCardBinData(object):
         'card_product_id': 'str',
         'card_product_description': 'str',
         'status': 'str',
-        'warnings': 'list[UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsightsInsightsWarnings]'
+        'warnings': 'list[VpriInsightWarnings]'
     }
 
     attribute_map = {
@@ -334,7 +334,7 @@ class VpriTransactionInsightsAdditionalDataCardBinData(object):
         BIN-lookup-specific warnings. An empty array indicates a clean lookup. Warning codes include BIN_NO_MATCH, BIN_INPUT_MISSING, BIN_LOOKUP_ERROR, BIN_AMBIGUOUS, BIN_LOOKUP_INPUT_ERROR.
 
         :return: The warnings of this VpriTransactionInsightsAdditionalDataCardBinData.
-        :rtype: list[UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsightsInsightsWarnings]
+        :rtype: list[VpriInsightWarnings]
         """
         return self._warnings
 
@@ -345,7 +345,7 @@ class VpriTransactionInsightsAdditionalDataCardBinData(object):
         BIN-lookup-specific warnings. An empty array indicates a clean lookup. Warning codes include BIN_NO_MATCH, BIN_INPUT_MISSING, BIN_LOOKUP_ERROR, BIN_AMBIGUOUS, BIN_LOOKUP_INPUT_ERROR.
 
         :param warnings: The warnings of this VpriTransactionInsightsAdditionalDataCardBinData.
-        :type: list[UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsightsInsightsWarnings]
+        :type: list[VpriInsightWarnings]
         """
 
         self._warnings = warnings

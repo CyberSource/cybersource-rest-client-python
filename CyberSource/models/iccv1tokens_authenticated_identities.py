@@ -60,7 +60,7 @@ class Iccv1tokensAuthenticatedIdentities(object):
     def data(self):
         """
         Gets the data of this Iccv1tokensAuthenticatedIdentities.
-        Data related to the authenticated identity.
+        (Optional) Data related to the authenticated identity.
 
         :return: The data of this Iccv1tokensAuthenticatedIdentities.
         :rtype: str
@@ -71,7 +71,7 @@ class Iccv1tokensAuthenticatedIdentities(object):
     def data(self, data):
         """
         Sets the data of this Iccv1tokensAuthenticatedIdentities.
-        Data related to the authenticated identity.
+        (Optional) Data related to the authenticated identity.
 
         :param data: The data of this Iccv1tokensAuthenticatedIdentities.
         :type: str
@@ -83,7 +83,7 @@ class Iccv1tokensAuthenticatedIdentities(object):
     def provider(self):
         """
         Gets the provider of this Iccv1tokensAuthenticatedIdentities.
-        Provider of the authenticated identity.
+        (Optional) Provider of the authenticated identity.
 
         :return: The provider of this Iccv1tokensAuthenticatedIdentities.
         :rtype: str
@@ -94,7 +94,7 @@ class Iccv1tokensAuthenticatedIdentities(object):
     def provider(self, provider):
         """
         Sets the provider of this Iccv1tokensAuthenticatedIdentities.
-        Provider of the authenticated identity.
+        (Optional) Provider of the authenticated identity.
 
         :param provider: The provider of this Iccv1tokensAuthenticatedIdentities.
         :type: str
@@ -106,7 +106,7 @@ class Iccv1tokensAuthenticatedIdentities(object):
     def id(self):
         """
         Gets the id of this Iccv1tokensAuthenticatedIdentities.
-        This is a distinctive and non-transparent identifier provided by VISA for correlation purposes in the previous, related API.   Field Mapping when authenticationMethodType is 'FIDO2':     - On Success: FidoResponse.identifier   - On Error: AuthContext.identifier 
+        (Required) This is a distinctive and non-transparent identifier provided by VISA for correlation purposes in the previous, related API.   Field Mapping when authenticationMethodType is 'FIDO2':     - On Success: FidoResponse.identifier   - On Error: AuthContext.identifier 
 
         :return: The id of this Iccv1tokensAuthenticatedIdentities.
         :rtype: str
@@ -117,7 +117,7 @@ class Iccv1tokensAuthenticatedIdentities(object):
     def id(self, id):
         """
         Sets the id of this Iccv1tokensAuthenticatedIdentities.
-        This is a distinctive and non-transparent identifier provided by VISA for correlation purposes in the previous, related API.   Field Mapping when authenticationMethodType is 'FIDO2':     - On Success: FidoResponse.identifier   - On Error: AuthContext.identifier 
+        (Required) This is a distinctive and non-transparent identifier provided by VISA for correlation purposes in the previous, related API.   Field Mapping when authenticationMethodType is 'FIDO2':     - On Success: FidoResponse.identifier   - On Error: AuthContext.identifier 
 
         :param id: The id of this Iccv1tokensAuthenticatedIdentities.
         :type: str

@@ -51,7 +51,7 @@ class Iccv1tokensPaymentInformationCustomer(object):
     def id(self):
         """
         Gets the id of this Iccv1tokensPaymentInformationCustomer.
-        Unique identifier for the Customer token used in the transaction.
+        (Optional) Unique identifier for the Customer token used in the transaction.
 
         :return: The id of this Iccv1tokensPaymentInformationCustomer.
         :rtype: str
@@ -62,7 +62,7 @@ class Iccv1tokensPaymentInformationCustomer(object):
     def id(self, id):
         """
         Sets the id of this Iccv1tokensPaymentInformationCustomer.
-        Unique identifier for the Customer token used in the transaction.
+        (Optional) Unique identifier for the Customer token used in the transaction.
 
         :param id: The id of this Iccv1tokensPaymentInformationCustomer.
         :type: str

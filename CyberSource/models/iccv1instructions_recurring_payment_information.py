@@ -51,7 +51,7 @@ class Iccv1instructionsRecurringPaymentInformation(object):
     def occurrence(self):
         """
         Gets the occurrence of this Iccv1instructionsRecurringPaymentInformation.
-        Frequency of the transaction.   Possible values:     - `WEEKLY`   - `MONTHLY`   - `YEARLY` 
+        (Optional) Frequency of the transaction.   Possible values:     - `WEEKLY`   - `MONTHLY`   - `YEARLY` 
 
         :return: The occurrence of this Iccv1instructionsRecurringPaymentInformation.
         :rtype: str
@@ -62,7 +62,7 @@ class Iccv1instructionsRecurringPaymentInformation(object):
     def occurrence(self, occurrence):
         """
         Sets the occurrence of this Iccv1instructionsRecurringPaymentInformation.
-        Frequency of the transaction.   Possible values:     - `WEEKLY`   - `MONTHLY`   - `YEARLY` 
+        (Optional) Frequency of the transaction.   Possible values:     - `WEEKLY`   - `MONTHLY`   - `YEARLY` 
 
         :param occurrence: The occurrence of this Iccv1instructionsRecurringPaymentInformation.
         :type: str

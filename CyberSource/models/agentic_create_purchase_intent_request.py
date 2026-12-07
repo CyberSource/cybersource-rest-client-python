@@ -36,6 +36,7 @@ class AgenticCreatePurchaseIntentRequest(object):
         'assurance_data': 'list[Iccv1tokensAssuranceData]',
         'mandates': 'list[Iccv1instructionsMandates]',
         'buyer_information': 'Iccv1tokensBuyerInformation',
+        'consumer': 'Iccv1autofillConsumer',
         'is_recurring': 'bool',
         'consumer_prompt': 'str'
     }
@@ -47,11 +48,12 @@ class AgenticCreatePurchaseIntentRequest(object):
         'assurance_data': 'assuranceData',
         'mandates': 'mandates',
         'buyer_information': 'buyerInformation',
+        'consumer': 'consumer',
         'is_recurring': 'isRecurring',
         'consumer_prompt': 'consumerPrompt'
     }
 
-    def __init__(self, client_correlation_id=None, payment_information=None, device_information=None, assurance_data=None, mandates=None, buyer_information=None, is_recurring=None, consumer_prompt=None):
+    def __init__(self, client_correlation_id=None, payment_information=None, device_information=None, assurance_data=None, mandates=None, buyer_information=None, consumer=None, is_recurring=None, consumer_prompt=None):
         """
         AgenticCreatePurchaseIntentRequest - a model defined in Swagger
         """
@@ -62,6 +64,7 @@ class AgenticCreatePurchaseIntentRequest(object):
         self._assurance_data = None
         self._mandates = None
         self._buyer_information = None
+        self._consumer = None
         self._is_recurring = None
         self._consumer_prompt = None
 
@@ -72,6 +75,8 @@ class AgenticCreatePurchaseIntentRequest(object):
         self.mandates = mandates
         if buyer_information is not None:
           self.buyer_information = buyer_information
+        if consumer is not None:
+          self.consumer = consumer
         if is_recurring is not None:
           self.is_recurring = is_recurring
         if consumer_prompt is not None:
@@ -81,7 +86,7 @@ class AgenticCreatePurchaseIntentRequest(object):
     def client_correlation_id(self):
         """
         Gets the client_correlation_id of this AgenticCreatePurchaseIntentRequest.
-        Client Correlation Id used during the tokenization or during FIDO assertion.
+        (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
 
         :return: The client_correlation_id of this AgenticCreatePurchaseIntentRequest.
         :rtype: str
@@ -92,7 +97,7 @@ class AgenticCreatePurchaseIntentRequest(object):
     def client_correlation_id(self, client_correlation_id):
         """
         Sets the client_correlation_id of this AgenticCreatePurchaseIntentRequest.
-        Client Correlation Id used during the tokenization or during FIDO assertion.
+        (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
 
         :param client_correlation_id: The client_correlation_id of this AgenticCreatePurchaseIntentRequest.
         :type: str
@@ -146,7 +151,7 @@ class AgenticCreatePurchaseIntentRequest(object):
     def assurance_data(self):
         """
         Gets the assurance_data of this AgenticCreatePurchaseIntentRequest.
-        Assurance data.
+        (Required) At least one entry must be provided. Your integration must populate these values; they are not populated automatically (for example, by the payment iframe). A FIDO (Passkey) assertion is valid for 8 minutes. If it has expired, re-authenticate the consumer with Passkey to obtain a new assertion before calling this operation. 
 
         :return: The assurance_data of this AgenticCreatePurchaseIntentRequest.
         :rtype: list[Iccv1tokensAssuranceData]
@@ -157,7 +162,7 @@ class AgenticCreatePurchaseIntentRequest(object):
     def assurance_data(self, assurance_data):
         """
         Sets the assurance_data of this AgenticCreatePurchaseIntentRequest.
-        Assurance data.
+        (Required) At least one entry must be provided. Your integration must populate these values; they are not populated automatically (for example, by the payment iframe). A FIDO (Passkey) assertion is valid for 8 minutes. If it has expired, re-authenticate the consumer with Passkey to obtain a new assertion before calling this operation. 
 
         :param assurance_data: The assurance_data of this AgenticCreatePurchaseIntentRequest.
         :type: list[Iccv1tokensAssuranceData]
@@ -169,7 +174,7 @@ class AgenticCreatePurchaseIntentRequest(object):
     def mandates(self):
         """
         Gets the mandates of this AgenticCreatePurchaseIntentRequest.
-        Mandate data.
+        (Required) Mandate data.
 
         :return: The mandates of this AgenticCreatePurchaseIntentRequest.
         :rtype: list[Iccv1instructionsMandates]
@@ -180,7 +185,7 @@ class AgenticCreatePurchaseIntentRequest(object):
     def mandates(self, mandates):
         """
         Sets the mandates of this AgenticCreatePurchaseIntentRequest.
-        Mandate data.
+        (Required) Mandate data.
 
         :param mandates: The mandates of this AgenticCreatePurchaseIntentRequest.
         :type: list[Iccv1instructionsMandates]
@@ -210,10 +215,31 @@ class AgenticCreatePurchaseIntentRequest(object):
         self._buyer_information = buyer_information
 
     @property
+    def consumer(self):
+        """
+        Gets the consumer of this AgenticCreatePurchaseIntentRequest.
+
+        :return: The consumer of this AgenticCreatePurchaseIntentRequest.
+        :rtype: Iccv1autofillConsumer
+        """
+        return self._consumer
+
+    @consumer.setter
+    def consumer(self, consumer):
+        """
+        Sets the consumer of this AgenticCreatePurchaseIntentRequest.
+
+        :param consumer: The consumer of this AgenticCreatePurchaseIntentRequest.
+        :type: Iccv1autofillConsumer
+        """
+
+        self._consumer = consumer
+
+    @property
     def is_recurring(self):
         """
         Gets the is_recurring of this AgenticCreatePurchaseIntentRequest.
-        Indicates whether the transaction is recurring. Default value is false.
+        (Optional) Indicates whether the transaction is recurring. Default value is false.
 
         :return: The is_recurring of this AgenticCreatePurchaseIntentRequest.
         :rtype: bool
@@ -224,7 +250,7 @@ class AgenticCreatePurchaseIntentRequest(object):
     def is_recurring(self, is_recurring):
         """
         Sets the is_recurring of this AgenticCreatePurchaseIntentRequest.
-        Indicates whether the transaction is recurring. Default value is false.
+        (Optional) Indicates whether the transaction is recurring. Default value is false.
 
         :param is_recurring: The is_recurring of this AgenticCreatePurchaseIntentRequest.
         :type: bool
@@ -236,7 +262,7 @@ class AgenticCreatePurchaseIntentRequest(object):
     def consumer_prompt(self):
         """
         Gets the consumer_prompt of this AgenticCreatePurchaseIntentRequest.
-        Recap - A summary or condensed version of user prompts that leads to the purchase.
+        (Optional) Recap - A summary or condensed version of user prompts that leads to the purchase.
 
         :return: The consumer_prompt of this AgenticCreatePurchaseIntentRequest.
         :rtype: str
@@ -247,7 +273,7 @@ class AgenticCreatePurchaseIntentRequest(object):
     def consumer_prompt(self, consumer_prompt):
         """
         Sets the consumer_prompt of this AgenticCreatePurchaseIntentRequest.
-        Recap - A summary or condensed version of user prompts that leads to the purchase.
+        (Optional) Recap - A summary or condensed version of user prompts that leads to the purchase.
 
         :param consumer_prompt: The consumer_prompt of this AgenticCreatePurchaseIntentRequest.
         :type: str

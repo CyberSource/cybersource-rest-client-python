@@ -31,6 +31,7 @@ class Ptsv2paymentsBuyerInformation(object):
     """
     swagger_types = {
         'merchant_customer_id': 'str',
+        'customer_account_id': 'str',
         'date_of_birth': 'str',
         'vat_registration_number': 'str',
         'company_tax_id': 'str',
@@ -46,6 +47,7 @@ class Ptsv2paymentsBuyerInformation(object):
 
     attribute_map = {
         'merchant_customer_id': 'merchantCustomerId',
+        'customer_account_id': 'customerAccountId',
         'date_of_birth': 'dateOfBirth',
         'vat_registration_number': 'vatRegistrationNumber',
         'company_tax_id': 'companyTaxId',
@@ -59,12 +61,13 @@ class Ptsv2paymentsBuyerInformation(object):
         'loyalty': 'loyalty'
     }
 
-    def __init__(self, merchant_customer_id=None, date_of_birth=None, vat_registration_number=None, company_tax_id=None, personal_identification=None, hashed_password=None, gender=None, language=None, note_to_seller=None, mobile_phone=None, wallet_id=None, loyalty=None):
+    def __init__(self, merchant_customer_id=None, customer_account_id=None, date_of_birth=None, vat_registration_number=None, company_tax_id=None, personal_identification=None, hashed_password=None, gender=None, language=None, note_to_seller=None, mobile_phone=None, wallet_id=None, loyalty=None):
         """
         Ptsv2paymentsBuyerInformation - a model defined in Swagger
         """
 
         self._merchant_customer_id = None
+        self._customer_account_id = None
         self._date_of_birth = None
         self._vat_registration_number = None
         self._company_tax_id = None
@@ -79,6 +82,8 @@ class Ptsv2paymentsBuyerInformation(object):
 
         if merchant_customer_id is not None:
           self.merchant_customer_id = merchant_customer_id
+        if customer_account_id is not None:
+          self.customer_account_id = customer_account_id
         if date_of_birth is not None:
           self.date_of_birth = date_of_birth
         if vat_registration_number is not None:
@@ -124,6 +129,29 @@ class Ptsv2paymentsBuyerInformation(object):
         """
 
         self._merchant_customer_id = merchant_customer_id
+
+    @property
+    def customer_account_id(self):
+        """
+        Gets the customer_account_id of this Ptsv2paymentsBuyerInformation.
+        Your identifier for the customer, used to identify the customer account associated with the transaction. 
+
+        :return: The customer_account_id of this Ptsv2paymentsBuyerInformation.
+        :rtype: str
+        """
+        return self._customer_account_id
+
+    @customer_account_id.setter
+    def customer_account_id(self, customer_account_id):
+        """
+        Sets the customer_account_id of this Ptsv2paymentsBuyerInformation.
+        Your identifier for the customer, used to identify the customer account associated with the transaction. 
+
+        :param customer_account_id: The customer_account_id of this Ptsv2paymentsBuyerInformation.
+        :type: str
+        """
+
+        self._customer_account_id = customer_account_id
 
     @property
     def date_of_birth(self):

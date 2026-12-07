@@ -33,19 +33,27 @@ class AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete(ob
         'client_correlation_id': 'str',
         'instruction_id': 'str',
         'status': 'str',
-        'authorization': 'str',
-        'signed_payload': 'str'
+        'signed_payload': 'str',
+        'network': 'str',
+        'pan_last_four': 'str',
+        'pan_expiration_month': 'str',
+        'pan_expiration_year': 'str',
+        'payment_account_reference': 'str'
     }
 
     attribute_map = {
         'client_correlation_id': 'clientCorrelationId',
         'instruction_id': 'instructionId',
         'status': 'status',
-        'authorization': 'authorization',
-        'signed_payload': 'signedPayload'
+        'signed_payload': 'signedPayload',
+        'network': 'network',
+        'pan_last_four': 'panLastFour',
+        'pan_expiration_month': 'panExpirationMonth',
+        'pan_expiration_year': 'panExpirationYear',
+        'payment_account_reference': 'paymentAccountReference'
     }
 
-    def __init__(self, client_correlation_id=None, instruction_id=None, status=None, authorization=None, signed_payload=None):
+    def __init__(self, client_correlation_id=None, instruction_id=None, status=None, signed_payload=None, network=None, pan_last_four=None, pan_expiration_month=None, pan_expiration_year=None, payment_account_reference=None):
         """
         AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete - a model defined in Swagger
         """
@@ -53,17 +61,29 @@ class AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete(ob
         self._client_correlation_id = None
         self._instruction_id = None
         self._status = None
-        self._authorization = None
         self._signed_payload = None
+        self._network = None
+        self._pan_last_four = None
+        self._pan_expiration_month = None
+        self._pan_expiration_year = None
+        self._payment_account_reference = None
 
         self.client_correlation_id = client_correlation_id
         self.instruction_id = instruction_id
         if status is not None:
           self.status = status
-        if authorization is not None:
-          self.authorization = authorization
         if signed_payload is not None:
           self.signed_payload = signed_payload
+        if network is not None:
+          self.network = network
+        if pan_last_four is not None:
+          self.pan_last_four = pan_last_four
+        if pan_expiration_month is not None:
+          self.pan_expiration_month = pan_expiration_month
+        if pan_expiration_year is not None:
+          self.pan_expiration_year = pan_expiration_year
+        if payment_account_reference is not None:
+          self.payment_account_reference = payment_account_reference
 
     @property
     def client_correlation_id(self):
@@ -115,7 +135,7 @@ class AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete(ob
     def status(self):
         """
         Gets the status of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
-        Status of the Retrieve Payment Credentials request.
+        Status of the Retrieve Payment Credentials request.   Possible values:   - `COMPLETED` - the signed payload is present and ready for use by the merchant's payment processor. 
 
         :return: The status of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
         :rtype: str
@@ -126,36 +146,13 @@ class AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete(ob
     def status(self, status):
         """
         Sets the status of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
-        Status of the Retrieve Payment Credentials request.
+        Status of the Retrieve Payment Credentials request.   Possible values:   - `COMPLETED` - the signed payload is present and ready for use by the merchant's payment processor. 
 
         :param status: The status of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
         :type: str
         """
 
         self._status = status
-
-    @property
-    def authorization(self):
-        """
-        Gets the authorization of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
-        First Party Authorization Token/code.
-
-        :return: The authorization of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
-        :rtype: str
-        """
-        return self._authorization
-
-    @authorization.setter
-    def authorization(self, authorization):
-        """
-        Sets the authorization of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
-        First Party Authorization Token/code.
-
-        :param authorization: The authorization of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
-        :type: str
-        """
-
-        self._authorization = authorization
 
     @property
     def signed_payload(self):
@@ -179,6 +176,121 @@ class AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete(ob
         """
 
         self._signed_payload = signed_payload
+
+    @property
+    def network(self):
+        """
+        Gets the network of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        Card network of the credential. Returned for purchase intents created with Credentials for instruction.
+
+        :return: The network of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        :rtype: str
+        """
+        return self._network
+
+    @network.setter
+    def network(self, network):
+        """
+        Sets the network of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        Card network of the credential. Returned for purchase intents created with Credentials for instruction.
+
+        :param network: The network of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        :type: str
+        """
+
+        self._network = network
+
+    @property
+    def pan_last_four(self):
+        """
+        Gets the pan_last_four of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        Last four digits of the card number. Returned for purchase intents created with Credentials for instruction.
+
+        :return: The pan_last_four of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        :rtype: str
+        """
+        return self._pan_last_four
+
+    @pan_last_four.setter
+    def pan_last_four(self, pan_last_four):
+        """
+        Sets the pan_last_four of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        Last four digits of the card number. Returned for purchase intents created with Credentials for instruction.
+
+        :param pan_last_four: The pan_last_four of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        :type: str
+        """
+
+        self._pan_last_four = pan_last_four
+
+    @property
+    def pan_expiration_month(self):
+        """
+        Gets the pan_expiration_month of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        Card expiration month, 2 digits. Returned for purchase intents created with Credentials for instruction.
+
+        :return: The pan_expiration_month of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        :rtype: str
+        """
+        return self._pan_expiration_month
+
+    @pan_expiration_month.setter
+    def pan_expiration_month(self, pan_expiration_month):
+        """
+        Sets the pan_expiration_month of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        Card expiration month, 2 digits. Returned for purchase intents created with Credentials for instruction.
+
+        :param pan_expiration_month: The pan_expiration_month of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        :type: str
+        """
+
+        self._pan_expiration_month = pan_expiration_month
+
+    @property
+    def pan_expiration_year(self):
+        """
+        Gets the pan_expiration_year of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        Card expiration year, 4 digits. Returned for purchase intents created with Credentials for instruction.
+
+        :return: The pan_expiration_year of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        :rtype: str
+        """
+        return self._pan_expiration_year
+
+    @pan_expiration_year.setter
+    def pan_expiration_year(self, pan_expiration_year):
+        """
+        Sets the pan_expiration_year of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        Card expiration year, 4 digits. Returned for purchase intents created with Credentials for instruction.
+
+        :param pan_expiration_year: The pan_expiration_year of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        :type: str
+        """
+
+        self._pan_expiration_year = pan_expiration_year
+
+    @property
+    def payment_account_reference(self):
+        """
+        Gets the payment_account_reference of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        Payment Account Reference, returned when available, for purchase intents created with Credentials for instruction.
+
+        :return: The payment_account_reference of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        :rtype: str
+        """
+        return self._payment_account_reference
+
+    @payment_account_reference.setter
+    def payment_account_reference(self, payment_account_reference):
+        """
+        Sets the payment_account_reference of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        Payment Account Reference, returned when available, for purchase intents created with Credentials for instruction.
+
+        :param payment_account_reference: The payment_account_reference of this AgenticRetrievePaymentCredentialsResponse200TransactionResponseComplete.
+        :type: str
+        """
+
+        self._payment_account_reference = payment_account_reference
 
     def to_dict(self):
         """

@@ -37,7 +37,7 @@ class PtsV2PaymentsRefundPost201Response(object):
         'reconciliation_id': 'str',
         'client_reference_information': 'PtsV2PaymentsRefundPost201ResponseClientReferenceInformation',
         'refund_amount_details': 'PtsV2PaymentsRefundPost201ResponseRefundAmountDetails',
-        'processing_information': 'PtsV2PaymentsCapturesPost201ResponseProcessingInformation',
+        'processing_information': 'PtsV2PaymentsRefundPost201ResponseProcessingInformation',
         'processor_information': 'PtsV2PaymentsRefundPost201ResponseProcessorInformation',
         'order_information': 'PtsV2PaymentsRefundPost201ResponseOrderInformation',
         'point_of_sale_information': 'PtsV2PaymentsCapturesPost201ResponsePointOfSaleInformation',
@@ -263,7 +263,7 @@ class PtsV2PaymentsRefundPost201Response(object):
         Gets the processing_information of this PtsV2PaymentsRefundPost201Response.
 
         :return: The processing_information of this PtsV2PaymentsRefundPost201Response.
-        :rtype: PtsV2PaymentsCapturesPost201ResponseProcessingInformation
+        :rtype: PtsV2PaymentsRefundPost201ResponseProcessingInformation
         """
         return self._processing_information
 
@@ -273,7 +273,7 @@ class PtsV2PaymentsRefundPost201Response(object):
         Sets the processing_information of this PtsV2PaymentsRefundPost201Response.
 
         :param processing_information: The processing_information of this PtsV2PaymentsRefundPost201Response.
-        :type: PtsV2PaymentsCapturesPost201ResponseProcessingInformation
+        :type: PtsV2PaymentsRefundPost201ResponseProcessingInformation
         """
 
         self._processing_information = processing_information

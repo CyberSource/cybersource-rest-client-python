@@ -81,7 +81,7 @@ class IccLineItemPolicies(object):
     def terms_and_conditions(self):
         """
         Gets the terms_and_conditions of this IccLineItemPolicies.
-        Any specific terms and conditions related to the sale, payment, use of the product.
+        (Optional) Any specific terms and conditions related to the sale, payment, use of the product.
 
         :return: The terms_and_conditions of this IccLineItemPolicies.
         :rtype: str
@@ -92,7 +92,7 @@ class IccLineItemPolicies(object):
     def terms_and_conditions(self, terms_and_conditions):
         """
         Sets the terms_and_conditions of this IccLineItemPolicies.
-        Any specific terms and conditions related to the sale, payment, use of the product.
+        (Optional) Any specific terms and conditions related to the sale, payment, use of the product.
 
         :param terms_and_conditions: The terms_and_conditions of this IccLineItemPolicies.
         :type: str
@@ -104,7 +104,7 @@ class IccLineItemPolicies(object):
     def cancellation_policy(self):
         """
         Gets the cancellation_policy of this IccLineItemPolicies.
-        Any specific terms and conditions related to the cancellation of the order.
+        (Optional) Any specific terms and conditions related to the cancellation of the order.
 
         :return: The cancellation_policy of this IccLineItemPolicies.
         :rtype: str
@@ -115,7 +115,7 @@ class IccLineItemPolicies(object):
     def cancellation_policy(self, cancellation_policy):
         """
         Sets the cancellation_policy of this IccLineItemPolicies.
-        Any specific terms and conditions related to the cancellation of the order.
+        (Optional) Any specific terms and conditions related to the cancellation of the order.
 
         :param cancellation_policy: The cancellation_policy of this IccLineItemPolicies.
         :type: str
@@ -127,7 +127,7 @@ class IccLineItemPolicies(object):
     def refund_policy(self):
         """
         Gets the refund_policy of this IccLineItemPolicies.
-        Any specific terms and conditions related to the refund.
+        (Optional) Any specific terms and conditions related to the refund.
 
         :return: The refund_policy of this IccLineItemPolicies.
         :rtype: str
@@ -138,7 +138,7 @@ class IccLineItemPolicies(object):
     def refund_policy(self, refund_policy):
         """
         Sets the refund_policy of this IccLineItemPolicies.
-        Any specific terms and conditions related to the refund.
+        (Optional) Any specific terms and conditions related to the refund.
 
         :param refund_policy: The refund_policy of this IccLineItemPolicies.
         :type: str
@@ -150,7 +150,7 @@ class IccLineItemPolicies(object):
     def dispute_policy(self):
         """
         Gets the dispute_policy of this IccLineItemPolicies.
-        Any specific terms and conditions related to the dispute.
+        (Optional) Any specific terms and conditions related to the dispute.
 
         :return: The dispute_policy of this IccLineItemPolicies.
         :rtype: str
@@ -161,7 +161,7 @@ class IccLineItemPolicies(object):
     def dispute_policy(self, dispute_policy):
         """
         Sets the dispute_policy of this IccLineItemPolicies.
-        Any specific terms and conditions related to the dispute.
+        (Optional) Any specific terms and conditions related to the dispute.
 
         :param dispute_policy: The dispute_policy of this IccLineItemPolicies.
         :type: str
@@ -173,7 +173,7 @@ class IccLineItemPolicies(object):
     def shipping_policy(self):
         """
         Gets the shipping_policy of this IccLineItemPolicies.
-        Any specific terms and conditions related to the shipping.
+        (Optional) Any specific terms and conditions related to the shipping.
 
         :return: The shipping_policy of this IccLineItemPolicies.
         :rtype: str
@@ -184,7 +184,7 @@ class IccLineItemPolicies(object):
     def shipping_policy(self, shipping_policy):
         """
         Sets the shipping_policy of this IccLineItemPolicies.
-        Any specific terms and conditions related to the shipping.
+        (Optional) Any specific terms and conditions related to the shipping.
 
         :param shipping_policy: The shipping_policy of this IccLineItemPolicies.
         :type: str
@@ -196,7 +196,7 @@ class IccLineItemPolicies(object):
     def discount_and_promotions(self):
         """
         Gets the discount_and_promotions of this IccLineItemPolicies.
-        Any specific terms and conditions related to the discount.
+        (Optional) Any specific terms and conditions related to the discount.
 
         :return: The discount_and_promotions of this IccLineItemPolicies.
         :rtype: str
@@ -207,7 +207,7 @@ class IccLineItemPolicies(object):
     def discount_and_promotions(self, discount_and_promotions):
         """
         Sets the discount_and_promotions of this IccLineItemPolicies.
-        Any specific terms and conditions related to the discount.
+        (Optional) Any specific terms and conditions related to the discount.
 
         :param discount_and_promotions: The discount_and_promotions of this IccLineItemPolicies.
         :type: str
@@ -219,6 +219,7 @@ class IccLineItemPolicies(object):
     def property_name(self):
         """
         Gets the property_name of this IccLineItemPolicies.
+        (Optional)
 
         :return: The property_name of this IccLineItemPolicies.
         :rtype: object
@@ -229,6 +230,7 @@ class IccLineItemPolicies(object):
     def property_name(self, property_name):
         """
         Sets the property_name of this IccLineItemPolicies.
+        (Optional)
 
         :param property_name: The property_name of this IccLineItemPolicies.
         :type: object

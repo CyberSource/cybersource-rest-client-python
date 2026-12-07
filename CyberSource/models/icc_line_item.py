@@ -91,7 +91,7 @@ class IccLineItem(object):
     def product_sku(self):
         """
         Gets the product_sku of this IccLineItem.
-        Unique identifier for the product.
+        (Optional) Unique identifier for the product.
 
         :return: The product_sku of this IccLineItem.
         :rtype: str
@@ -102,7 +102,7 @@ class IccLineItem(object):
     def product_sku(self, product_sku):
         """
         Sets the product_sku of this IccLineItem.
-        Unique identifier for the product.
+        (Optional) Unique identifier for the product.
 
         :param product_sku: The product_sku of this IccLineItem.
         :type: str
@@ -114,7 +114,7 @@ class IccLineItem(object):
     def product_name(self):
         """
         Gets the product_name of this IccLineItem.
-        Name of the product.
+        (Optional) Name of the product.
 
         :return: The product_name of this IccLineItem.
         :rtype: str
@@ -125,7 +125,7 @@ class IccLineItem(object):
     def product_name(self, product_name):
         """
         Sets the product_name of this IccLineItem.
-        Name of the product.
+        (Optional) Name of the product.
 
         :param product_name: The product_name of this IccLineItem.
         :type: str
@@ -160,7 +160,7 @@ class IccLineItem(object):
     def unit_price(self):
         """
         Gets the unit_price of this IccLineItem.
-        The price of a single unit.
+        (Optional) The price of a single unit.
 
         :return: The unit_price of this IccLineItem.
         :rtype: str
@@ -171,7 +171,7 @@ class IccLineItem(object):
     def unit_price(self, unit_price):
         """
         Sets the unit_price of this IccLineItem.
-        The price of a single unit.
+        (Optional) The price of a single unit.
 
         :param unit_price: The unit_price of this IccLineItem.
         :type: str
@@ -183,7 +183,7 @@ class IccLineItem(object):
     def unit_price_currency(self):
         """
         Gets the unit_price_currency of this IccLineItem.
-        ISO 4217 currency code. Currency in which the unit price is expressed.
+        (Optional) ISO 4217 currency code. Currency in which the unit price is expressed.
 
         :return: The unit_price_currency of this IccLineItem.
         :rtype: str
@@ -194,7 +194,7 @@ class IccLineItem(object):
     def unit_price_currency(self, unit_price_currency):
         """
         Sets the unit_price_currency of this IccLineItem.
-        ISO 4217 currency code. Currency in which the unit price is expressed.
+        (Optional) ISO 4217 currency code. Currency in which the unit price is expressed.
 
         :param unit_price_currency: The unit_price_currency of this IccLineItem.
         :type: str
@@ -227,7 +227,7 @@ class IccLineItem(object):
     def product_url(self):
         """
         Gets the product_url of this IccLineItem.
-        URL of the product.
+        (Optional) URL of the product.
 
         :return: The product_url of this IccLineItem.
         :rtype: str
@@ -238,7 +238,7 @@ class IccLineItem(object):
     def product_url(self, product_url):
         """
         Sets the product_url of this IccLineItem.
-        URL of the product.
+        (Optional) URL of the product.
 
         :param product_url: The product_url of this IccLineItem.
         :type: str
@@ -271,6 +271,7 @@ class IccLineItem(object):
     def additional_info(self):
         """
         Gets the additional_info of this IccLineItem.
+        (Optional)
 
         :return: The additional_info of this IccLineItem.
         :rtype: list[IccLineItemAdditionalInfo]
@@ -281,6 +282,7 @@ class IccLineItem(object):
     def additional_info(self, additional_info):
         """
         Sets the additional_info of this IccLineItem.
+        (Optional)
 
         :param additional_info: The additional_info of this IccLineItem.
         :type: list[IccLineItemAdditionalInfo]

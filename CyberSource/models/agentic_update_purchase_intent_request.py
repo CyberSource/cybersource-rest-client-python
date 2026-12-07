@@ -76,7 +76,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def client_correlation_id(self):
         """
         Gets the client_correlation_id of this AgenticUpdatePurchaseIntentRequest.
-        Client Correlation Id used during the tokenization or during FIDO assertion.
+        (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
 
         :return: The client_correlation_id of this AgenticUpdatePurchaseIntentRequest.
         :rtype: str
@@ -87,7 +87,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def client_correlation_id(self, client_correlation_id):
         """
         Sets the client_correlation_id of this AgenticUpdatePurchaseIntentRequest.
-        Client Correlation Id used during the tokenization or during FIDO assertion.
+        (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
 
         :param client_correlation_id: The client_correlation_id of this AgenticUpdatePurchaseIntentRequest.
         :type: str
@@ -141,7 +141,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def assurance_data(self):
         """
         Gets the assurance_data of this AgenticUpdatePurchaseIntentRequest.
-        Assurance data.
+        (Required) At least one entry must be provided. Your integration must populate these values; they are not populated automatically (for example, by the payment iframe). A FIDO (Passkey) assertion is valid for 8 minutes. If it has expired, re-authenticate the consumer with Passkey to obtain a new assertion before calling this operation. 
 
         :return: The assurance_data of this AgenticUpdatePurchaseIntentRequest.
         :rtype: list[Iccv1tokensAssuranceData]
@@ -152,7 +152,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def assurance_data(self, assurance_data):
         """
         Sets the assurance_data of this AgenticUpdatePurchaseIntentRequest.
-        Assurance data.
+        (Required) At least one entry must be provided. Your integration must populate these values; they are not populated automatically (for example, by the payment iframe). A FIDO (Passkey) assertion is valid for 8 minutes. If it has expired, re-authenticate the consumer with Passkey to obtain a new assertion before calling this operation. 
 
         :param assurance_data: The assurance_data of this AgenticUpdatePurchaseIntentRequest.
         :type: list[Iccv1tokensAssuranceData]
@@ -164,6 +164,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def mandates(self):
         """
         Gets the mandates of this AgenticUpdatePurchaseIntentRequest.
+        (Required) Mandate data.
 
         :return: The mandates of this AgenticUpdatePurchaseIntentRequest.
         :rtype: list[Iccv1instructionsMandates]
@@ -174,6 +175,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def mandates(self, mandates):
         """
         Sets the mandates of this AgenticUpdatePurchaseIntentRequest.
+        (Required) Mandate data.
 
         :param mandates: The mandates of this AgenticUpdatePurchaseIntentRequest.
         :type: list[Iccv1instructionsMandates]
@@ -206,7 +208,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def consumer_prompt(self):
         """
         Gets the consumer_prompt of this AgenticUpdatePurchaseIntentRequest.
-        Recap - A summary or condensed version of user prompts that leads to the purchase.
+        (Optional) Recap - A summary or condensed version of user prompts that leads to the purchase.
 
         :return: The consumer_prompt of this AgenticUpdatePurchaseIntentRequest.
         :rtype: str
@@ -217,7 +219,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def consumer_prompt(self, consumer_prompt):
         """
         Sets the consumer_prompt of this AgenticUpdatePurchaseIntentRequest.
-        Recap - A summary or condensed version of user prompts that leads to the purchase.
+        (Optional) Recap - A summary or condensed version of user prompts that leads to the purchase.
 
         :param consumer_prompt: The consumer_prompt of this AgenticUpdatePurchaseIntentRequest.
         :type: str

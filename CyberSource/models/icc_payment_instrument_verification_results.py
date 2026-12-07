@@ -56,7 +56,7 @@ class IccPaymentInstrumentVerificationResults(object):
     def cvv2_verification_code(self):
         """
         Gets the cvv2_verification_code of this IccPaymentInstrumentVerificationResults.
-        Cvv2 verification result
+        (Optional) Cvv2 verification result
 
         :return: The cvv2_verification_code of this IccPaymentInstrumentVerificationResults.
         :rtype: str
@@ -67,7 +67,7 @@ class IccPaymentInstrumentVerificationResults(object):
     def cvv2_verification_code(self, cvv2_verification_code):
         """
         Sets the cvv2_verification_code of this IccPaymentInstrumentVerificationResults.
-        Cvv2 verification result
+        (Optional) Cvv2 verification result
 
         :param cvv2_verification_code: The cvv2_verification_code of this IccPaymentInstrumentVerificationResults.
         :type: str
@@ -79,7 +79,7 @@ class IccPaymentInstrumentVerificationResults(object):
     def address_verification_code(self):
         """
         Gets the address_verification_code of this IccPaymentInstrumentVerificationResults.
-        Address verification result
+        (Optional) Address verification result
 
         :return: The address_verification_code of this IccPaymentInstrumentVerificationResults.
         :rtype: str
@@ -90,7 +90,7 @@ class IccPaymentInstrumentVerificationResults(object):
     def address_verification_code(self, address_verification_code):
         """
         Sets the address_verification_code of this IccPaymentInstrumentVerificationResults.
-        Address verification result
+        (Optional) Address verification result
 
         :param address_verification_code: The address_verification_code of this IccPaymentInstrumentVerificationResults.
         :type: str

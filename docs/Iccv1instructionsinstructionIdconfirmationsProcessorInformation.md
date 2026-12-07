@@ -3,17 +3,17 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**dynamic_data_id** | **str** | A unique reference ID that represents the dynamic data associated with a transaction | [optional] 
-**transaction_type** | **str** | Type of payment transaction Possible values:   - &#39;PURCHASE&#39;   - &#39;AUTHORIZATION&#39;   - &#39;CAPTURE&#39;   - &#39;REFUND&#39;   - &#39;REVERSAL&#39;   - &#39;VERIFICATION&#39;   - &#39;CHARGEBACK&#39;   - &#39;FRAUD&#39;  | 
-**transaction_status** | **str** | Status of payment transaction Possible values:   - &#39;APPROVED&#39;   - &#39;DECLINED&#39;   - &#39;PENDING&#39;   - &#39;ERROR&#39;   - &#39;CANCELLED&#39;  | 
-**response_code** | **str** | 2 Digit Response code sent directly from the payment processor | [optional] 
-**transaction_timestamp** | **str** | Date and time of the transaction (UTC time in Epoch format) | [optional] 
-**approval_code** | **str** | Authorization code. Returned when the processor returns this value | [optional] 
-**retrieval_reference_number** | **str** | Unique number to identify the transaction. It is used with other data elements to identify and track all messages related to a transaction | [optional] 
-**system_trace_audit_number** | **str** | System Trace Audit Number. Audit number assigned by the payment network | [optional] 
-**acquirer_reference_number** | **str** | Acquirer Reference Number. Reference number assigned by the acquirer | [optional] 
+**dynamic_data_id** | **str** | (Optional) A unique reference ID that represents the dynamic data associated with a transaction. Ignored for purchase intents created with Credentials for instruction. | [optional] 
+**transaction_type** | **str** | (Conditional) Type of payment transaction. Required for other purchase intents; ignored for purchase intents created with Credentials for instruction. Purchase intents created with Credentials for instruction are those whose instruction was created by /icc/v1/credentials-for-instruction (the VIC V2 bundle API), which has no transaction type.   Possible values:   - &#39;PURCHASE&#39;   - &#39;AUTHORIZATION&#39;   - &#39;CAPTURE&#39;   - &#39;REFUND&#39;   - &#39;REVERSAL&#39;   - &#39;VERIFICATION&#39;   - &#39;CHARGEBACK&#39;   - &#39;FRAUD&#39;  | [optional] 
+**transaction_status** | **str** | (Required) Status of payment transaction   Possible values:   - &#39;APPROVED&#39;   - &#39;DECLINED&#39;   - &#39;PENDING&#39;   - &#39;ERROR&#39;   - &#39;CANCELLED&#39;    For purchase intents created with Credentials for instruction, only &#x60;APPROVED&#x60;, &#x60;DECLINED&#x60;, and &#x60;CANCELLED&#x60; are accepted.  | 
+**response_code** | **str** | (Optional) 2 Digit Response code sent directly from the payment processor. Ignored for purchase intents created with Credentials for instruction. | [optional] 
+**transaction_timestamp** | **str** | (Required) Date and time of the transaction (UTC time in Epoch format) | 
+**approval_code** | **str** | (Optional) Authorization code. Returned when the processor returns this value. Ignored for purchase intents created with Credentials for instruction. | [optional] 
+**retrieval_reference_number** | **str** | (Optional) Unique number to identify the transaction. It is used with other data elements to identify and track all messages related to a transaction. Ignored for purchase intents created with Credentials for instruction. | [optional] 
+**system_trace_audit_number** | **str** | (Optional) System Trace Audit Number. Audit number assigned by the payment network. Ignored for purchase intents created with Credentials for instruction. | [optional] 
+**acquirer_reference_number** | **str** | (Optional) Acquirer Reference Number. Reference number assigned by the acquirer. Ignored for purchase intents created with Credentials for instruction. | [optional] 
 **amount_detail** | [**IccAmountDetail**](IccAmountDetail.md) |  | [optional] 
-**entry_mode** | **str** | Method of entering payment card information Possible values:     - &#39;EMV&#39;   - &#39;CONTACTLESS&#39;   - &#39;MANUAL&#39;   - &#39;ECOMMERCE&#39;   - &#39;WALLET&#39;  | [optional] 
+**entry_mode** | **str** | (Optional) Method of entering payment card information   Possible values:     - &#39;EMV&#39;   - &#39;CONTACTLESS&#39;   - &#39;MANUAL&#39;   - &#39;ECOMMERCE&#39;   - &#39;WALLET&#39;    Ignored for purchase intents created with Credentials for instruction.  | [optional] 
 **payment_instrument** | [**IccPaymentInstrument**](IccPaymentInstrument.md) |  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

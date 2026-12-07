@@ -32,27 +32,32 @@ class AgenticCardEnrollmentResponse202(object):
     swagger_types = {
         'client_correlation_id': 'str',
         'status': 'str',
+        'tokenized_card_id': 'str',
         'pending_events': 'list[str]'
     }
 
     attribute_map = {
         'client_correlation_id': 'clientCorrelationId',
         'status': 'status',
+        'tokenized_card_id': 'tokenizedCardId',
         'pending_events': 'pendingEvents'
     }
 
-    def __init__(self, client_correlation_id=None, status=None, pending_events=None):
+    def __init__(self, client_correlation_id=None, status=None, tokenized_card_id=None, pending_events=None):
         """
         AgenticCardEnrollmentResponse202 - a model defined in Swagger
         """
 
         self._client_correlation_id = None
         self._status = None
+        self._tokenized_card_id = None
         self._pending_events = None
 
         self.client_correlation_id = client_correlation_id
         if status is not None:
           self.status = status
+        if tokenized_card_id is not None:
+          self.tokenized_card_id = tokenized_card_id
         if pending_events is not None:
           self.pending_events = pending_events
 
@@ -83,7 +88,7 @@ class AgenticCardEnrollmentResponse202(object):
     def status(self):
         """
         Gets the status of this AgenticCardEnrollmentResponse202.
-        Enrollment status.
+        Enrollment status.   Possible values:   - `PENDING` - enrollment is not yet complete. Complete the authentication flow indicated by `pendingEvents` (for example, a Passkey assertion) to finish enrollment.   - `EXPIRED` - the enrollment attempt is no longer usable. Re-enroll the card.   - `CANCELLED` - the enrollment attempt was cancelled. Re-enroll the card. 
 
         :return: The status of this AgenticCardEnrollmentResponse202.
         :rtype: str
@@ -94,7 +99,7 @@ class AgenticCardEnrollmentResponse202(object):
     def status(self, status):
         """
         Sets the status of this AgenticCardEnrollmentResponse202.
-        Enrollment status.
+        Enrollment status.   Possible values:   - `PENDING` - enrollment is not yet complete. Complete the authentication flow indicated by `pendingEvents` (for example, a Passkey assertion) to finish enrollment.   - `EXPIRED` - the enrollment attempt is no longer usable. Re-enroll the card.   - `CANCELLED` - the enrollment attempt was cancelled. Re-enroll the card. 
 
         :param status: The status of this AgenticCardEnrollmentResponse202.
         :type: str
@@ -103,10 +108,33 @@ class AgenticCardEnrollmentResponse202(object):
         self._status = status
 
     @property
+    def tokenized_card_id(self):
+        """
+        Gets the tokenized_card_id of this AgenticCardEnrollmentResponse202.
+        Resolved tokenizedCardId when the enroll request used paymentInformation.transientToken. Not present when the request used another payment reference. Use this value as paymentInformation.tokenizedCard.id in subsequent purchase-intent and credential operations.
+
+        :return: The tokenized_card_id of this AgenticCardEnrollmentResponse202.
+        :rtype: str
+        """
+        return self._tokenized_card_id
+
+    @tokenized_card_id.setter
+    def tokenized_card_id(self, tokenized_card_id):
+        """
+        Sets the tokenized_card_id of this AgenticCardEnrollmentResponse202.
+        Resolved tokenizedCardId when the enroll request used paymentInformation.transientToken. Not present when the request used another payment reference. Use this value as paymentInformation.tokenizedCard.id in subsequent purchase-intent and credential operations.
+
+        :param tokenized_card_id: The tokenized_card_id of this AgenticCardEnrollmentResponse202.
+        :type: str
+        """
+
+        self._tokenized_card_id = tokenized_card_id
+
+    @property
     def pending_events(self):
         """
         Gets the pending_events of this AgenticCardEnrollmentResponse202.
-        Set of events that are pending completion.
+        Set of events that are pending completion.   Possible values:   - `PENDING_CARDHOLDER_AUTHENTICATION` - complete cardholder authentication (for example, a Passkey assertion) to finish enrollment. 
 
         :return: The pending_events of this AgenticCardEnrollmentResponse202.
         :rtype: list[str]
@@ -117,7 +145,7 @@ class AgenticCardEnrollmentResponse202(object):
     def pending_events(self, pending_events):
         """
         Sets the pending_events of this AgenticCardEnrollmentResponse202.
-        Set of events that are pending completion.
+        Set of events that are pending completion.   Possible values:   - `PENDING_CARDHOLDER_AUTHENTICATION` - complete cardholder authentication (for example, a Passkey assertion) to finish enrollment. 
 
         :param pending_events: The pending_events of this AgenticCardEnrollmentResponse202.
         :type: list[str]

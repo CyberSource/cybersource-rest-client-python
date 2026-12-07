@@ -31,11 +31,11 @@ class AgenticCardEnrollmentRequest(object):
     """
     swagger_types = {
         'client_correlation_id': 'str',
-        'device_information': 'Iccv1tokensDeviceInformation',
+        'device_information': 'Iccv1tokensEnrollDeviceInformation',
         'buyer_information': 'Iccv1tokensBuyerInformation',
         'bill_to': 'Iccv1tokensBillTo',
         'consumer_identity': 'Iccv1tokensConsumerIdentity',
-        'payment_information': 'Iccv1tokensPaymentInformation',
+        'payment_information': 'Iccv1tokensEnrollPaymentInformation',
         'enrollment_reference_data': 'Iccv1tokensEnrollmentReferenceData',
         'assurance_data': 'list[Iccv1tokensAssuranceData]',
         'consent_data': 'list[Iccv1tokensConsentData]'
@@ -74,8 +74,7 @@ class AgenticCardEnrollmentRequest(object):
         self.bill_to = bill_to
         self.consumer_identity = consumer_identity
         self.payment_information = payment_information
-        if enrollment_reference_data is not None:
-          self.enrollment_reference_data = enrollment_reference_data
+        self.enrollment_reference_data = enrollment_reference_data
         if assurance_data is not None:
           self.assurance_data = assurance_data
         if consent_data is not None:
@@ -85,7 +84,7 @@ class AgenticCardEnrollmentRequest(object):
     def client_correlation_id(self):
         """
         Gets the client_correlation_id of this AgenticCardEnrollmentRequest.
-        Client Correlation Id used during the tokenization or during FIDO assertion.
+        (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
 
         :return: The client_correlation_id of this AgenticCardEnrollmentRequest.
         :rtype: str
@@ -96,7 +95,7 @@ class AgenticCardEnrollmentRequest(object):
     def client_correlation_id(self, client_correlation_id):
         """
         Sets the client_correlation_id of this AgenticCardEnrollmentRequest.
-        Client Correlation Id used during the tokenization or during FIDO assertion.
+        (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
 
         :param client_correlation_id: The client_correlation_id of this AgenticCardEnrollmentRequest.
         :type: str
@@ -110,7 +109,7 @@ class AgenticCardEnrollmentRequest(object):
         Gets the device_information of this AgenticCardEnrollmentRequest.
 
         :return: The device_information of this AgenticCardEnrollmentRequest.
-        :rtype: Iccv1tokensDeviceInformation
+        :rtype: Iccv1tokensEnrollDeviceInformation
         """
         return self._device_information
 
@@ -120,7 +119,7 @@ class AgenticCardEnrollmentRequest(object):
         Sets the device_information of this AgenticCardEnrollmentRequest.
 
         :param device_information: The device_information of this AgenticCardEnrollmentRequest.
-        :type: Iccv1tokensDeviceInformation
+        :type: Iccv1tokensEnrollDeviceInformation
         """
 
         self._device_information = device_information
@@ -194,7 +193,7 @@ class AgenticCardEnrollmentRequest(object):
         Gets the payment_information of this AgenticCardEnrollmentRequest.
 
         :return: The payment_information of this AgenticCardEnrollmentRequest.
-        :rtype: Iccv1tokensPaymentInformation
+        :rtype: Iccv1tokensEnrollPaymentInformation
         """
         return self._payment_information
 
@@ -204,7 +203,7 @@ class AgenticCardEnrollmentRequest(object):
         Sets the payment_information of this AgenticCardEnrollmentRequest.
 
         :param payment_information: The payment_information of this AgenticCardEnrollmentRequest.
-        :type: Iccv1tokensPaymentInformation
+        :type: Iccv1tokensEnrollPaymentInformation
         """
 
         self._payment_information = payment_information
@@ -234,7 +233,7 @@ class AgenticCardEnrollmentRequest(object):
     def assurance_data(self):
         """
         Gets the assurance_data of this AgenticCardEnrollmentRequest.
-        Assurance data.
+        (Optional) Assurance data.
 
         :return: The assurance_data of this AgenticCardEnrollmentRequest.
         :rtype: list[Iccv1tokensAssuranceData]
@@ -245,7 +244,7 @@ class AgenticCardEnrollmentRequest(object):
     def assurance_data(self, assurance_data):
         """
         Sets the assurance_data of this AgenticCardEnrollmentRequest.
-        Assurance data.
+        (Optional) Assurance data.
 
         :param assurance_data: The assurance_data of this AgenticCardEnrollmentRequest.
         :type: list[Iccv1tokensAssuranceData]
@@ -257,7 +256,7 @@ class AgenticCardEnrollmentRequest(object):
     def consent_data(self):
         """
         Gets the consent_data of this AgenticCardEnrollmentRequest.
-        Consent data.
+        (Optional) Consent data.
 
         :return: The consent_data of this AgenticCardEnrollmentRequest.
         :rtype: list[Iccv1tokensConsentData]
@@ -268,7 +267,7 @@ class AgenticCardEnrollmentRequest(object):
     def consent_data(self, consent_data):
         """
         Sets the consent_data of this AgenticCardEnrollmentRequest.
-        Consent data.
+        (Optional) Consent data.
 
         :param consent_data: The consent_data of this AgenticCardEnrollmentRequest.
         :type: list[Iccv1tokensConsentData]

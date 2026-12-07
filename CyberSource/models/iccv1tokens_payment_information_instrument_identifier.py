@@ -50,7 +50,7 @@ class Iccv1tokensPaymentInformationInstrumentIdentifier(object):
     def id(self):
         """
         Gets the id of this Iccv1tokensPaymentInformationInstrumentIdentifier.
-        Unique identifier for the Instrument Identifier token used in the transaction.
+        (Required) Unique identifier for the Instrument Identifier token used in the transaction.
 
         :return: The id of this Iccv1tokensPaymentInformationInstrumentIdentifier.
         :rtype: str
@@ -61,7 +61,7 @@ class Iccv1tokensPaymentInformationInstrumentIdentifier(object):
     def id(self, id):
         """
         Sets the id of this Iccv1tokensPaymentInformationInstrumentIdentifier.
-        Unique identifier for the Instrument Identifier token used in the transaction.
+        (Required) Unique identifier for the Instrument Identifier token used in the transaction.
 
         :param id: The id of this Iccv1tokensPaymentInformationInstrumentIdentifier.
         :type: str

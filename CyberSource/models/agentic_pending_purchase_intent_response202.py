@@ -33,19 +33,17 @@ class AgenticPendingPurchaseIntentResponse202(object):
         'client_correlation_id': 'str',
         'instruction_id': 'str',
         'status': 'str',
-        'pending_events': 'list[str]',
-        'property_name': 'str'
+        'pending_events': 'list[str]'
     }
 
     attribute_map = {
         'client_correlation_id': 'clientCorrelationId',
         'instruction_id': 'instructionId',
         'status': 'status',
-        'pending_events': 'pendingEvents',
-        'property_name': 'propertyName'
+        'pending_events': 'pendingEvents'
     }
 
-    def __init__(self, client_correlation_id=None, instruction_id=None, status=None, pending_events=None, property_name=None):
+    def __init__(self, client_correlation_id=None, instruction_id=None, status=None, pending_events=None):
         """
         AgenticPendingPurchaseIntentResponse202 - a model defined in Swagger
         """
@@ -54,7 +52,6 @@ class AgenticPendingPurchaseIntentResponse202(object):
         self._instruction_id = None
         self._status = None
         self._pending_events = None
-        self._property_name = None
 
         self.client_correlation_id = client_correlation_id
         if instruction_id is not None:
@@ -63,8 +60,6 @@ class AgenticPendingPurchaseIntentResponse202(object):
           self.status = status
         if pending_events is not None:
           self.pending_events = pending_events
-        if property_name is not None:
-          self.property_name = property_name
 
     @property
     def client_correlation_id(self):
@@ -116,7 +111,7 @@ class AgenticPendingPurchaseIntentResponse202(object):
     def status(self):
         """
         Gets the status of this AgenticPendingPurchaseIntentResponse202.
-        Purchase status.
+        Purchase status.   Possible values:   - `PENDING` - authentication or another listed pending event must be completed before the intent can proceed.   - `INPROGRESS` - the intent is still being processed. Obtain the current state by calling Retrieve payment credentials; there is no separate status-check operation.   - `ACTIVE` - the purchase intent is active and can be used.   - `COMPLETED` - the purchase intent has been fulfilled. Do not submit further transactions against it.   - `EXPIRED` - the intent is no longer usable. Create a new purchase intent.   - `CANCELLED` - the purchase intent was cancelled. Create a new purchase intent if the consumer still wants to make the purchase. 
 
         :return: The status of this AgenticPendingPurchaseIntentResponse202.
         :rtype: str
@@ -127,7 +122,7 @@ class AgenticPendingPurchaseIntentResponse202(object):
     def status(self, status):
         """
         Sets the status of this AgenticPendingPurchaseIntentResponse202.
-        Purchase status.
+        Purchase status.   Possible values:   - `PENDING` - authentication or another listed pending event must be completed before the intent can proceed.   - `INPROGRESS` - the intent is still being processed. Obtain the current state by calling Retrieve payment credentials; there is no separate status-check operation.   - `ACTIVE` - the purchase intent is active and can be used.   - `COMPLETED` - the purchase intent has been fulfilled. Do not submit further transactions against it.   - `EXPIRED` - the intent is no longer usable. Create a new purchase intent.   - `CANCELLED` - the purchase intent was cancelled. Create a new purchase intent if the consumer still wants to make the purchase. 
 
         :param status: The status of this AgenticPendingPurchaseIntentResponse202.
         :type: str
@@ -157,29 +152,6 @@ class AgenticPendingPurchaseIntentResponse202(object):
         """
 
         self._pending_events = pending_events
-
-    @property
-    def property_name(self):
-        """
-        Gets the property_name of this AgenticPendingPurchaseIntentResponse202.
-        Name of the property related to the pending event.
-
-        :return: The property_name of this AgenticPendingPurchaseIntentResponse202.
-        :rtype: str
-        """
-        return self._property_name
-
-    @property_name.setter
-    def property_name(self, property_name):
-        """
-        Sets the property_name of this AgenticPendingPurchaseIntentResponse202.
-        Name of the property related to the pending event.
-
-        :param property_name: The property_name of this AgenticPendingPurchaseIntentResponse202.
-        :type: str
-        """
-
-        self._property_name = property_name
 
     def to_dict(self):
         """

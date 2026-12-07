@@ -42,7 +42,8 @@ class Ucv1sessionsDataOrderInformationShipTo(object):
         'postal_code': 'str',
         'first_name': 'str',
         'last_name': 'str',
-        'email': 'str'
+        'email': 'str',
+        'method': 'str'
     }
 
     attribute_map = {
@@ -58,10 +59,11 @@ class Ucv1sessionsDataOrderInformationShipTo(object):
         'postal_code': 'postalCode',
         'first_name': 'firstName',
         'last_name': 'lastName',
-        'email': 'email'
+        'email': 'email',
+        'method': 'method'
     }
 
-    def __init__(self, address1=None, address2=None, address3=None, address4=None, administrative_area=None, building_number=None, country=None, district=None, locality=None, postal_code=None, first_name=None, last_name=None, email=None):
+    def __init__(self, address1=None, address2=None, address3=None, address4=None, administrative_area=None, building_number=None, country=None, district=None, locality=None, postal_code=None, first_name=None, last_name=None, email=None, method=None):
         """
         Ucv1sessionsDataOrderInformationShipTo - a model defined in Swagger
         """
@@ -79,6 +81,7 @@ class Ucv1sessionsDataOrderInformationShipTo(object):
         self._first_name = None
         self._last_name = None
         self._email = None
+        self._method = None
 
         if address1 is not None:
           self.address1 = address1
@@ -106,6 +109,8 @@ class Ucv1sessionsDataOrderInformationShipTo(object):
           self.last_name = last_name
         if email is not None:
           self.email = email
+        if method is not None:
+          self.method = method
 
     @property
     def address1(self):
@@ -405,6 +410,29 @@ class Ucv1sessionsDataOrderInformationShipTo(object):
         """
 
         self._email = email
+
+    @property
+    def method(self):
+        """
+        Gets the method of this Ucv1sessionsDataOrderInformationShipTo.
+        Shipping method for the product. Possible values: - lowcost: Lowest-cost service - sameday: Courier or same-day service - oneday: Next-day or overnight service - twoday: Two-day service - threeday: Three-day service - pickup: Store pick-up - other: Other shipping method - none: No shipping method because product is a service or subscription<br><br>  Required for American Express SafeKey (U.S.).<br><br>  Optional field. 
+
+        :return: The method of this Ucv1sessionsDataOrderInformationShipTo.
+        :rtype: str
+        """
+        return self._method
+
+    @method.setter
+    def method(self, method):
+        """
+        Sets the method of this Ucv1sessionsDataOrderInformationShipTo.
+        Shipping method for the product. Possible values: - lowcost: Lowest-cost service - sameday: Courier or same-day service - oneday: Next-day or overnight service - twoday: Two-day service - threeday: Three-day service - pickup: Store pick-up - other: Other shipping method - none: No shipping method because product is a service or subscription<br><br>  Required for American Express SafeKey (U.S.).<br><br>  Optional field. 
+
+        :param method: The method of this Ucv1sessionsDataOrderInformationShipTo.
+        :type: str
+        """
+
+        self._method = method
 
     def to_dict(self):
         """

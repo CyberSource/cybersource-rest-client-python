@@ -38,7 +38,7 @@ class Ucv1sessionsDataAggregatorInformation(object):
         'state': 'str',
         'postal_code': 'str',
         'country': 'str',
-        'service_providername': 'str'
+        'service_provider_name': 'str'
     }
 
     attribute_map = {
@@ -50,10 +50,10 @@ class Ucv1sessionsDataAggregatorInformation(object):
         'state': 'state',
         'postal_code': 'postalCode',
         'country': 'country',
-        'service_providername': 'serviceProvidername'
+        'service_provider_name': 'serviceProviderName'
     }
 
-    def __init__(self, aggregator_id=None, name=None, sub_merchant=None, street_address=None, city=None, state=None, postal_code=None, country=None, service_providername=None):
+    def __init__(self, aggregator_id=None, name=None, sub_merchant=None, street_address=None, city=None, state=None, postal_code=None, country=None, service_provider_name=None):
         """
         Ucv1sessionsDataAggregatorInformation - a model defined in Swagger
         """
@@ -66,7 +66,7 @@ class Ucv1sessionsDataAggregatorInformation(object):
         self._state = None
         self._postal_code = None
         self._country = None
-        self._service_providername = None
+        self._service_provider_name = None
 
         if aggregator_id is not None:
           self.aggregator_id = aggregator_id
@@ -84,8 +84,8 @@ class Ucv1sessionsDataAggregatorInformation(object):
           self.postal_code = postal_code
         if country is not None:
           self.country = country
-        if service_providername is not None:
-          self.service_providername = service_providername
+        if service_provider_name is not None:
+          self.service_provider_name = service_provider_name
 
     @property
     def aggregator_id(self):
@@ -270,27 +270,27 @@ class Ucv1sessionsDataAggregatorInformation(object):
         self._country = country
 
     @property
-    def service_providername(self):
+    def service_provider_name(self):
         """
-        Gets the service_providername of this Ucv1sessionsDataAggregatorInformation.
+        Gets the service_provider_name of this Ucv1sessionsDataAggregatorInformation.
         Contains transfer service provider name.
 
-        :return: The service_providername of this Ucv1sessionsDataAggregatorInformation.
+        :return: The service_provider_name of this Ucv1sessionsDataAggregatorInformation.
         :rtype: str
         """
-        return self._service_providername
+        return self._service_provider_name
 
-    @service_providername.setter
-    def service_providername(self, service_providername):
+    @service_provider_name.setter
+    def service_provider_name(self, service_provider_name):
         """
-        Sets the service_providername of this Ucv1sessionsDataAggregatorInformation.
+        Sets the service_provider_name of this Ucv1sessionsDataAggregatorInformation.
         Contains transfer service provider name.
 
-        :param service_providername: The service_providername of this Ucv1sessionsDataAggregatorInformation.
+        :param service_provider_name: The service_provider_name of this Ucv1sessionsDataAggregatorInformation.
         :type: str
         """
 
-        self._service_providername = service_providername
+        self._service_provider_name = service_provider_name
 
     def to_dict(self):
         """

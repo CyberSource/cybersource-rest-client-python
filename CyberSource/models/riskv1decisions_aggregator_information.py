@@ -30,45 +30,45 @@ class Riskv1decisionsAggregatorInformation(object):
                             and the value is json key in definition.
     """
     swagger_types = {
-        'service_provider_name': 'str'
+        'service_providername': 'str'
     }
 
     attribute_map = {
-        'service_provider_name': 'serviceProviderName'
+        'service_providername': 'serviceProvidername'
     }
 
-    def __init__(self, service_provider_name=None):
+    def __init__(self, service_providername=None):
         """
         Riskv1decisionsAggregatorInformation - a model defined in Swagger
         """
 
-        self._service_provider_name = None
+        self._service_providername = None
 
-        if service_provider_name is not None:
-          self.service_provider_name = service_provider_name
+        if service_providername is not None:
+          self.service_providername = service_providername
 
     @property
-    def service_provider_name(self):
+    def service_providername(self):
         """
-        Gets the service_provider_name of this Riskv1decisionsAggregatorInformation.
+        Gets the service_providername of this Riskv1decisionsAggregatorInformation.
         Full payfac (payment facilitator) name required to assist issuer screening.
 
-        :return: The service_provider_name of this Riskv1decisionsAggregatorInformation.
+        :return: The service_providername of this Riskv1decisionsAggregatorInformation.
         :rtype: str
         """
-        return self._service_provider_name
+        return self._service_providername
 
-    @service_provider_name.setter
-    def service_provider_name(self, service_provider_name):
+    @service_providername.setter
+    def service_providername(self, service_providername):
         """
-        Sets the service_provider_name of this Riskv1decisionsAggregatorInformation.
+        Sets the service_providername of this Riskv1decisionsAggregatorInformation.
         Full payfac (payment facilitator) name required to assist issuer screening.
 
-        :param service_provider_name: The service_provider_name of this Riskv1decisionsAggregatorInformation.
+        :param service_providername: The service_providername of this Riskv1decisionsAggregatorInformation.
         :type: str
         """
 
-        self._service_provider_name = service_provider_name
+        self._service_providername = service_providername
 
     def to_dict(self):
         """

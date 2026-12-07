@@ -34,7 +34,7 @@ class UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsights(o
         'name': 'str',
         'type': 'str',
         'score': 'int',
-        'insights': 'UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsightsInsights',
+        'insights': 'RISKINSIGHTSPackagesTransactionInsightsInsights',
         'additional_data': 'VpriTransactionInsightsAdditionalData'
     }
 
@@ -170,7 +170,7 @@ class UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsights(o
         Gets the insights of this UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsights.
 
         :return: The insights of this UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsights.
-        :rtype: UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsightsInsights
+        :rtype: RISKINSIGHTSPackagesTransactionInsightsInsights
         """
         return self._insights
 
@@ -180,7 +180,7 @@ class UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsights(o
         Sets the insights of this UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsights.
 
         :param insights: The insights of this UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsights.
-        :type: UnifiedRiskPost201ResponseResultsRISKINSIGHTSPackagesTransactionInsightsInsights
+        :type: RISKINSIGHTSPackagesTransactionInsightsInsights
         """
 
         self._insights = insights

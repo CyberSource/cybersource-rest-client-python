@@ -31,7 +31,7 @@ class CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurat
     """
     swagger_types = {
         'parent_profile_id': 'str',
-        'vault': 'CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurationsVault',
+        'vault': 'TokenManagementConfigurationInformationConfigurationsVault',
         'network_token_enrollment': 'NetworkTokenEnrollment'
     }
 
@@ -86,7 +86,7 @@ class CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurat
         Gets the vault of this CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurations.
 
         :return: The vault of this CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurations.
-        :rtype: CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurationsVault
+        :rtype: TokenManagementConfigurationInformationConfigurationsVault
         """
         return self._vault
 
@@ -96,7 +96,7 @@ class CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurat
         Sets the vault of this CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurations.
 
         :param vault: The vault of this CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurations.
-        :type: CommerceSolutionsProductsTokenManagementConfigurationInformationConfigurationsVault
+        :type: TokenManagementConfigurationInformationConfigurationsVault
         """
 
         self._vault = vault

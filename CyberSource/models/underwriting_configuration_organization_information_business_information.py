@@ -53,7 +53,7 @@ class UnderwritingConfigurationOrganizationInformationBusinessInformation(object
         'business_contact': 'UnderwritingConfigurationOrganizationInformationBusinessInformationBusinessContact',
         'business_details': 'UnderwritingConfigurationBusinessDetails',
         'owner_information': 'list[UnderwritingConfigurationOwnerInformation]',
-        'director_information': 'list[UnderwritingConfigurationOrganizationInformationBusinessInformationDirectorInformation]'
+        'director_information': 'list[UnderwritingConfigurationDirectorInformation]'
     }
 
     attribute_map = {
@@ -674,7 +674,7 @@ class UnderwritingConfigurationOrganizationInformationBusinessInformation(object
         Gets the director_information of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
 
         :return: The director_information of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
-        :rtype: list[UnderwritingConfigurationOrganizationInformationBusinessInformationDirectorInformation]
+        :rtype: list[UnderwritingConfigurationDirectorInformation]
         """
         return self._director_information
 
@@ -684,7 +684,7 @@ class UnderwritingConfigurationOrganizationInformationBusinessInformation(object
         Sets the director_information of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
 
         :param director_information: The director_information of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
-        :type: list[UnderwritingConfigurationOrganizationInformationBusinessInformationDirectorInformation]
+        :type: list[UnderwritingConfigurationDirectorInformation]
         """
 
         self._director_information = director_information

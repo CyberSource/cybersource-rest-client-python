@@ -51,7 +51,7 @@ class IccShippingDetails(object):
     def shipping_method(self):
         """
         Gets the shipping_method of this IccShippingDetails.
-        Method of shipping (e.g., Standard, Express)
+        (Optional) Method of shipping (e.g., Standard, Express)
 
         :return: The shipping_method of this IccShippingDetails.
         :rtype: str
@@ -62,7 +62,7 @@ class IccShippingDetails(object):
     def shipping_method(self, shipping_method):
         """
         Sets the shipping_method of this IccShippingDetails.
-        Method of shipping (e.g., Standard, Express)
+        (Optional) Method of shipping (e.g., Standard, Express)
 
         :param shipping_method: The shipping_method of this IccShippingDetails.
         :type: str

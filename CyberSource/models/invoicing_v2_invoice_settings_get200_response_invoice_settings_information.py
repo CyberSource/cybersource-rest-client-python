@@ -46,7 +46,7 @@ class InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformation(object)
         'enable_merchant_email_notifications': 'bool',
         'merchant_email': 'str',
         'custom_labels': 'list[InvoicingV2InvoicesPost201ResponseInvoiceInformationCustomLabels]',
-        'custom_redirect_urls': 'InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformationCustomRedirectUrls'
+        'custom_redirect_urls': 'InvoiceSettingsInformationCustomRedirectUrls'
     }
 
     attribute_map = {
@@ -499,7 +499,7 @@ class InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformation(object)
         Gets the custom_redirect_urls of this InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformation.
 
         :return: The custom_redirect_urls of this InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformation.
-        :rtype: InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformationCustomRedirectUrls
+        :rtype: InvoiceSettingsInformationCustomRedirectUrls
         """
         return self._custom_redirect_urls
 
@@ -509,7 +509,7 @@ class InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformation(object)
         Sets the custom_redirect_urls of this InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformation.
 
         :param custom_redirect_urls: The custom_redirect_urls of this InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformation.
-        :type: InvoicingV2InvoiceSettingsGet200ResponseInvoiceSettingsInformationCustomRedirectUrls
+        :type: InvoiceSettingsInformationCustomRedirectUrls
         """
 
         self._custom_redirect_urls = custom_redirect_urls

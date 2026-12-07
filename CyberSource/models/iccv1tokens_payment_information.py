@@ -32,16 +32,18 @@ class Iccv1tokensPaymentInformation(object):
     swagger_types = {
         'customer': 'Iccv1tokensPaymentInformationCustomer',
         'payment_instrument': 'Iccv1tokensPaymentInformationPaymentInstrument',
-        'instrument_identifier': 'Iccv1tokensPaymentInformationInstrumentIdentifier'
+        'instrument_identifier': 'Iccv1tokensPaymentInformationInstrumentIdentifier',
+        'tokenized_card': 'Iccv1tokensPaymentInformationTokenizedCard'
     }
 
     attribute_map = {
         'customer': 'customer',
         'payment_instrument': 'paymentInstrument',
-        'instrument_identifier': 'instrumentIdentifier'
+        'instrument_identifier': 'instrumentIdentifier',
+        'tokenized_card': 'tokenizedCard'
     }
 
-    def __init__(self, customer=None, payment_instrument=None, instrument_identifier=None):
+    def __init__(self, customer=None, payment_instrument=None, instrument_identifier=None, tokenized_card=None):
         """
         Iccv1tokensPaymentInformation - a model defined in Swagger
         """
@@ -49,12 +51,16 @@ class Iccv1tokensPaymentInformation(object):
         self._customer = None
         self._payment_instrument = None
         self._instrument_identifier = None
+        self._tokenized_card = None
 
         if customer is not None:
           self.customer = customer
         if payment_instrument is not None:
           self.payment_instrument = payment_instrument
-        self.instrument_identifier = instrument_identifier
+        if instrument_identifier is not None:
+          self.instrument_identifier = instrument_identifier
+        if tokenized_card is not None:
+          self.tokenized_card = tokenized_card
 
     @property
     def customer(self):
@@ -118,6 +124,27 @@ class Iccv1tokensPaymentInformation(object):
         """
 
         self._instrument_identifier = instrument_identifier
+
+    @property
+    def tokenized_card(self):
+        """
+        Gets the tokenized_card of this Iccv1tokensPaymentInformation.
+
+        :return: The tokenized_card of this Iccv1tokensPaymentInformation.
+        :rtype: Iccv1tokensPaymentInformationTokenizedCard
+        """
+        return self._tokenized_card
+
+    @tokenized_card.setter
+    def tokenized_card(self, tokenized_card):
+        """
+        Sets the tokenized_card of this Iccv1tokensPaymentInformation.
+
+        :param tokenized_card: The tokenized_card of this Iccv1tokensPaymentInformation.
+        :type: Iccv1tokensPaymentInformationTokenizedCard
+        """
+
+        self._tokenized_card = tokenized_card
 
     def to_dict(self):
         """

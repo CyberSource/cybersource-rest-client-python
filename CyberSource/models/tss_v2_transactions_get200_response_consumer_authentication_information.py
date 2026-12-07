@@ -34,7 +34,7 @@ class TssV2TransactionsGet200ResponseConsumerAuthenticationInformation(object):
         'cavv': 'str',
         'xid': 'str',
         'transaction_id': 'str',
-        'strong_authentication': 'TssV2TransactionsGet200ResponseConsumerAuthenticationInformationStrongAuthentication'
+        'strong_authentication': 'ConsumerAuthenticationInformationStrongAuthentication'
     }
 
     attribute_map = {
@@ -165,7 +165,7 @@ class TssV2TransactionsGet200ResponseConsumerAuthenticationInformation(object):
         Gets the strong_authentication of this TssV2TransactionsGet200ResponseConsumerAuthenticationInformation.
 
         :return: The strong_authentication of this TssV2TransactionsGet200ResponseConsumerAuthenticationInformation.
-        :rtype: TssV2TransactionsGet200ResponseConsumerAuthenticationInformationStrongAuthentication
+        :rtype: ConsumerAuthenticationInformationStrongAuthentication
         """
         return self._strong_authentication
 
@@ -175,7 +175,7 @@ class TssV2TransactionsGet200ResponseConsumerAuthenticationInformation(object):
         Sets the strong_authentication of this TssV2TransactionsGet200ResponseConsumerAuthenticationInformation.
 
         :param strong_authentication: The strong_authentication of this TssV2TransactionsGet200ResponseConsumerAuthenticationInformation.
-        :type: TssV2TransactionsGet200ResponseConsumerAuthenticationInformationStrongAuthentication
+        :type: ConsumerAuthenticationInformationStrongAuthentication
         """
 
         self._strong_authentication = strong_authentication

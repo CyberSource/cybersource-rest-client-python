@@ -65,6 +65,7 @@ from .transaction_details_api import TransactionDetailsApi
 from .transaction_query_api import TransactionQueryApi
 from .transient_token_data_v2_api import TransientTokenDataV2Api
 from .ucp_checkout_api import UCPCheckoutApi
+from .unified_api import UnifiedApi
 from .unified_checkout_capture_context_api import UnifiedCheckoutCaptureContextApi
 from .unified_checkout_v1_capture_context_api import UnifiedCheckoutV1CaptureContextApi
 from .user_management_api import UserManagementApi

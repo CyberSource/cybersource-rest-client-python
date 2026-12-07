@@ -64,7 +64,7 @@ class Iccv1tokensConsumerIdentity(object):
     def identity_type(self):
         """
         Gets the identity_type of this Iccv1tokensConsumerIdentity.
-        Type of Consumer Identity transmitted or collected.   Possible values:     - `EMAIL_ADDRESS`   - `MOBILE_PHONE_NUMBER` 
+        (Required) Type of Consumer Identity transmitted or collected.   Possible values:     - `EMAIL_ADDRESS`   - `MOBILE_PHONE_NUMBER`   - `USER_NAME` 
 
         :return: The identity_type of this Iccv1tokensConsumerIdentity.
         :rtype: str
@@ -75,7 +75,7 @@ class Iccv1tokensConsumerIdentity(object):
     def identity_type(self, identity_type):
         """
         Sets the identity_type of this Iccv1tokensConsumerIdentity.
-        Type of Consumer Identity transmitted or collected.   Possible values:     - `EMAIL_ADDRESS`   - `MOBILE_PHONE_NUMBER` 
+        (Required) Type of Consumer Identity transmitted or collected.   Possible values:     - `EMAIL_ADDRESS`   - `MOBILE_PHONE_NUMBER`   - `USER_NAME` 
 
         :param identity_type: The identity_type of this Iccv1tokensConsumerIdentity.
         :type: str
@@ -87,7 +87,7 @@ class Iccv1tokensConsumerIdentity(object):
     def identity_value(self):
         """
         Gets the identity_value of this Iccv1tokensConsumerIdentity.
-        Consumer Identity value that corresponds to the Consumer Identity Type.
+        (Required) Consumer Identity value that corresponds to the Consumer Identity Type.
 
         :return: The identity_value of this Iccv1tokensConsumerIdentity.
         :rtype: str
@@ -98,7 +98,7 @@ class Iccv1tokensConsumerIdentity(object):
     def identity_value(self, identity_value):
         """
         Sets the identity_value of this Iccv1tokensConsumerIdentity.
-        Consumer Identity value that corresponds to the Consumer Identity Type.
+        (Required) Consumer Identity value that corresponds to the Consumer Identity Type.
 
         :param identity_value: The identity_value of this Iccv1tokensConsumerIdentity.
         :type: str
@@ -110,7 +110,7 @@ class Iccv1tokensConsumerIdentity(object):
     def identity_provider(self):
         """
         Gets the identity_provider of this Iccv1tokensConsumerIdentity.
-        Identity provider of the Consumer Identity.   Possible values:     - `VISA`   - `PARTNER` (Default) 
+        (Optional) Identity provider of the Consumer Identity.   Possible values:     - `VISA`   - `PARTNER` (Default) 
 
         :return: The identity_provider of this Iccv1tokensConsumerIdentity.
         :rtype: str
@@ -121,7 +121,7 @@ class Iccv1tokensConsumerIdentity(object):
     def identity_provider(self, identity_provider):
         """
         Sets the identity_provider of this Iccv1tokensConsumerIdentity.
-        Identity provider of the Consumer Identity.   Possible values:     - `VISA`   - `PARTNER` (Default) 
+        (Optional) Identity provider of the Consumer Identity.   Possible values:     - `VISA`   - `PARTNER` (Default) 
 
         :param identity_provider: The identity_provider of this Iccv1tokensConsumerIdentity.
         :type: str
@@ -133,7 +133,7 @@ class Iccv1tokensConsumerIdentity(object):
     def identity_provider_url(self):
         """
         Gets the identity_provider_url of this Iccv1tokensConsumerIdentity.
-        Domain Name/URL(iss) of the Identity provider of the Consumer Identity.
+        (Optional) Domain Name/URL(iss) of the Identity provider of the Consumer Identity.
 
         :return: The identity_provider_url of this Iccv1tokensConsumerIdentity.
         :rtype: str
@@ -144,7 +144,7 @@ class Iccv1tokensConsumerIdentity(object):
     def identity_provider_url(self, identity_provider_url):
         """
         Sets the identity_provider_url of this Iccv1tokensConsumerIdentity.
-        Domain Name/URL(iss) of the Identity provider of the Consumer Identity.
+        (Optional) Domain Name/URL(iss) of the Identity provider of the Consumer Identity.
 
         :param identity_provider_url: The identity_provider_url of this Iccv1tokensConsumerIdentity.
         :type: str

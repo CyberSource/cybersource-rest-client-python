@@ -87,7 +87,7 @@ class Iccv1instructionsMandates(object):
     def mandate_id(self):
         """
         Gets the mandate_id of this Iccv1instructionsMandates.
-        Unique identifier with in the context of a purchase-intent for the mandate.   Assigned by Partner. Id shall not be reused when a mandate is updated/deleted. 
+        (Required) Unique identifier with in the context of a purchase-intent for the mandate.   Assigned by Partner. Id shall not be reused when a mandate is updated/deleted.   The service does not check for reuse, so your integration must generate a new mandateId for each new or changed mandate. 
 
         :return: The mandate_id of this Iccv1instructionsMandates.
         :rtype: str
@@ -98,7 +98,7 @@ class Iccv1instructionsMandates(object):
     def mandate_id(self, mandate_id):
         """
         Sets the mandate_id of this Iccv1instructionsMandates.
-        Unique identifier with in the context of a purchase-intent for the mandate.   Assigned by Partner. Id shall not be reused when a mandate is updated/deleted. 
+        (Required) Unique identifier with in the context of a purchase-intent for the mandate.   Assigned by Partner. Id shall not be reused when a mandate is updated/deleted.   The service does not check for reuse, so your integration must generate a new mandateId for each new or changed mandate. 
 
         :param mandate_id: The mandate_id of this Iccv1instructionsMandates.
         :type: str
@@ -110,7 +110,7 @@ class Iccv1instructionsMandates(object):
     def preferred_merchant_name(self):
         """
         Gets the preferred_merchant_name of this Iccv1instructionsMandates.
-        User merchant preference.
+        (Optional) User merchant preference.
 
         :return: The preferred_merchant_name of this Iccv1instructionsMandates.
         :rtype: str
@@ -121,7 +121,7 @@ class Iccv1instructionsMandates(object):
     def preferred_merchant_name(self, preferred_merchant_name):
         """
         Sets the preferred_merchant_name of this Iccv1instructionsMandates.
-        User merchant preference.
+        (Optional) User merchant preference.
 
         :param preferred_merchant_name: The preferred_merchant_name of this Iccv1instructionsMandates.
         :type: str
@@ -133,7 +133,7 @@ class Iccv1instructionsMandates(object):
     def merchant_category(self):
         """
         Gets the merchant_category of this Iccv1instructionsMandates.
-        Merchant category Description.
+        (Optional) Merchant category Description.
 
         :return: The merchant_category of this Iccv1instructionsMandates.
         :rtype: str
@@ -144,7 +144,7 @@ class Iccv1instructionsMandates(object):
     def merchant_category(self, merchant_category):
         """
         Sets the merchant_category of this Iccv1instructionsMandates.
-        Merchant category Description.
+        (Optional) Merchant category Description.
 
         :param merchant_category: The merchant_category of this Iccv1instructionsMandates.
         :type: str
@@ -156,7 +156,7 @@ class Iccv1instructionsMandates(object):
     def merchant_category_code(self):
         """
         Gets the merchant_category_code of this Iccv1instructionsMandates.
-        Merchant category Code. Once it is checked, it has to be valid merchant category code. Ex:\" 5311\"
+        (Optional) Merchant category Code. Once it is checked, it has to be valid merchant category code. Ex:\" 5311\"
 
         :return: The merchant_category_code of this Iccv1instructionsMandates.
         :rtype: str
@@ -167,7 +167,7 @@ class Iccv1instructionsMandates(object):
     def merchant_category_code(self, merchant_category_code):
         """
         Sets the merchant_category_code of this Iccv1instructionsMandates.
-        Merchant category Code. Once it is checked, it has to be valid merchant category code. Ex:\" 5311\"
+        (Optional) Merchant category Code. Once it is checked, it has to be valid merchant category code. Ex:\" 5311\"
 
         :param merchant_category_code: The merchant_category_code of this Iccv1instructionsMandates.
         :type: str
@@ -221,7 +221,7 @@ class Iccv1instructionsMandates(object):
     def effective_until_time(self):
         """
         Gets the effective_until_time of this Iccv1instructionsMandates.
-        UTC time in Unix epoch format.
+        (Required) UTC time in Unix epoch seconds, maximum 12 characters. The maximum allowed duration varies by region.   Must be a future time when you initiate or update a purchase intent. If it is in the past, the request is rejected with HTTP 400 and the message \"effectiveUntilTime must be a future time\"; send a future value and retry.   Once this time passes, retrieving payment credentials for the purchase intent returns a DECLINED status; create a new purchase intent. 
 
         :return: The effective_until_time of this Iccv1instructionsMandates.
         :rtype: str
@@ -232,7 +232,7 @@ class Iccv1instructionsMandates(object):
     def effective_until_time(self, effective_until_time):
         """
         Sets the effective_until_time of this Iccv1instructionsMandates.
-        UTC time in Unix epoch format.
+        (Required) UTC time in Unix epoch seconds, maximum 12 characters. The maximum allowed duration varies by region.   Must be a future time when you initiate or update a purchase intent. If it is in the past, the request is rejected with HTTP 400 and the message \"effectiveUntilTime must be a future time\"; send a future value and retry.   Once this time passes, retrieving payment credentials for the purchase intent returns a DECLINED status; create a new purchase intent. 
 
         :param effective_until_time: The effective_until_time of this Iccv1instructionsMandates.
         :type: str
@@ -244,7 +244,7 @@ class Iccv1instructionsMandates(object):
     def quantity(self):
         """
         Gets the quantity of this Iccv1instructionsMandates.
-        Quantity of the product.
+        (Optional) Quantity of the product.
 
         :return: The quantity of this Iccv1instructionsMandates.
         :rtype: str
@@ -255,7 +255,7 @@ class Iccv1instructionsMandates(object):
     def quantity(self, quantity):
         """
         Sets the quantity of this Iccv1instructionsMandates.
-        Quantity of the product.
+        (Optional) Quantity of the product.
 
         :param quantity: The quantity of this Iccv1instructionsMandates.
         :type: str
@@ -267,7 +267,7 @@ class Iccv1instructionsMandates(object):
     def description(self):
         """
         Gets the description of this Iccv1instructionsMandates.
-        Description of the product.
+        (Required) Description of the product.
 
         :return: The description of this Iccv1instructionsMandates.
         :rtype: str
@@ -278,7 +278,7 @@ class Iccv1instructionsMandates(object):
     def description(self, description):
         """
         Sets the description of this Iccv1instructionsMandates.
-        Description of the product.
+        (Required) Description of the product.
 
         :param description: The description of this Iccv1instructionsMandates.
         :type: str
