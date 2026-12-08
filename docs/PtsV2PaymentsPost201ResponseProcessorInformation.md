@@ -38,7 +38,7 @@ Name | Type | Description | Notes
 **complete_url** | **str** | The redirect URL for forwarding the consumer to complete page.  This redirect needed by PSP to track browser information of consumer. PSP then redirect consumer to merchant success URL.  | [optional] 
 **signature** | **str** |  | [optional] 
 **public_key** | **str** |  | [optional] 
-**seller_protection** | [**PtsV2PaymentsPost201ResponseProcessorInformationSellerProtection**](PtsV2PaymentsPost201ResponseProcessorInformationSellerProtection.md) |  | [optional] 
+**seller_protection** | [**ProcessorInformationSellerProtection**](ProcessorInformationSellerProtection.md) |  | [optional] 
 **transaction_expiry_date** | **str** | The date on which the transaction expires and payment cannot be made.  | [optional] 
 **custom_url** | **str** | For merchants to declare customs Customs declaration service URL.  | [optional] 
 **scheme_assigned_id** | **str** | Unique id assigned to a merchant by the APM and not PSP The merchant ID, as boarded with Alipay  | [optional] 
@@ -47,9 +47,11 @@ Name | Type | Description | Notes
 **update_time_utc** | **str** | The date and time when the transaction was last updated, in Internet date and time format.  | [optional] 
 **expiration_time_utc** | **str** | The date and time when the authorized payment expires, in Internet date and time format.  | [optional] 
 **order_id** | **str** | The id of the order  | [optional] 
-**order_status** | **str** | The order status.  Possible values: - &#x60;CREATED&#x60; - &#x60;VOIDED&#x60; - &#x60;COMPLETED&#x60; - &#x60;PAYER_ACTION_REQUIRED&#x60;  | [optional] 
+**order_status** | **str** | The order status.  Possible values: - &#x60;CREATED&#x60; - &#x60;VOIDED&#x60; - &#x60;COMPLETED&#x60; - &#x60;PAYER_ACTION_REQUIRED&#x60; - &#x60;STEP_UP_REQUIRED&#x60;  | [optional] 
 **merchant_risk_prediction** | **str** | Mastercard is introducing the Merchant Risk Predict Service in the middle East/Africa Region. A newly launched service comprised of seven independent artificial intelligence (AI)-powered scores intended to augment existing merchant risk management practices.  | [optional] 
 **network** | [**Ptsv2paymentsProcessorInformationReversalNetwork**](Ptsv2paymentsProcessorInformationReversalNetwork.md) |  | [optional] 
+**cedp_verified_indicator** | **str** | Merchant Commercial Enhanced Data Program (CEDP) verified indicator received in authorization response messages for U.S. domestic transactions containing a credential for the commercial credit products.  This field flows in ISO field 34, DSID 02 tag DA, in AN, EBCDIC format.  Possible values: - &#x60;Y&#x60;: Merchant CEDP verified  This field is for internal processing only (TC33A usage) and is not sent back to the merchant.  #### Used by **Authorization Response** Response field only.  | [optional] 
+**transaction_link_identifier** | **str** | Transaction Link Identifier (TLID). Links all messages within a transaction lifecycle for Mastercard transactions. Received from Mastercard in the authorization response and automatically replayed for lifecycle transactions (reversals, follow-on credits, authorization refresh).  #### PIN Debit Also returned for PIN Debit purchase, credit, and reversal transactions. For PIN Debit (Visa Gateway) flows, this value is mapped to Visa Field 111 (DSI 07, Tag C0).  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

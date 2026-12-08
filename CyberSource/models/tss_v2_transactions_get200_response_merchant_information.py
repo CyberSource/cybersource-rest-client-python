@@ -30,22 +30,27 @@ class TssV2TransactionsGet200ResponseMerchantInformation(object):
                             and the value is json key in definition.
     """
     swagger_types = {
-        'merchant_descriptor': 'TssV2TransactionsGet200ResponseMerchantInformationMerchantDescriptor'
+        'merchant_descriptor': 'TssV2TransactionsGet200ResponseMerchantInformationMerchantDescriptor',
+        'acquirer_id': 'str'
     }
 
     attribute_map = {
-        'merchant_descriptor': 'merchantDescriptor'
+        'merchant_descriptor': 'merchantDescriptor',
+        'acquirer_id': 'acquirerId'
     }
 
-    def __init__(self, merchant_descriptor=None):
+    def __init__(self, merchant_descriptor=None, acquirer_id=None):
         """
         TssV2TransactionsGet200ResponseMerchantInformation - a model defined in Swagger
         """
 
         self._merchant_descriptor = None
+        self._acquirer_id = None
 
         if merchant_descriptor is not None:
           self.merchant_descriptor = merchant_descriptor
+        if acquirer_id is not None:
+          self.acquirer_id = acquirer_id
 
     @property
     def merchant_descriptor(self):
@@ -67,6 +72,29 @@ class TssV2TransactionsGet200ResponseMerchantInformation(object):
         """
 
         self._merchant_descriptor = merchant_descriptor
+
+    @property
+    def acquirer_id(self):
+        """
+        Gets the acquirer_id of this TssV2TransactionsGet200ResponseMerchantInformation.
+        Identifier for the Acquirer Organization 
+
+        :return: The acquirer_id of this TssV2TransactionsGet200ResponseMerchantInformation.
+        :rtype: str
+        """
+        return self._acquirer_id
+
+    @acquirer_id.setter
+    def acquirer_id(self, acquirer_id):
+        """
+        Sets the acquirer_id of this TssV2TransactionsGet200ResponseMerchantInformation.
+        Identifier for the Acquirer Organization 
+
+        :param acquirer_id: The acquirer_id of this TssV2TransactionsGet200ResponseMerchantInformation.
+        :type: str
+        """
+
+        self._acquirer_id = acquirer_id
 
     def to_dict(self):
         """

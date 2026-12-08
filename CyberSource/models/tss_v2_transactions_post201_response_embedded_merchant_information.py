@@ -30,22 +30,27 @@ class TssV2TransactionsPost201ResponseEmbeddedMerchantInformation(object):
                             and the value is json key in definition.
     """
     swagger_types = {
-        'reseller_id': 'str'
+        'reseller_id': 'str',
+        'acquirer_id': 'str'
     }
 
     attribute_map = {
-        'reseller_id': 'resellerId'
+        'reseller_id': 'resellerId',
+        'acquirer_id': 'acquirerId'
     }
 
-    def __init__(self, reseller_id=None):
+    def __init__(self, reseller_id=None, acquirer_id=None):
         """
         TssV2TransactionsPost201ResponseEmbeddedMerchantInformation - a model defined in Swagger
         """
 
         self._reseller_id = None
+        self._acquirer_id = None
 
         if reseller_id is not None:
           self.reseller_id = reseller_id
+        if acquirer_id is not None:
+          self.acquirer_id = acquirer_id
 
     @property
     def reseller_id(self):
@@ -69,6 +74,29 @@ class TssV2TransactionsPost201ResponseEmbeddedMerchantInformation(object):
         """
 
         self._reseller_id = reseller_id
+
+    @property
+    def acquirer_id(self):
+        """
+        Gets the acquirer_id of this TssV2TransactionsPost201ResponseEmbeddedMerchantInformation.
+        Identifier for the Acquirer Organization 
+
+        :return: The acquirer_id of this TssV2TransactionsPost201ResponseEmbeddedMerchantInformation.
+        :rtype: str
+        """
+        return self._acquirer_id
+
+    @acquirer_id.setter
+    def acquirer_id(self, acquirer_id):
+        """
+        Sets the acquirer_id of this TssV2TransactionsPost201ResponseEmbeddedMerchantInformation.
+        Identifier for the Acquirer Organization 
+
+        :param acquirer_id: The acquirer_id of this TssV2TransactionsPost201ResponseEmbeddedMerchantInformation.
+        :type: str
+        """
+
+        self._acquirer_id = acquirer_id
 
     def to_dict(self):
         """

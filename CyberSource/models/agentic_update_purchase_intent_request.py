@@ -31,11 +31,11 @@ class AgenticUpdatePurchaseIntentRequest(object):
     """
     swagger_types = {
         'client_correlation_id': 'str',
-        'payment_information': 'Acpv1tokensPaymentInformation',
-        'device_information': 'Acpv1tokensDeviceInformation',
-        'assurance_data': 'list[Acpv1tokensAssuranceData]',
-        'mandates': 'list[Acpv1instructionsMandates]',
-        'buyer_information': 'Acpv1tokensBuyerInformation',
+        'payment_information': 'Iccv1tokensPaymentInformation',
+        'device_information': 'Iccv1tokensDeviceInformation',
+        'assurance_data': 'list[Iccv1tokensAssuranceData]',
+        'mandates': 'list[Iccv1instructionsMandates]',
+        'buyer_information': 'Iccv1tokensBuyerInformation',
         'consumer_prompt': 'str'
     }
 
@@ -76,7 +76,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def client_correlation_id(self):
         """
         Gets the client_correlation_id of this AgenticUpdatePurchaseIntentRequest.
-        Client Correlation Id used during the tokenization or during FIDO assertion.
+        (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
 
         :return: The client_correlation_id of this AgenticUpdatePurchaseIntentRequest.
         :rtype: str
@@ -87,7 +87,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def client_correlation_id(self, client_correlation_id):
         """
         Sets the client_correlation_id of this AgenticUpdatePurchaseIntentRequest.
-        Client Correlation Id used during the tokenization or during FIDO assertion.
+        (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
 
         :param client_correlation_id: The client_correlation_id of this AgenticUpdatePurchaseIntentRequest.
         :type: str
@@ -101,7 +101,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
         Gets the payment_information of this AgenticUpdatePurchaseIntentRequest.
 
         :return: The payment_information of this AgenticUpdatePurchaseIntentRequest.
-        :rtype: Acpv1tokensPaymentInformation
+        :rtype: Iccv1tokensPaymentInformation
         """
         return self._payment_information
 
@@ -111,7 +111,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
         Sets the payment_information of this AgenticUpdatePurchaseIntentRequest.
 
         :param payment_information: The payment_information of this AgenticUpdatePurchaseIntentRequest.
-        :type: Acpv1tokensPaymentInformation
+        :type: Iccv1tokensPaymentInformation
         """
 
         self._payment_information = payment_information
@@ -122,7 +122,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
         Gets the device_information of this AgenticUpdatePurchaseIntentRequest.
 
         :return: The device_information of this AgenticUpdatePurchaseIntentRequest.
-        :rtype: Acpv1tokensDeviceInformation
+        :rtype: Iccv1tokensDeviceInformation
         """
         return self._device_information
 
@@ -132,7 +132,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
         Sets the device_information of this AgenticUpdatePurchaseIntentRequest.
 
         :param device_information: The device_information of this AgenticUpdatePurchaseIntentRequest.
-        :type: Acpv1tokensDeviceInformation
+        :type: Iccv1tokensDeviceInformation
         """
 
         self._device_information = device_information
@@ -141,10 +141,10 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def assurance_data(self):
         """
         Gets the assurance_data of this AgenticUpdatePurchaseIntentRequest.
-        Assurance data.
+        (Required) At least one entry must be provided. Your integration must populate these values; they are not populated automatically (for example, by the payment iframe). A FIDO (Passkey) assertion is valid for 8 minutes. If it has expired, re-authenticate the consumer with Passkey to obtain a new assertion before calling this operation. 
 
         :return: The assurance_data of this AgenticUpdatePurchaseIntentRequest.
-        :rtype: list[Acpv1tokensAssuranceData]
+        :rtype: list[Iccv1tokensAssuranceData]
         """
         return self._assurance_data
 
@@ -152,10 +152,10 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def assurance_data(self, assurance_data):
         """
         Sets the assurance_data of this AgenticUpdatePurchaseIntentRequest.
-        Assurance data.
+        (Required) At least one entry must be provided. Your integration must populate these values; they are not populated automatically (for example, by the payment iframe). A FIDO (Passkey) assertion is valid for 8 minutes. If it has expired, re-authenticate the consumer with Passkey to obtain a new assertion before calling this operation. 
 
         :param assurance_data: The assurance_data of this AgenticUpdatePurchaseIntentRequest.
-        :type: list[Acpv1tokensAssuranceData]
+        :type: list[Iccv1tokensAssuranceData]
         """
 
         self._assurance_data = assurance_data
@@ -164,9 +164,10 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def mandates(self):
         """
         Gets the mandates of this AgenticUpdatePurchaseIntentRequest.
+        (Required) Mandate data.
 
         :return: The mandates of this AgenticUpdatePurchaseIntentRequest.
-        :rtype: list[Acpv1instructionsMandates]
+        :rtype: list[Iccv1instructionsMandates]
         """
         return self._mandates
 
@@ -174,9 +175,10 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def mandates(self, mandates):
         """
         Sets the mandates of this AgenticUpdatePurchaseIntentRequest.
+        (Required) Mandate data.
 
         :param mandates: The mandates of this AgenticUpdatePurchaseIntentRequest.
-        :type: list[Acpv1instructionsMandates]
+        :type: list[Iccv1instructionsMandates]
         """
 
         self._mandates = mandates
@@ -187,7 +189,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
         Gets the buyer_information of this AgenticUpdatePurchaseIntentRequest.
 
         :return: The buyer_information of this AgenticUpdatePurchaseIntentRequest.
-        :rtype: Acpv1tokensBuyerInformation
+        :rtype: Iccv1tokensBuyerInformation
         """
         return self._buyer_information
 
@@ -197,7 +199,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
         Sets the buyer_information of this AgenticUpdatePurchaseIntentRequest.
 
         :param buyer_information: The buyer_information of this AgenticUpdatePurchaseIntentRequest.
-        :type: Acpv1tokensBuyerInformation
+        :type: Iccv1tokensBuyerInformation
         """
 
         self._buyer_information = buyer_information
@@ -206,7 +208,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def consumer_prompt(self):
         """
         Gets the consumer_prompt of this AgenticUpdatePurchaseIntentRequest.
-        Recap - A summary or condensed version of user prompts that leads to the purchase.
+        (Optional) Recap - A summary or condensed version of user prompts that leads to the purchase.
 
         :return: The consumer_prompt of this AgenticUpdatePurchaseIntentRequest.
         :rtype: str
@@ -217,7 +219,7 @@ class AgenticUpdatePurchaseIntentRequest(object):
     def consumer_prompt(self, consumer_prompt):
         """
         Sets the consumer_prompt of this AgenticUpdatePurchaseIntentRequest.
-        Recap - A summary or condensed version of user prompts that leads to the purchase.
+        (Optional) Recap - A summary or condensed version of user prompts that leads to the purchase.
 
         :param consumer_prompt: The consumer_prompt of this AgenticUpdatePurchaseIntentRequest.
         :type: str

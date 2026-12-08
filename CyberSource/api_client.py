@@ -16,7 +16,6 @@ import json
 import mimetypes
 import tempfile
 import threading
-import pkg_resources
 
 from datetime import date, datetime
 
@@ -105,8 +104,11 @@ class ApiClient(object):
         self.default_headers[header_name] = header_value
 
     def get_client_id(self):
-        version = pkg_resources.require("cybersource-rest-client-python")[0].version
-        return "cybs-rest-sdk-python-" + version
+        try:
+            from importlib.metadata import version
+        except ImportError:
+            from importlib_metadata import version
+        return "cybs-rest-sdk-python-" + version("cybersource-rest-client-python")
     
     def remove_first_underscore(self, dict_obj):
         converted_dict_obj = {}
@@ -151,10 +153,11 @@ class ApiClient(object):
         self.mconfig = MerchantConfiguration()
         self.mconfig.set_merchantconfig(config)
 
-        self.rest_client = RESTClientObject(mconfig=self.mconfig)
-
         # This implements the fall back logic for JWT parameters key alias,key password,json file path
         self.mconfig.validate_merchant_details(config)
+
+        self.rest_client = RESTClientObject(mconfig=self.mconfig)
+
         # Setting the Host by reading the Environment(SANDBOX/PRODUCTION) from Merchant Config
         if self.mconfig.IntermediateHost:
             self.host = self.mconfig.IntermediateHost
@@ -195,7 +198,9 @@ class ApiClient(object):
 
             token = "Bearer " + token
             header_params['Authorization'] = str(token)
-        
+        header_params['v-c-sdk-telemetry-merchant-id'] = str(self.mconfig.merchant_id)
+        if self.mconfig.isSDK:
+            header_params['v-c-sdk-telemetry-mcp'] = "true"
 
     #  Set the digest
     def set_digest(self, body):
@@ -301,7 +306,7 @@ class ApiClient(object):
             url = GlobalLabelParameters.HTTP_URL_PREFIX+self.host + resource_path
         
         if self.download_file_path is not None:
-            _preload_content = False        
+            _preload_content = False
             _request_timeout = 3000
 
         # add client additional headers and override the previous one except signature header

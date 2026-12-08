@@ -30,22 +30,32 @@ class Ptsv2paymentsidrefundsProcessingInformationRefundOptions(object):
                             and the value is json key in definition.
     """
     swagger_types = {
-        'reason': 'str'
+        'reason': 'str',
+        'reconciliation_id_alternate': 'str',
+        'skip_fast_refund': 'bool'
     }
 
     attribute_map = {
-        'reason': 'reason'
+        'reason': 'reason',
+        'reconciliation_id_alternate': 'reconciliationIdAlternate',
+        'skip_fast_refund': 'skipFastRefund'
     }
 
-    def __init__(self, reason=None):
+    def __init__(self, reason=None, reconciliation_id_alternate=None, skip_fast_refund=None):
         """
         Ptsv2paymentsidrefundsProcessingInformationRefundOptions - a model defined in Swagger
         """
 
         self._reason = None
+        self._reconciliation_id_alternate = None
+        self._skip_fast_refund = None
 
         if reason is not None:
           self.reason = reason
+        if reconciliation_id_alternate is not None:
+          self.reconciliation_id_alternate = reconciliation_id_alternate
+        if skip_fast_refund is not None:
+          self.skip_fast_refund = skip_fast_refund
 
     @property
     def reason(self):
@@ -69,6 +79,52 @@ class Ptsv2paymentsidrefundsProcessingInformationRefundOptions(object):
         """
 
         self._reason = reason
+
+    @property
+    def reconciliation_id_alternate(self):
+        """
+        Gets the reconciliation_id_alternate of this Ptsv2paymentsidrefundsProcessingInformationRefundOptions.
+        Alternative reference number that can be up to 12 characters in length. If this field is used, it overrides any data added to the ccCaptureService_reconciliationID field. You can use this value to reconcile Cybersource reports with processor reports.
+
+        :return: The reconciliation_id_alternate of this Ptsv2paymentsidrefundsProcessingInformationRefundOptions.
+        :rtype: str
+        """
+        return self._reconciliation_id_alternate
+
+    @reconciliation_id_alternate.setter
+    def reconciliation_id_alternate(self, reconciliation_id_alternate):
+        """
+        Sets the reconciliation_id_alternate of this Ptsv2paymentsidrefundsProcessingInformationRefundOptions.
+        Alternative reference number that can be up to 12 characters in length. If this field is used, it overrides any data added to the ccCaptureService_reconciliationID field. You can use this value to reconcile Cybersource reports with processor reports.
+
+        :param reconciliation_id_alternate: The reconciliation_id_alternate of this Ptsv2paymentsidrefundsProcessingInformationRefundOptions.
+        :type: str
+        """
+
+        self._reconciliation_id_alternate = reconciliation_id_alternate
+
+    @property
+    def skip_fast_refund(self):
+        """
+        Gets the skip_fast_refund of this Ptsv2paymentsidrefundsProcessingInformationRefundOptions.
+        Indicates whether to skip fast refund processing for this refund request.  Applicable to follow-on refunds for merchants in India that use VPC processors.  Possible values: - `true`: Process the refund as a standard batch file refund. - `false`: Process the refund as a fast refund. 
+
+        :return: The skip_fast_refund of this Ptsv2paymentsidrefundsProcessingInformationRefundOptions.
+        :rtype: bool
+        """
+        return self._skip_fast_refund
+
+    @skip_fast_refund.setter
+    def skip_fast_refund(self, skip_fast_refund):
+        """
+        Sets the skip_fast_refund of this Ptsv2paymentsidrefundsProcessingInformationRefundOptions.
+        Indicates whether to skip fast refund processing for this refund request.  Applicable to follow-on refunds for merchants in India that use VPC processors.  Possible values: - `true`: Process the refund as a standard batch file refund. - `false`: Process the refund as a fast refund. 
+
+        :param skip_fast_refund: The skip_fast_refund of this Ptsv2paymentsidrefundsProcessingInformationRefundOptions.
+        :type: bool
+        """
+
+        self._skip_fast_refund = skip_fast_refund
 
     def to_dict(self):
         """

@@ -17,6 +17,9 @@ class GlobalLabelParameters:
     REQUEST_TARGET = "request-target"
     PUBLIC_KEY = "x5c"
     JWT = "JWT"
+    JWT_KEY_TYPE_P12 = "P12"
+    JWT_KEY_TYPE_SHARED_SECRET = "SHARED_SECRET"
+    INVALID_JWT_KEY_TYPE = "Invalid jwtKeyType. Must be 'P12' or 'SHARED_SECRET'."
     OAUTH = "OAUTH"
     MUTUAL_AUTH = "MUTUAL_AUTH"
     DATE = "Date"
@@ -37,6 +40,7 @@ class GlobalLabelParameters:
     HEADERS_PARAM = ", headers=\""
     MASKING_VALUE = "XXXXX"
     JWT_TIME = "iat"
+    JWT_EXP = "exp"
     JWT_ALGORITHM = "digestAlgorithm"
     JWT_DIGEST = "digest"
     CYBS_FILE_NAME = 'config_params'
@@ -44,12 +48,28 @@ class GlobalLabelParameters:
     LOG_FILE_NAME_DEFAULT = "cybs"
     OLD_RUN_ENVIRONMENT_CONSTANTS = ["CYBERSOURCE.ENVIRONMENT.SANDBOX", "CYBERSOURCE.ENVIRONMENT.PRODUCTION", "CYBERSOURCE.IN.ENVIRONMENT.SANDBOX", "CYBERSOURCE.IN.ENVIRONMENT.PRODUCTION"]
     PROXY_PREFIX = "https"
-    HIDE_MERCHANT_CONFIG_PROPS = "merchantid,merchant_secretkey,merchant_keyid,key_alias,key_password,responseMlePrivateKeyFilePath,responseMlePrivateKeyFilePassword,responseMlePrivateKey"
+    HIDE_MERCHANT_CONFIG_PROPS = {
+        "merchantid",
+        "merchant_secretkey",
+        "merchant_keyid",
+        "key_alias",
+        "key_password",
+        "responseMlePrivateKeyFilePath",
+        "responseMlePrivateKeyFilePassword",
+        "responseMlePrivateKey",
+        "proxy_password",
+        "client_secret",
+        "ssl_key_password",
+        "access_token",
+        "refresh_token",
+        "private_key"
+    }
     FILE_NOT_FOUND = "File not found. Check path/filename entered. Entered path/filename : "
     SYSTEM_ERROR = "System error encountered while accessing file : "
     AUTH_ERROR = "Check Authentication Type (HTTP_Signature/JWT) in cybs.json."
     KEY_ALIAS_NULL_EMPTY = "KeyAlias Empty/None. Assigining merchantID value"
     INVALID_KEY_ALIAS = "KeyAlias Invalid. Assigining merchantID value"
+    INCORRECT_KEY_ALIAS_FOR_METAKEY = "The Entered key_alias is Incorrect for MetaKey, Assigining portfolioID value"
     REQUEST_JSON_ERROR = "Request Json File missing. File Path :: "
     KEY_FILE_EMPTY = "KeyFileName is empty, Assigining merchantID value"
     REFER_LOG = "Please refer Log for details"
@@ -106,5 +126,7 @@ class GlobalLabelParameters:
     DEFAULT_MAX_POOL_SIZE = 10
     DEFAULT_MAX_KEEP_ALIVE_DELAY = 300 # in seconds
     DEFAULT_MAX_KEEP_ALIVE_IDLE_WINDOW = 60 # in seconds
+    DEFAULT_CONNECT_TIMEOUT_SECONDS = 10
+    DEFAULT_READ_TIMEOUT_SECONDS = 60
     MLE_CACHE_KEY_IDENTIFIER_FOR_RESPONSE_PRIVATE_KEY = "response_mle_private_key"
     RESPONSE_MLE_P12_PFX_CACHE_IDENTIFIER = "_responseMleP12Pfx"

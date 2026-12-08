@@ -51,9 +51,9 @@ class UnderwritingConfigurationOrganizationInformationBusinessInformation(object
         'address': 'UnderwritingConfigurationOrganizationInformationBusinessInformationAddress',
         'trading_address': 'UnderwritingConfigurationOrganizationInformationBusinessInformationTradingAddress',
         'business_contact': 'UnderwritingConfigurationOrganizationInformationBusinessInformationBusinessContact',
-        'business_details': 'UnderwritingConfigurationOrganizationInformationBusinessInformationBusinessDetails',
-        'owner_information': 'list[UnderwritingConfigurationOrganizationInformationBusinessInformationOwnerInformation]',
-        'director_information': 'list[UnderwritingConfigurationOrganizationInformationBusinessInformationDirectorInformation]'
+        'business_details': 'UnderwritingConfigurationBusinessDetails',
+        'owner_information': 'list[UnderwritingConfigurationOwnerInformation]',
+        'director_information': 'list[UnderwritingConfigurationDirectorInformation]'
     }
 
     attribute_map = {
@@ -632,7 +632,7 @@ class UnderwritingConfigurationOrganizationInformationBusinessInformation(object
         Gets the business_details of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
 
         :return: The business_details of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
-        :rtype: UnderwritingConfigurationOrganizationInformationBusinessInformationBusinessDetails
+        :rtype: UnderwritingConfigurationBusinessDetails
         """
         return self._business_details
 
@@ -642,7 +642,7 @@ class UnderwritingConfigurationOrganizationInformationBusinessInformation(object
         Sets the business_details of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
 
         :param business_details: The business_details of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
-        :type: UnderwritingConfigurationOrganizationInformationBusinessInformationBusinessDetails
+        :type: UnderwritingConfigurationBusinessDetails
         """
 
         self._business_details = business_details
@@ -653,7 +653,7 @@ class UnderwritingConfigurationOrganizationInformationBusinessInformation(object
         Gets the owner_information of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
 
         :return: The owner_information of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
-        :rtype: list[UnderwritingConfigurationOrganizationInformationBusinessInformationOwnerInformation]
+        :rtype: list[UnderwritingConfigurationOwnerInformation]
         """
         return self._owner_information
 
@@ -663,7 +663,7 @@ class UnderwritingConfigurationOrganizationInformationBusinessInformation(object
         Sets the owner_information of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
 
         :param owner_information: The owner_information of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
-        :type: list[UnderwritingConfigurationOrganizationInformationBusinessInformationOwnerInformation]
+        :type: list[UnderwritingConfigurationOwnerInformation]
         """
 
         self._owner_information = owner_information
@@ -674,7 +674,7 @@ class UnderwritingConfigurationOrganizationInformationBusinessInformation(object
         Gets the director_information of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
 
         :return: The director_information of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
-        :rtype: list[UnderwritingConfigurationOrganizationInformationBusinessInformationDirectorInformation]
+        :rtype: list[UnderwritingConfigurationDirectorInformation]
         """
         return self._director_information
 
@@ -684,7 +684,7 @@ class UnderwritingConfigurationOrganizationInformationBusinessInformation(object
         Sets the director_information of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
 
         :param director_information: The director_information of this UnderwritingConfigurationOrganizationInformationBusinessInformation.
-        :type: list[UnderwritingConfigurationOrganizationInformationBusinessInformationDirectorInformation]
+        :type: list[UnderwritingConfigurationDirectorInformation]
         """
 
         self._director_information = director_information

@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 **id** | **str** | The Id of the Tokenized Card.  | [optional] 
 **object** | **str** | The type. Possible Values: - tokenizedCard  | [optional] 
 **source** | **str** | Source of the card details. Possible Values: - ONFILE - TOKEN - ISSUER  | [optional] 
-**state** | **str** | State of the network token or network token provision. Possible Values:   ACTIVE : Network token is active.   SUSPENDED : Network token is suspended. This state can change back to ACTIVE.   DELETED : This is a final state for a network token instance.   UNPROVISIONED : A previous network token.  | [optional] 
+**state** | **str** | State of the network token or network token provision. Possible Values:   - ACTIVE : Network token is active.   - SUSPENDED : Network token is suspended. This state can change back to ACTIVE.   - DELETED : This is a final state for a network token instance.   - UNPROVISIONED : A previous network token.  | [optional] 
 **enrollment_id** | **str** | Unique id to identify this PAN/ enrollment.  | [optional] 
 **token_reference_id** | **str** | Unique ID for netwrok token.  | [optional] 
 **number** | **str** | The token requestor&#39;s network token for the provided PAN and consumer Id, if available.  | [optional] 
@@ -19,7 +19,9 @@ Name | Type | Description | Notes
 **eci** | **str** | Raw Electronic Commerce Indicator provided by the card association with the result of the cardholder authentication.  | [optional] 
 **requestor_id** | **str** | 11-digit identifier that uniquely identifies the Token Requestor.  | [optional] 
 **payment_account_reference** | **str** | Payment account reference.  | [optional] 
+**application_transaction_counter** | **str** | A sequence counter used as part of the input to the TAVV cryptogram and it is incremented for each cryptogram generation. This field is only returned for Visa network tokens.  | [optional] 
 **card** | [**Tmsv2TokenizedCardCard**](Tmsv2TokenizedCardCard.md) |  | [optional] 
+**verification_results** | [**Tmsv2TokenizedCardVerificationResults**](Tmsv2TokenizedCardVerificationResults.md) |  | [optional] 
 **metadata** | [**Tmsv2TokenizedCardMetadata**](Tmsv2TokenizedCardMetadata.md) |  | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

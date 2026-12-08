@@ -19,10 +19,11 @@ from authenticationsdk.util.Utility import parse_p12_file
 import os
 
 class CertInfo:
-    def __init__(self, certificate, timestamp, private_key):
+    def __init__(self, certificate, timestamp, private_key, x509Certificate=None):
         self.certificate = certificate
         self.timestamp = timestamp
         self.private_key = private_key
+        self.x509_certificate = x509Certificate
 
 class FileCache:
     _instance = None
@@ -54,7 +55,7 @@ class FileCache:
                 self.update_cache(merchant_config, p12_file_path, key_password)
             return self.filecache[filename_without_ext]
         except Exception:
-            raise ValueError(f"ERROR : KeyPassword provided: {key_password} is incorrect.")
+            raise ValueError("ERROR: Failed to load P12 certificate. The key password may be incorrect.")
         
     def update_cache(self, merchant_config, p12_file_path, key_password):
         file_last_modified_time = os.stat(p12_file_path).st_mtime
@@ -65,11 +66,11 @@ class FileCache:
         jwt_certificate_pem = jwt_certificate.public_bytes(serialization.Encoding.PEM)
         jwt_certificate_pem_unicode_str = jwt_certificate_pem.decode('utf-8')
         jwt_certificate_der_format = base64.b64encode(ssl.PEM_cert_to_DER_cert(jwt_certificate_pem_unicode_str))
-
         certificate_information = CertInfo(
             jwt_certificate_der_format,
             file_last_modified_time,
-            private_key
+            private_key,
+            jwt_certificate
         )
 
         with self._p12_cache_lock:
@@ -113,7 +114,7 @@ class FileCache:
             certificate_file_path = merchant_config.mleForRequestPublicCertPath
         # Priority #2: If mle_for_request_public_cert_path not provided, get mlecert from p12 if provided and jwt auth type
         elif (GlobalLabelParameters.JWT.lower() == merchant_config.authentication_type.lower() and 
-              merchant_config.p12KeyFilePath):
+              merchant_config.p12KeyFilePath and not merchant_config.is_shared_secret_key_type()):
             certificate_identifier = GlobalLabelParameters.MLE_CACHE_IDENTIFIER_FOR_P12_CERT
             certificate_file_path = merchant_config.p12KeyFilePath
         # Priority #3: Get mlecert from default cert in SDK as per CAS or PROD env.

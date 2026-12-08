@@ -31,19 +31,21 @@ class AgenticCancelPurchaseIntentRequest(object):
     """
     swagger_types = {
         'client_correlation_id': 'str',
-        'payment_information': 'Acpv1tokensPaymentInformation',
-        'device_information': 'Acpv1tokensDeviceInformation',
-        'assurance_data': 'list[Acpv1tokensAssuranceData]'
+        'payment_information': 'Iccv1tokensPaymentInformation',
+        'device_information': 'Iccv1tokensDeviceInformation',
+        'assurance_data': 'list[Iccv1tokensAssuranceData]',
+        'agent': 'Iccv1credentialsforinstructionAgent'
     }
 
     attribute_map = {
         'client_correlation_id': 'clientCorrelationId',
         'payment_information': 'paymentInformation',
         'device_information': 'deviceInformation',
-        'assurance_data': 'assuranceData'
+        'assurance_data': 'assuranceData',
+        'agent': 'agent'
     }
 
-    def __init__(self, client_correlation_id=None, payment_information=None, device_information=None, assurance_data=None):
+    def __init__(self, client_correlation_id=None, payment_information=None, device_information=None, assurance_data=None, agent=None):
         """
         AgenticCancelPurchaseIntentRequest - a model defined in Swagger
         """
@@ -52,18 +54,20 @@ class AgenticCancelPurchaseIntentRequest(object):
         self._payment_information = None
         self._device_information = None
         self._assurance_data = None
+        self._agent = None
 
         self.client_correlation_id = client_correlation_id
-        if payment_information is not None:
-          self.payment_information = payment_information
+        self.payment_information = payment_information
         self.device_information = device_information
         self.assurance_data = assurance_data
+        if agent is not None:
+          self.agent = agent
 
     @property
     def client_correlation_id(self):
         """
         Gets the client_correlation_id of this AgenticCancelPurchaseIntentRequest.
-        Client Correlation Id used during the tokenization or during FIDO assertion.
+        (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
 
         :return: The client_correlation_id of this AgenticCancelPurchaseIntentRequest.
         :rtype: str
@@ -74,7 +78,7 @@ class AgenticCancelPurchaseIntentRequest(object):
     def client_correlation_id(self, client_correlation_id):
         """
         Sets the client_correlation_id of this AgenticCancelPurchaseIntentRequest.
-        Client Correlation Id used during the tokenization or during FIDO assertion.
+        (Required) Client Correlation Id used during the tokenization or during FIDO assertion. You may reuse a value, but if you do, use the same value consistently across all associated ICC calls.
 
         :param client_correlation_id: The client_correlation_id of this AgenticCancelPurchaseIntentRequest.
         :type: str
@@ -88,7 +92,7 @@ class AgenticCancelPurchaseIntentRequest(object):
         Gets the payment_information of this AgenticCancelPurchaseIntentRequest.
 
         :return: The payment_information of this AgenticCancelPurchaseIntentRequest.
-        :rtype: Acpv1tokensPaymentInformation
+        :rtype: Iccv1tokensPaymentInformation
         """
         return self._payment_information
 
@@ -98,7 +102,7 @@ class AgenticCancelPurchaseIntentRequest(object):
         Sets the payment_information of this AgenticCancelPurchaseIntentRequest.
 
         :param payment_information: The payment_information of this AgenticCancelPurchaseIntentRequest.
-        :type: Acpv1tokensPaymentInformation
+        :type: Iccv1tokensPaymentInformation
         """
 
         self._payment_information = payment_information
@@ -109,7 +113,7 @@ class AgenticCancelPurchaseIntentRequest(object):
         Gets the device_information of this AgenticCancelPurchaseIntentRequest.
 
         :return: The device_information of this AgenticCancelPurchaseIntentRequest.
-        :rtype: Acpv1tokensDeviceInformation
+        :rtype: Iccv1tokensDeviceInformation
         """
         return self._device_information
 
@@ -119,7 +123,7 @@ class AgenticCancelPurchaseIntentRequest(object):
         Sets the device_information of this AgenticCancelPurchaseIntentRequest.
 
         :param device_information: The device_information of this AgenticCancelPurchaseIntentRequest.
-        :type: Acpv1tokensDeviceInformation
+        :type: Iccv1tokensDeviceInformation
         """
 
         self._device_information = device_information
@@ -128,10 +132,10 @@ class AgenticCancelPurchaseIntentRequest(object):
     def assurance_data(self):
         """
         Gets the assurance_data of this AgenticCancelPurchaseIntentRequest.
-        Assurance data.
+        (Required) Assurance data.   Not used for purchase intents created with Credentials for instruction, though it is still required; populate it the same way you would for other purchase intents. 
 
         :return: The assurance_data of this AgenticCancelPurchaseIntentRequest.
-        :rtype: list[Acpv1tokensAssuranceData]
+        :rtype: list[Iccv1tokensAssuranceData]
         """
         return self._assurance_data
 
@@ -139,13 +143,34 @@ class AgenticCancelPurchaseIntentRequest(object):
     def assurance_data(self, assurance_data):
         """
         Sets the assurance_data of this AgenticCancelPurchaseIntentRequest.
-        Assurance data.
+        (Required) Assurance data.   Not used for purchase intents created with Credentials for instruction, though it is still required; populate it the same way you would for other purchase intents. 
 
         :param assurance_data: The assurance_data of this AgenticCancelPurchaseIntentRequest.
-        :type: list[Acpv1tokensAssuranceData]
+        :type: list[Iccv1tokensAssuranceData]
         """
 
         self._assurance_data = assurance_data
+
+    @property
+    def agent(self):
+        """
+        Gets the agent of this AgenticCancelPurchaseIntentRequest.
+
+        :return: The agent of this AgenticCancelPurchaseIntentRequest.
+        :rtype: Iccv1credentialsforinstructionAgent
+        """
+        return self._agent
+
+    @agent.setter
+    def agent(self, agent):
+        """
+        Sets the agent of this AgenticCancelPurchaseIntentRequest.
+
+        :param agent: The agent of this AgenticCancelPurchaseIntentRequest.
+        :type: Iccv1credentialsforinstructionAgent
+        """
+
+        self._agent = agent
 
     def to_dict(self):
         """

@@ -9,13 +9,16 @@ from the CyberSource Flex V2 public keys API endpoint.
 from __future__ import absolute_import
 
 import json
+import re
 import ssl
 import certifi
 import urllib3
+from urllib.parse import quote
 
 from authenticationsdk.util.jwt.JWTUtility import get_rsa_public_key_from_jwk
 from authenticationsdk.util.jwt.JWTExceptions import InvalidJwkException
 from CyberSource.configuration import Configuration
+from authenticationsdk.util.GlobalLabelParameters import GlobalLabelParameters
 
 
 def fetch_public_key(kid, run_environment):
@@ -41,10 +44,17 @@ def fetch_public_key(kid, run_environment):
     if not kid:
         raise ValueError('kid parameter is required')
     
+    # Validate kid to prevent path traversal attacks (AISAST-10808)
+    kid_pattern = re.compile(r'^[a-zA-Z0-9\-_\.]+$')
+    if not kid_pattern.match(kid):
+        raise ValueError('Invalid kid parameter: contains disallowed characters')
+    if '..' in kid or '/' in kid or '\\' in kid:
+        raise ValueError('Invalid kid parameter: path traversal characters detected')
+    
     if not run_environment:
         raise ValueError('runEnvironment parameter is required')
     
-    url = f"https://{run_environment}/flex/v2/public-keys/{kid}"
+    url = f"https://{run_environment}/flex/v2/public-keys/{quote(kid, safe='')}"
     
     headers = {
         'Accept': 'application/json'
@@ -64,7 +74,15 @@ def fetch_public_key(kid, run_environment):
     
     try:
         # Make the HTTP GET request
-        response = http.request('GET', url, headers=headers)
+        response = http.request(
+            'GET',
+            url,
+            headers=headers,
+            timeout=urllib3.Timeout(
+                connect=GlobalLabelParameters.DEFAULT_CONNECT_TIMEOUT_SECONDS,
+                read=GlobalLabelParameters.DEFAULT_READ_TIMEOUT_SECONDS
+            )
+        )
         
         # Check if the request was successful
         if response.status not in range(200, 300):

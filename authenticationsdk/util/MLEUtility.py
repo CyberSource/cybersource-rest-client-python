@@ -11,6 +11,7 @@ from authenticationsdk.util.GlobalLabelParameters import GlobalLabelParameters
 import CyberSource.logging.log_factory as LogFactory
 from CyberSource.utilities.JWEResponse.JWEUtility import JWEUtility
 from authenticationsdk.util.Utility import to_jwk_private_key
+from authenticationsdk.util.CertificateUtility import CertificateUtility
 
 class MLEUtility:
     logger = None
@@ -75,7 +76,7 @@ class MLEUtility:
         return is_response_mle_for_api
 
     @staticmethod
-    def encrypt_request_payload(merchant_config, request_body):
+    def encrypt_request_payload(merchant_config, request_body, content_type=None):
         if MLEUtility.logger is None:
             MLEUtility.logger = LogFactory.setup_logger(__name__, merchant_config.log_config)
         logger = MLEUtility.logger
@@ -93,6 +94,15 @@ class MLEUtility:
             logger.debug("The certificate to use for MLE for requests is not provided in the merchant configuration. Please ensure that the certificate path is provided.")
             logger.debug("Currently, MLE for requests using HTTP Signature as authentication is not supported by Cybersource. By default, the SDK will fall back to non-encrypted requests.")
             return request_body
+        
+        # Special case: MLE Certificate not found when using SHARED_SECRET
+        if (mle_certificate is None and merchant_config.authentication_type.lower() == GlobalLabelParameters.JWT.lower() 
+            and merchant_config.is_shared_secret_key_type()):
+            error_msg = ("No certificate found for MLE Request. "
+                        "Please provide the Request MLE certificate file path via 'mleForRequestPublicCertPath' in merchant configuration. "
+                        "This is required when using jwtKeyType=SHARED_SECRET or when the P12 file does not contain the MLE certificate.")
+            logger.error(error_msg)
+            raise ValueError(error_msg)
 
         serial_number = MLEUtility.get_serial_number_from_certificate(mle_certificate, merchant_config)
         payload_bytes = payload.encode('utf-8')
@@ -111,6 +121,8 @@ class MLEUtility:
             "kid": serial_number,
             "iat": int(time.time())
         }
+        if isinstance(content_type, str) and content_type.strip() != "":
+            headers["cty"] = content_type
 
         # Create the JWE object and encrypt
         jwe_token = jwe.JWE(plaintext=payload_bytes, protected=json.dumps(headers))
@@ -245,16 +257,7 @@ class MLEUtility:
             MLEUtility.logger = LogFactory.setup_logger(__name__, merchant_config.log_config)
         logger = MLEUtility.logger
 
-        if certificate is None:
-            raise ValueError("MLE certificate is null")
-
-        # Get subject and look for 'serialNumber'
-        subject = certificate.subject
-        serial_number = None
-        for attribute in subject:
-            if attribute.oid == NameOID.SERIAL_NUMBER:
-                serial_number = attribute.value
-                break
+        serial_number = CertificateUtility.extract_serial_number_helper(certificate)
 
         if not serial_number:
             error_msg = f"Serial number not found in MLE certificate for alias {merchant_config.requestMleKeyAlias} in {merchant_config.p12KeyFilePath}"
@@ -285,7 +288,7 @@ class MLEUtility:
             ValueError: If the certificate with matching CN is not found or serial number is missing
         """
         try:
-            logger.debug(f"Extracting MLE KID from P12 file: {file_path} for merchantId: {merchant_id}")
+            logger.debug(f"Extracting MLE KID from P12 file: {file_path} for merchant key alias: {merchant_id}")
             
             # Get cached P12 object
             cache_obj = MLEUtility.get_cache()
@@ -387,10 +390,13 @@ class MLEUtility:
                 if is_cybs_p12:
                     logger.debug("Detected CyberSource P12 file, attempting to auto-extract responseMleKID")
                     try:
+                        use_metakey = getattr(merchant_config, 'use_metakey', False)
+                        response_mle_key_alias = merchant_config.portfolio_id if use_metakey else merchant_config.merchant_id
+
                         cybs_kid = MLEUtility.extract_response_mle_kid(
                             merchant_config.responseMlePrivateKeyFilePath,
                             merchant_config.responseMlePrivateKeyFilePassword,
-                            merchant_config.merchant_id,
+                            response_mle_key_alias,
                             logger
                         )
                         logger.info("Successfully auto-extracted responseMleKID from CyberSource P12 certificate")

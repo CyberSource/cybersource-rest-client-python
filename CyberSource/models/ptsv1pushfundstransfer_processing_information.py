@@ -34,9 +34,13 @@ class Ptsv1pushfundstransferProcessingInformation(object):
         'payouts_options': 'Ptsv1pushfundstransferProcessingInformationPayoutsOptions',
         'fee_program_id': 'str',
         'network_partner_id': 'str',
+        'transaction_type_indicator': 'str',
+        'interchange_rate_designator': 'str',
         'processing_code': 'str',
         'sharing_group_code': 'str',
-        'purpose_of_payment': 'str'
+        'purpose_of_payment': 'str',
+        'reconciliation_id': 'str',
+        'account_verification_code': 'list[str]'
     }
 
     attribute_map = {
@@ -44,12 +48,16 @@ class Ptsv1pushfundstransferProcessingInformation(object):
         'payouts_options': 'payoutsOptions',
         'fee_program_id': 'feeProgramId',
         'network_partner_id': 'networkPartnerId',
+        'transaction_type_indicator': 'transactionTypeIndicator',
+        'interchange_rate_designator': 'interchangeRateDesignator',
         'processing_code': 'processingCode',
         'sharing_group_code': 'sharingGroupCode',
-        'purpose_of_payment': 'purposeOfPayment'
+        'purpose_of_payment': 'purposeOfPayment',
+        'reconciliation_id': 'reconciliationId',
+        'account_verification_code': 'accountVerificationCode'
     }
 
-    def __init__(self, business_application_id=None, payouts_options=None, fee_program_id=None, network_partner_id=None, processing_code=None, sharing_group_code=None, purpose_of_payment=None):
+    def __init__(self, business_application_id=None, payouts_options=None, fee_program_id=None, network_partner_id=None, transaction_type_indicator=None, interchange_rate_designator=None, processing_code=None, sharing_group_code=None, purpose_of_payment=None, reconciliation_id=None, account_verification_code=None):
         """
         Ptsv1pushfundstransferProcessingInformation - a model defined in Swagger
         """
@@ -58,9 +66,13 @@ class Ptsv1pushfundstransferProcessingInformation(object):
         self._payouts_options = None
         self._fee_program_id = None
         self._network_partner_id = None
+        self._transaction_type_indicator = None
+        self._interchange_rate_designator = None
         self._processing_code = None
         self._sharing_group_code = None
         self._purpose_of_payment = None
+        self._reconciliation_id = None
+        self._account_verification_code = None
 
         if business_application_id is not None:
           self.business_application_id = business_application_id
@@ -70,18 +82,26 @@ class Ptsv1pushfundstransferProcessingInformation(object):
           self.fee_program_id = fee_program_id
         if network_partner_id is not None:
           self.network_partner_id = network_partner_id
+        if transaction_type_indicator is not None:
+          self.transaction_type_indicator = transaction_type_indicator
+        if interchange_rate_designator is not None:
+          self.interchange_rate_designator = interchange_rate_designator
         if processing_code is not None:
           self.processing_code = processing_code
         if sharing_group_code is not None:
           self.sharing_group_code = sharing_group_code
         if purpose_of_payment is not None:
           self.purpose_of_payment = purpose_of_payment
+        if reconciliation_id is not None:
+          self.reconciliation_id = reconciliation_id
+        if account_verification_code is not None:
+          self.account_verification_code = account_verification_code
 
     @property
     def business_application_id(self):
         """
         Gets the business_application_id of this Ptsv1pushfundstransferProcessingInformation.
-        Money Transfer (MT) - `AA`: Account to Account - `BI`: Bank-Initiated Money Transfer - `CD`: Cash Deposit - `FT`: Funds Transfer - `TU`: Prepaid Card Loan - `WT`: Wallet Transfer-Staged Digital Wallet (SDW) Transfer - `PP`: P2P Money Transfer  Funds Disbursement (FD) - `BB`: Business-to-business Supplier Payments - `BP`: Non-Card Bill Pay  - `CP`: Credit Card Bill Pay - `FD`: General Funds Disbursements - `GD`: Government Disbursements and Government Initiated Tax Refunds - `GP`: Gambling/Gaming Payouts (other than online gaming) - `LO`: Loyalty Payments - `MD`: Merchant Settlement - `MI`: Faster Refunds - `OG`: Online Gambling Payouts - `PD`: Payroll and Pension Disbursements - `RP`: Request-to-Pay Service 
+        Payouts transaction type.  Money Transfer (MT) - `AA`: Account to Account - `BI`: Bank-Initiated Money Transfer - `CD`: Cash Deposit - `FT`: Funds Transfer - `LA`: Liquid Assets - `PP`: P2P Money Transfer - `WT`: Wallet Transfer-Staged Digital Wallet (SDW) Transfer  Funds Disbursement (FD) - `BB`: Business-to-business Supplier Payments - `BP`: Non-Card Bill Pay - `CP`: Credit Card Bill Pay - `FD`: General Funds Disbursements - `GD`: Government Disbursements and Government Initiated Tax Refunds - `GP`: Gambling/Gaming Payouts (other than online gaming) - `LO`: Loyalty Payments - `MD`: Merchant Settlement - `MI`: Faster Refunds - `OG`: Online Gambling Payouts - `PD`: Payroll and Pension Disbursements - `RP`: Request-to-Pay Service - `TU`: Prepaid Card Load  Supported BAIs vary by payment gateway and configuration. Clients are responsible for confirming gateway specific BAI availability. Conditional - If not provided in payload, the value is picked from Merchant Configuration. 
 
         :return: The business_application_id of this Ptsv1pushfundstransferProcessingInformation.
         :rtype: str
@@ -92,7 +112,7 @@ class Ptsv1pushfundstransferProcessingInformation(object):
     def business_application_id(self, business_application_id):
         """
         Sets the business_application_id of this Ptsv1pushfundstransferProcessingInformation.
-        Money Transfer (MT) - `AA`: Account to Account - `BI`: Bank-Initiated Money Transfer - `CD`: Cash Deposit - `FT`: Funds Transfer - `TU`: Prepaid Card Loan - `WT`: Wallet Transfer-Staged Digital Wallet (SDW) Transfer - `PP`: P2P Money Transfer  Funds Disbursement (FD) - `BB`: Business-to-business Supplier Payments - `BP`: Non-Card Bill Pay  - `CP`: Credit Card Bill Pay - `FD`: General Funds Disbursements - `GD`: Government Disbursements and Government Initiated Tax Refunds - `GP`: Gambling/Gaming Payouts (other than online gaming) - `LO`: Loyalty Payments - `MD`: Merchant Settlement - `MI`: Faster Refunds - `OG`: Online Gambling Payouts - `PD`: Payroll and Pension Disbursements - `RP`: Request-to-Pay Service 
+        Payouts transaction type.  Money Transfer (MT) - `AA`: Account to Account - `BI`: Bank-Initiated Money Transfer - `CD`: Cash Deposit - `FT`: Funds Transfer - `LA`: Liquid Assets - `PP`: P2P Money Transfer - `WT`: Wallet Transfer-Staged Digital Wallet (SDW) Transfer  Funds Disbursement (FD) - `BB`: Business-to-business Supplier Payments - `BP`: Non-Card Bill Pay - `CP`: Credit Card Bill Pay - `FD`: General Funds Disbursements - `GD`: Government Disbursements and Government Initiated Tax Refunds - `GP`: Gambling/Gaming Payouts (other than online gaming) - `LO`: Loyalty Payments - `MD`: Merchant Settlement - `MI`: Faster Refunds - `OG`: Online Gambling Payouts - `PD`: Payroll and Pension Disbursements - `RP`: Request-to-Pay Service - `TU`: Prepaid Card Load  Supported BAIs vary by payment gateway and configuration. Clients are responsible for confirming gateway specific BAI availability. Conditional - If not provided in payload, the value is picked from Merchant Configuration. 
 
         :param business_application_id: The business_application_id of this Ptsv1pushfundstransferProcessingInformation.
         :type: str
@@ -168,6 +188,52 @@ class Ptsv1pushfundstransferProcessingInformation(object):
         self._network_partner_id = network_partner_id
 
     @property
+    def transaction_type_indicator(self):
+        """
+        Gets the transaction_type_indicator of this Ptsv1pushfundstransferProcessingInformation.
+        Transaction Type Identifier for Mastercard Send. 3-character code that identifies the transaction type on the Mastercard network. When provided, this value takes priority over businessApplicationId for determining the payment type. 
+
+        :return: The transaction_type_indicator of this Ptsv1pushfundstransferProcessingInformation.
+        :rtype: str
+        """
+        return self._transaction_type_indicator
+
+    @transaction_type_indicator.setter
+    def transaction_type_indicator(self, transaction_type_indicator):
+        """
+        Sets the transaction_type_indicator of this Ptsv1pushfundstransferProcessingInformation.
+        Transaction Type Identifier for Mastercard Send. 3-character code that identifies the transaction type on the Mastercard network. When provided, this value takes priority over businessApplicationId for determining the payment type. 
+
+        :param transaction_type_indicator: The transaction_type_indicator of this Ptsv1pushfundstransferProcessingInformation.
+        :type: str
+        """
+
+        self._transaction_type_indicator = transaction_type_indicator
+
+    @property
+    def interchange_rate_designator(self):
+        """
+        Gets the interchange_rate_designator of this Ptsv1pushfundstransferProcessingInformation.
+        The IRD used for clearing the transaction on the Mastercard network. Details - Alphanumeric, length 2 characters.  This field is supported for Visa Platform Connect, Chase Paymentech Salem. 
+
+        :return: The interchange_rate_designator of this Ptsv1pushfundstransferProcessingInformation.
+        :rtype: str
+        """
+        return self._interchange_rate_designator
+
+    @interchange_rate_designator.setter
+    def interchange_rate_designator(self, interchange_rate_designator):
+        """
+        Sets the interchange_rate_designator of this Ptsv1pushfundstransferProcessingInformation.
+        The IRD used for clearing the transaction on the Mastercard network. Details - Alphanumeric, length 2 characters.  This field is supported for Visa Platform Connect, Chase Paymentech Salem. 
+
+        :param interchange_rate_designator: The interchange_rate_designator of this Ptsv1pushfundstransferProcessingInformation.
+        :type: str
+        """
+
+        self._interchange_rate_designator = interchange_rate_designator
+
+    @property
     def processing_code(self):
         """
         Gets the processing_code of this Ptsv1pushfundstransferProcessingInformation.
@@ -235,6 +301,52 @@ class Ptsv1pushfundstransferProcessingInformation(object):
         """
 
         self._purpose_of_payment = purpose_of_payment
+
+    @property
+    def reconciliation_id(self):
+        """
+        Gets the reconciliation_id of this Ptsv1pushfundstransferProcessingInformation.
+        Transaction's reference number.
+
+        :return: The reconciliation_id of this Ptsv1pushfundstransferProcessingInformation.
+        :rtype: str
+        """
+        return self._reconciliation_id
+
+    @reconciliation_id.setter
+    def reconciliation_id(self, reconciliation_id):
+        """
+        Sets the reconciliation_id of this Ptsv1pushfundstransferProcessingInformation.
+        Transaction's reference number.
+
+        :param reconciliation_id: The reconciliation_id of this Ptsv1pushfundstransferProcessingInformation.
+        :type: str
+        """
+
+        self._reconciliation_id = reconciliation_id
+
+    @property
+    def account_verification_code(self):
+        """
+        Gets the account_verification_code of this Ptsv1pushfundstransferProcessingInformation.
+        Account verification code will inform what Payment Account Verification should be performed. With this array of codes, a merchant can choose à la carte what verifications to run. This field is optional, and the default is 1 if it is not passed in. This means that a full validation of the fields will be performed. Valid verification codes: - `1` = Full Account Verification (Card Account, CVN, CAVV, TAVV, Address, Name, eMail, Phone, Identity) - `2` = Card Account Verification - `3` = Address Verification - `4` = Card Authentication Method (CAM) (Cryptogram) - `5` = Cardholder Authentication Verification (CAVV) - `6` = Cardholder Identity Verification - `7` = CVV2 Verification - `8` = eMail Verification - `9` = Name Verification - `10` = Phone Verification 
+
+        :return: The account_verification_code of this Ptsv1pushfundstransferProcessingInformation.
+        :rtype: list[str]
+        """
+        return self._account_verification_code
+
+    @account_verification_code.setter
+    def account_verification_code(self, account_verification_code):
+        """
+        Sets the account_verification_code of this Ptsv1pushfundstransferProcessingInformation.
+        Account verification code will inform what Payment Account Verification should be performed. With this array of codes, a merchant can choose à la carte what verifications to run. This field is optional, and the default is 1 if it is not passed in. This means that a full validation of the fields will be performed. Valid verification codes: - `1` = Full Account Verification (Card Account, CVN, CAVV, TAVV, Address, Name, eMail, Phone, Identity) - `2` = Card Account Verification - `3` = Address Verification - `4` = Card Authentication Method (CAM) (Cryptogram) - `5` = Cardholder Authentication Verification (CAVV) - `6` = Cardholder Identity Verification - `7` = CVV2 Verification - `8` = eMail Verification - `9` = Name Verification - `10` = Phone Verification 
+
+        :param account_verification_code: The account_verification_code of this Ptsv1pushfundstransferProcessingInformation.
+        :type: list[str]
+        """
+
+        self._account_verification_code = account_verification_code
 
     def to_dict(self):
         """

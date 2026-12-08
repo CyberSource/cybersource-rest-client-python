@@ -33,7 +33,7 @@ class PaymentsProductsServiceFeeConfigurationInformationConfigurations(object):
         'products': 'dict(str, PaymentsProductsServiceFeeConfigurationInformationConfigurationsProducts)',
         'terminal_id': 'str',
         'merchant_id': 'str',
-        'merchant_information': 'PaymentsProductsServiceFeeConfigurationInformationConfigurationsMerchantInformation',
+        'merchant_information': 'ConfigurationsMerchantInformation',
         'payment_information': 'list[PaymentsProductsServiceFeeConfigurationInformationConfigurationsPaymentInformation]'
     }
 
@@ -142,7 +142,7 @@ class PaymentsProductsServiceFeeConfigurationInformationConfigurations(object):
         Gets the merchant_information of this PaymentsProductsServiceFeeConfigurationInformationConfigurations.
 
         :return: The merchant_information of this PaymentsProductsServiceFeeConfigurationInformationConfigurations.
-        :rtype: PaymentsProductsServiceFeeConfigurationInformationConfigurationsMerchantInformation
+        :rtype: ConfigurationsMerchantInformation
         """
         return self._merchant_information
 
@@ -152,7 +152,7 @@ class PaymentsProductsServiceFeeConfigurationInformationConfigurations(object):
         Sets the merchant_information of this PaymentsProductsServiceFeeConfigurationInformationConfigurations.
 
         :param merchant_information: The merchant_information of this PaymentsProductsServiceFeeConfigurationInformationConfigurations.
-        :type: PaymentsProductsServiceFeeConfigurationInformationConfigurationsMerchantInformation
+        :type: ConfigurationsMerchantInformation
         """
 
         self._merchant_information = merchant_information

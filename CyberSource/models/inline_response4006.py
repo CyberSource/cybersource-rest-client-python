@@ -30,74 +30,71 @@ class InlineResponse4006(object):
                             and the value is json key in definition.
     """
     swagger_types = {
-        'code': 'str',
+        'error': 'str',
         'message': 'str',
-        'localization_key': 'str',
-        'correlation_id': 'str',
-        'detail': 'str',
-        'fields': 'list[InlineResponse4006Fields]'
+        'status': 'int',
+        'timestamp': 'datetime',
+        'path': 'str'
     }
 
     attribute_map = {
-        'code': 'code',
+        'error': 'error',
         'message': 'message',
-        'localization_key': 'localizationKey',
-        'correlation_id': 'correlationId',
-        'detail': 'detail',
-        'fields': 'fields'
+        'status': 'status',
+        'timestamp': 'timestamp',
+        'path': 'path'
     }
 
-    def __init__(self, code=None, message=None, localization_key=None, correlation_id=None, detail=None, fields=None):
+    def __init__(self, error=None, message=None, status=None, timestamp=None, path=None):
         """
         InlineResponse4006 - a model defined in Swagger
         """
 
-        self._code = None
+        self._error = None
         self._message = None
-        self._localization_key = None
-        self._correlation_id = None
-        self._detail = None
-        self._fields = None
+        self._status = None
+        self._timestamp = None
+        self._path = None
 
-        self.code = code
-        self.message = message
-        if localization_key is not None:
-          self.localization_key = localization_key
-        if correlation_id is not None:
-          self.correlation_id = correlation_id
-        if detail is not None:
-          self.detail = detail
-        if fields is not None:
-          self.fields = fields
+        if error is not None:
+          self.error = error
+        if message is not None:
+          self.message = message
+        if status is not None:
+          self.status = status
+        if timestamp is not None:
+          self.timestamp = timestamp
+        if path is not None:
+          self.path = path
 
     @property
-    def code(self):
+    def error(self):
         """
-        Gets the code of this InlineResponse4006.
-        Error code
+        Gets the error of this InlineResponse4006.
+        Machine-readable error code (e.g. `BAD_REQUEST`, `NOT_FOUND`, `INTERNAL_ERROR`).
 
-        :return: The code of this InlineResponse4006.
+        :return: The error of this InlineResponse4006.
         :rtype: str
         """
-        return self._code
+        return self._error
 
-    @code.setter
-    def code(self, code):
+    @error.setter
+    def error(self, error):
         """
-        Sets the code of this InlineResponse4006.
-        Error code
+        Sets the error of this InlineResponse4006.
+        Machine-readable error code (e.g. `BAD_REQUEST`, `NOT_FOUND`, `INTERNAL_ERROR`).
 
-        :param code: The code of this InlineResponse4006.
+        :param error: The error of this InlineResponse4006.
         :type: str
         """
 
-        self._code = code
+        self._error = error
 
     @property
     def message(self):
         """
         Gets the message of this InlineResponse4006.
-        Error message
+        Human-readable description of what went wrong and how to fix it.
 
         :return: The message of this InlineResponse4006.
         :rtype: str
@@ -108,7 +105,7 @@ class InlineResponse4006(object):
     def message(self, message):
         """
         Sets the message of this InlineResponse4006.
-        Error message
+        Human-readable description of what went wrong and how to fix it.
 
         :param message: The message of this InlineResponse4006.
         :type: str
@@ -117,96 +114,73 @@ class InlineResponse4006(object):
         self._message = message
 
     @property
-    def localization_key(self):
+    def status(self):
         """
-        Gets the localization_key of this InlineResponse4006.
-        Localization Key Name
+        Gets the status of this InlineResponse4006.
+        HTTP status code.
 
-        :return: The localization_key of this InlineResponse4006.
+        :return: The status of this InlineResponse4006.
+        :rtype: int
+        """
+        return self._status
+
+    @status.setter
+    def status(self, status):
+        """
+        Sets the status of this InlineResponse4006.
+        HTTP status code.
+
+        :param status: The status of this InlineResponse4006.
+        :type: int
+        """
+
+        self._status = status
+
+    @property
+    def timestamp(self):
+        """
+        Gets the timestamp of this InlineResponse4006.
+        ISO 8601 timestamp when the error occurred.
+
+        :return: The timestamp of this InlineResponse4006.
+        :rtype: datetime
+        """
+        return self._timestamp
+
+    @timestamp.setter
+    def timestamp(self, timestamp):
+        """
+        Sets the timestamp of this InlineResponse4006.
+        ISO 8601 timestamp when the error occurred.
+
+        :param timestamp: The timestamp of this InlineResponse4006.
+        :type: datetime
+        """
+
+        self._timestamp = timestamp
+
+    @property
+    def path(self):
+        """
+        Gets the path of this InlineResponse4006.
+        The request path that produced this error.
+
+        :return: The path of this InlineResponse4006.
         :rtype: str
         """
-        return self._localization_key
+        return self._path
 
-    @localization_key.setter
-    def localization_key(self, localization_key):
+    @path.setter
+    def path(self, path):
         """
-        Sets the localization_key of this InlineResponse4006.
-        Localization Key Name
+        Sets the path of this InlineResponse4006.
+        The request path that produced this error.
 
-        :param localization_key: The localization_key of this InlineResponse4006.
+        :param path: The path of this InlineResponse4006.
         :type: str
         """
 
-        self._localization_key = localization_key
-
-    @property
-    def correlation_id(self):
-        """
-        Gets the correlation_id of this InlineResponse4006.
-        Correlation Id
-
-        :return: The correlation_id of this InlineResponse4006.
-        :rtype: str
-        """
-        return self._correlation_id
-
-    @correlation_id.setter
-    def correlation_id(self, correlation_id):
-        """
-        Sets the correlation_id of this InlineResponse4006.
-        Correlation Id
-
-        :param correlation_id: The correlation_id of this InlineResponse4006.
-        :type: str
-        """
-
-        self._correlation_id = correlation_id
-
-    @property
-    def detail(self):
-        """
-        Gets the detail of this InlineResponse4006.
-        Error Detail
-
-        :return: The detail of this InlineResponse4006.
-        :rtype: str
-        """
-        return self._detail
-
-    @detail.setter
-    def detail(self, detail):
-        """
-        Sets the detail of this InlineResponse4006.
-        Error Detail
-
-        :param detail: The detail of this InlineResponse4006.
-        :type: str
-        """
-
-        self._detail = detail
-
-    @property
-    def fields(self):
-        """
-        Gets the fields of this InlineResponse4006.
-        Error fields List
-
-        :return: The fields of this InlineResponse4006.
-        :rtype: list[InlineResponse4006Fields]
-        """
-        return self._fields
-
-    @fields.setter
-    def fields(self, fields):
-        """
-        Sets the fields of this InlineResponse4006.
-        Error fields List
-
-        :param fields: The fields of this InlineResponse4006.
-        :type: list[InlineResponse4006Fields]
-        """
-
-        self._fields = fields
+        self._path = path
 
     def to_dict(self):
         """

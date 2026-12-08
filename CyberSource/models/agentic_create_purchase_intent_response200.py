@@ -82,7 +82,7 @@ class AgenticCreatePurchaseIntentResponse200(object):
     def status(self):
         """
         Gets the status of this AgenticCreatePurchaseIntentResponse200.
-        Purchase status.
+        Not returned on a 200 response. A 200 response means the request succeeded; status values are returned only on a 202 response. 
 
         :return: The status of this AgenticCreatePurchaseIntentResponse200.
         :rtype: str
@@ -93,7 +93,7 @@ class AgenticCreatePurchaseIntentResponse200(object):
     def status(self, status):
         """
         Sets the status of this AgenticCreatePurchaseIntentResponse200.
-        Purchase status.
+        Not returned on a 200 response. A 200 response means the request succeeded; status values are returned only on a 202 response. 
 
         :param status: The status of this AgenticCreatePurchaseIntentResponse200.
         :type: str

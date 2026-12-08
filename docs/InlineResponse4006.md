@@ -3,12 +3,11 @@
 ## Properties
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**code** | **str** | Error code | 
-**message** | **str** | Error message | 
-**localization_key** | **str** | Localization Key Name | [optional] 
-**correlation_id** | **str** | Correlation Id | [optional] 
-**detail** | **str** | Error Detail | [optional] 
-**fields** | [**list[InlineResponse4006Fields]**](InlineResponse4006Fields.md) | Error fields List | [optional] 
+**error** | **str** | Machine-readable error code (e.g. &#x60;BAD_REQUEST&#x60;, &#x60;NOT_FOUND&#x60;, &#x60;INTERNAL_ERROR&#x60;). | [optional] 
+**message** | **str** | Human-readable description of what went wrong and how to fix it. | [optional] 
+**status** | **int** | HTTP status code. | [optional] 
+**timestamp** | **datetime** | ISO 8601 timestamp when the error occurred. | [optional] 
+**path** | **str** | The request path that produced this error. | [optional] 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

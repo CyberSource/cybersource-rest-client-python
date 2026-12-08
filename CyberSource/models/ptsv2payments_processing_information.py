@@ -48,7 +48,8 @@ class Ptsv2paymentsProcessingInformation(object):
         'report_group': 'str',
         'visa_checkout_id': 'str',
         'industry_data_type': 'str',
-        'authorization_options': 'Ptsv2paymentsProcessingInformationAuthorizationOptions',
+        'authorization_options': 'ProcessingInfoAuthorizationOptions',
+        'card_verification': 'Ptsv2paymentsProcessingInformationCardVerification',
         'capture_options': 'Ptsv2paymentsProcessingInformationCaptureOptions',
         'recurring_options': 'Ptsv2paymentsProcessingInformationRecurringOptions',
         'bank_transfer_options': 'Ptsv2paymentsProcessingInformationBankTransferOptions',
@@ -57,6 +58,7 @@ class Ptsv2paymentsProcessingInformation(object):
         'loan_options': 'Ptsv2paymentsProcessingInformationLoanOptions',
         'wallet_type': 'str',
         'national_net_domestic_data': 'str',
+        'merchant_verification_value': 'str',
         'japan_payment_options': 'Ptsv2paymentsProcessingInformationJapanPaymentOptions',
         'mobile_remote_payment_type': 'str',
         'extended_credit_total_count': 'str',
@@ -71,7 +73,14 @@ class Ptsv2paymentsProcessingInformation(object):
         'transaction_type_indicator': 'str',
         'purpose_of_payment': 'str',
         'language_code': 'str',
-        'original_payment_id': 'str'
+        'original_payment_id': 'str',
+        'amex_indirect_model_type': 'str',
+        'wallet_transaction_intent': 'float',
+        'destination_type': 'float',
+        'program_indicators': 'Ptsv2paymentsProcessingInformationProgramIndicators',
+        'inquiry_type': 'str',
+        'pre_auth_status': 'str',
+        'pre_auth_response_code': 'str'
     }
 
     attribute_map = {
@@ -94,6 +103,7 @@ class Ptsv2paymentsProcessingInformation(object):
         'visa_checkout_id': 'visaCheckoutId',
         'industry_data_type': 'industryDataType',
         'authorization_options': 'authorizationOptions',
+        'card_verification': 'cardVerification',
         'capture_options': 'captureOptions',
         'recurring_options': 'recurringOptions',
         'bank_transfer_options': 'bankTransferOptions',
@@ -102,6 +112,7 @@ class Ptsv2paymentsProcessingInformation(object):
         'loan_options': 'loanOptions',
         'wallet_type': 'walletType',
         'national_net_domestic_data': 'nationalNetDomesticData',
+        'merchant_verification_value': 'merchantVerificationValue',
         'japan_payment_options': 'japanPaymentOptions',
         'mobile_remote_payment_type': 'mobileRemotePaymentType',
         'extended_credit_total_count': 'extendedCreditTotalCount',
@@ -116,10 +127,17 @@ class Ptsv2paymentsProcessingInformation(object):
         'transaction_type_indicator': 'transactionTypeIndicator',
         'purpose_of_payment': 'purposeOfPayment',
         'language_code': 'languageCode',
-        'original_payment_id': 'originalPaymentId'
+        'original_payment_id': 'originalPaymentId',
+        'amex_indirect_model_type': 'amexIndirectModelType',
+        'wallet_transaction_intent': 'walletTransactionIntent',
+        'destination_type': 'destinationType',
+        'program_indicators': 'programIndicators',
+        'inquiry_type': 'inquiryType',
+        'pre_auth_status': 'preAuthStatus',
+        'pre_auth_response_code': 'preAuthResponseCode'
     }
 
-    def __init__(self, action_list=None, enable_escrow_option=None, action_token_types=None, bin_source=None, capture=False, processor_id=None, business_application_id=None, commerce_indicator=None, commerce_indicator_label=None, payment_solution=None, reconciliation_id=None, link_id=None, purchase_level=None, transaction_timeout=None, intents_id=None, report_group=None, visa_checkout_id=None, industry_data_type=None, authorization_options=None, capture_options=None, recurring_options=None, bank_transfer_options=None, purchase_options=None, electronic_benefits_transfer=None, loan_options=None, wallet_type=None, national_net_domestic_data=None, japan_payment_options=None, mobile_remote_payment_type=None, extended_credit_total_count=None, network_routing_order=None, pay_by_points_indicator=None, timeout=None, is_return_auth_record_enabled=None, network_partner_id=None, payment_type=None, enabler_id=None, processing_instruction=None, transaction_type_indicator=None, purpose_of_payment=None, language_code=None, original_payment_id=None):
+    def __init__(self, action_list=None, enable_escrow_option=None, action_token_types=None, bin_source=None, capture=False, processor_id=None, business_application_id=None, commerce_indicator=None, commerce_indicator_label=None, payment_solution=None, reconciliation_id=None, link_id=None, purchase_level=None, transaction_timeout=None, intents_id=None, report_group=None, visa_checkout_id=None, industry_data_type=None, authorization_options=None, card_verification=None, capture_options=None, recurring_options=None, bank_transfer_options=None, purchase_options=None, electronic_benefits_transfer=None, loan_options=None, wallet_type=None, national_net_domestic_data=None, merchant_verification_value=None, japan_payment_options=None, mobile_remote_payment_type=None, extended_credit_total_count=None, network_routing_order=None, pay_by_points_indicator=None, timeout=None, is_return_auth_record_enabled=None, network_partner_id=None, payment_type=None, enabler_id=None, processing_instruction=None, transaction_type_indicator=None, purpose_of_payment=None, language_code=None, original_payment_id=None, amex_indirect_model_type=None, wallet_transaction_intent=None, destination_type=None, program_indicators=None, inquiry_type=None, pre_auth_status=None, pre_auth_response_code=None):
         """
         Ptsv2paymentsProcessingInformation - a model defined in Swagger
         """
@@ -143,6 +161,7 @@ class Ptsv2paymentsProcessingInformation(object):
         self._visa_checkout_id = None
         self._industry_data_type = None
         self._authorization_options = None
+        self._card_verification = None
         self._capture_options = None
         self._recurring_options = None
         self._bank_transfer_options = None
@@ -151,6 +170,7 @@ class Ptsv2paymentsProcessingInformation(object):
         self._loan_options = None
         self._wallet_type = None
         self._national_net_domestic_data = None
+        self._merchant_verification_value = None
         self._japan_payment_options = None
         self._mobile_remote_payment_type = None
         self._extended_credit_total_count = None
@@ -166,6 +186,13 @@ class Ptsv2paymentsProcessingInformation(object):
         self._purpose_of_payment = None
         self._language_code = None
         self._original_payment_id = None
+        self._amex_indirect_model_type = None
+        self._wallet_transaction_intent = None
+        self._destination_type = None
+        self._program_indicators = None
+        self._inquiry_type = None
+        self._pre_auth_status = None
+        self._pre_auth_response_code = None
 
         if action_list is not None:
           self.action_list = action_list
@@ -205,6 +232,8 @@ class Ptsv2paymentsProcessingInformation(object):
           self.industry_data_type = industry_data_type
         if authorization_options is not None:
           self.authorization_options = authorization_options
+        if card_verification is not None:
+          self.card_verification = card_verification
         if capture_options is not None:
           self.capture_options = capture_options
         if recurring_options is not None:
@@ -221,6 +250,8 @@ class Ptsv2paymentsProcessingInformation(object):
           self.wallet_type = wallet_type
         if national_net_domestic_data is not None:
           self.national_net_domestic_data = national_net_domestic_data
+        if merchant_verification_value is not None:
+          self.merchant_verification_value = merchant_verification_value
         if japan_payment_options is not None:
           self.japan_payment_options = japan_payment_options
         if mobile_remote_payment_type is not None:
@@ -251,6 +282,20 @@ class Ptsv2paymentsProcessingInformation(object):
           self.language_code = language_code
         if original_payment_id is not None:
           self.original_payment_id = original_payment_id
+        if amex_indirect_model_type is not None:
+          self.amex_indirect_model_type = amex_indirect_model_type
+        if wallet_transaction_intent is not None:
+          self.wallet_transaction_intent = wallet_transaction_intent
+        if destination_type is not None:
+          self.destination_type = destination_type
+        if program_indicators is not None:
+          self.program_indicators = program_indicators
+        if inquiry_type is not None:
+          self.inquiry_type = inquiry_type
+        if pre_auth_status is not None:
+          self.pre_auth_status = pre_auth_status
+        if pre_auth_response_code is not None:
+          self.pre_auth_response_code = pre_auth_response_code
 
     @property
     def action_list(self):
@@ -509,7 +554,7 @@ class Ptsv2paymentsProcessingInformation(object):
     def link_id(self):
         """
         Gets the link_id of this Ptsv2paymentsProcessingInformation.
-        Value that links the current authorization request to the original authorization request. Set this value to the ID that was returned in the reply message from the original authorization request.  This value is used for:  - Partial authorizations - Split shipments 
+        Value that links the current authorization request to the original authorization request or previous declined Merchant Initiated Debt Recovery Transactions . Set this value to the ID that was returned in the reply message from the original authorization request or previous declined Merchant Initiated Debt Recovery Transactions.  This value is used for:  - Partial authorizations - Split shipments - Merchant Initiated Debt Recovery Transactions for Visa Platform Connect and China Union Pay merchants 
 
         :return: The link_id of this Ptsv2paymentsProcessingInformation.
         :rtype: str
@@ -520,7 +565,7 @@ class Ptsv2paymentsProcessingInformation(object):
     def link_id(self, link_id):
         """
         Sets the link_id of this Ptsv2paymentsProcessingInformation.
-        Value that links the current authorization request to the original authorization request. Set this value to the ID that was returned in the reply message from the original authorization request.  This value is used for:  - Partial authorizations - Split shipments 
+        Value that links the current authorization request to the original authorization request or previous declined Merchant Initiated Debt Recovery Transactions . Set this value to the ID that was returned in the reply message from the original authorization request or previous declined Merchant Initiated Debt Recovery Transactions.  This value is used for:  - Partial authorizations - Split shipments - Merchant Initiated Debt Recovery Transactions for Visa Platform Connect and China Union Pay merchants 
 
         :param link_id: The link_id of this Ptsv2paymentsProcessingInformation.
         :type: str
@@ -672,7 +717,7 @@ class Ptsv2paymentsProcessingInformation(object):
         Gets the authorization_options of this Ptsv2paymentsProcessingInformation.
 
         :return: The authorization_options of this Ptsv2paymentsProcessingInformation.
-        :rtype: Ptsv2paymentsProcessingInformationAuthorizationOptions
+        :rtype: ProcessingInfoAuthorizationOptions
         """
         return self._authorization_options
 
@@ -682,10 +727,31 @@ class Ptsv2paymentsProcessingInformation(object):
         Sets the authorization_options of this Ptsv2paymentsProcessingInformation.
 
         :param authorization_options: The authorization_options of this Ptsv2paymentsProcessingInformation.
-        :type: Ptsv2paymentsProcessingInformationAuthorizationOptions
+        :type: ProcessingInfoAuthorizationOptions
         """
 
         self._authorization_options = authorization_options
+
+    @property
+    def card_verification(self):
+        """
+        Gets the card_verification of this Ptsv2paymentsProcessingInformation.
+
+        :return: The card_verification of this Ptsv2paymentsProcessingInformation.
+        :rtype: Ptsv2paymentsProcessingInformationCardVerification
+        """
+        return self._card_verification
+
+    @card_verification.setter
+    def card_verification(self, card_verification):
+        """
+        Sets the card_verification of this Ptsv2paymentsProcessingInformation.
+
+        :param card_verification: The card_verification of this Ptsv2paymentsProcessingInformation.
+        :type: Ptsv2paymentsProcessingInformationCardVerification
+        """
+
+        self._card_verification = card_verification
 
     @property
     def capture_options(self):
@@ -860,6 +926,29 @@ class Ptsv2paymentsProcessingInformation(object):
         self._national_net_domestic_data = national_net_domestic_data
 
     @property
+    def merchant_verification_value(self):
+        """
+        Gets the merchant_verification_value of this Ptsv2paymentsProcessingInformation.
+        The override value of the Merchant Verification Value (MVV) received by various card brands. MVV refers to the value assigned by the card brand/network to identify participation in select merchant programs.  Sample value for Visa: `101010` 
+
+        :return: The merchant_verification_value of this Ptsv2paymentsProcessingInformation.
+        :rtype: str
+        """
+        return self._merchant_verification_value
+
+    @merchant_verification_value.setter
+    def merchant_verification_value(self, merchant_verification_value):
+        """
+        Sets the merchant_verification_value of this Ptsv2paymentsProcessingInformation.
+        The override value of the Merchant Verification Value (MVV) received by various card brands. MVV refers to the value assigned by the card brand/network to identify participation in select merchant programs.  Sample value for Visa: `101010` 
+
+        :param merchant_verification_value: The merchant_verification_value of this Ptsv2paymentsProcessingInformation.
+        :type: str
+        """
+
+        self._merchant_verification_value = merchant_verification_value
+
+    @property
     def japan_payment_options(self):
         """
         Gets the japan_payment_options of this Ptsv2paymentsProcessingInformation.
@@ -1022,7 +1111,7 @@ class Ptsv2paymentsProcessingInformation(object):
     def network_partner_id(self):
         """
         Gets the network_partner_id of this Ptsv2paymentsProcessingInformation.
-        Merchant payment gateway ID that is assigned by Mastercard and is provided by the acquirer when a registered merchant payment gateway service provider is involved in the transaction.  This field is supported for Visa Platform Connect. 
+        Merchant payment gateway ID that is assigned by Mastercard and is provided by the acquirer when a registered merchant payment gateway service provider is involved in the transaction. This field is supported for Visa Platform Connect, Chase Paymentech Salem. 
 
         :return: The network_partner_id of this Ptsv2paymentsProcessingInformation.
         :rtype: str
@@ -1033,7 +1122,7 @@ class Ptsv2paymentsProcessingInformation(object):
     def network_partner_id(self, network_partner_id):
         """
         Sets the network_partner_id of this Ptsv2paymentsProcessingInformation.
-        Merchant payment gateway ID that is assigned by Mastercard and is provided by the acquirer when a registered merchant payment gateway service provider is involved in the transaction.  This field is supported for Visa Platform Connect. 
+        Merchant payment gateway ID that is assigned by Mastercard and is provided by the acquirer when a registered merchant payment gateway service provider is involved in the transaction. This field is supported for Visa Platform Connect, Chase Paymentech Salem. 
 
         :param network_partner_id: The network_partner_id of this Ptsv2paymentsProcessingInformation.
         :type: str
@@ -1201,6 +1290,165 @@ class Ptsv2paymentsProcessingInformation(object):
         """
 
         self._original_payment_id = original_payment_id
+
+    @property
+    def amex_indirect_model_type(self):
+        """
+        Gets the amex_indirect_model_type of this Ptsv2paymentsProcessingInformation.
+        Effective with the April 2025 release, American Express is introducing the following new Indirect Acceptor models : - Digital Wallet Operator   - Staged back to back transaction   - Peer to peer (P2P) transaction   - Stored value transaction - Marketplace  Each model must have a separate American Express Merchant Account number and will be assigned a unique Indirect Model Type value.  Valid/Sample Values : - `1`: Bill payment provider - `2`: Installment payment transaction - `3`: Marketplace - `4`: Peer to peer transaction - `5`: Staged back to back transaction - `6`: Stored value transaction 
+
+        :return: The amex_indirect_model_type of this Ptsv2paymentsProcessingInformation.
+        :rtype: str
+        """
+        return self._amex_indirect_model_type
+
+    @amex_indirect_model_type.setter
+    def amex_indirect_model_type(self, amex_indirect_model_type):
+        """
+        Sets the amex_indirect_model_type of this Ptsv2paymentsProcessingInformation.
+        Effective with the April 2025 release, American Express is introducing the following new Indirect Acceptor models : - Digital Wallet Operator   - Staged back to back transaction   - Peer to peer (P2P) transaction   - Stored value transaction - Marketplace  Each model must have a separate American Express Merchant Account number and will be assigned a unique Indirect Model Type value.  Valid/Sample Values : - `1`: Bill payment provider - `2`: Installment payment transaction - `3`: Marketplace - `4`: Peer to peer transaction - `5`: Staged back to back transaction - `6`: Stored value transaction 
+
+        :param amex_indirect_model_type: The amex_indirect_model_type of this Ptsv2paymentsProcessingInformation.
+        :type: str
+        """
+
+        self._amex_indirect_model_type = amex_indirect_model_type
+
+    @property
+    def wallet_transaction_intent(self):
+        """
+        Gets the wallet_transaction_intent of this Ptsv2paymentsProcessingInformation.
+        Identifies the type of operation being performed by the staged digital wallet operator. The value distinguishes between a Cash-in transaction (coded as \"02\"), where funds are loaded into the digital wallet from a registered payment card, and a Purchase transaction (coded as \"01\"), where the wallet is used to make a payment to a merchant or transfer funds between wallets. This distinction is essential for transaction processing, reporting, and ensuring compliance with the specific rules and requirements associated with each card brand and transaction type. 
+
+        :return: The wallet_transaction_intent of this Ptsv2paymentsProcessingInformation.
+        :rtype: float
+        """
+        return self._wallet_transaction_intent
+
+    @wallet_transaction_intent.setter
+    def wallet_transaction_intent(self, wallet_transaction_intent):
+        """
+        Sets the wallet_transaction_intent of this Ptsv2paymentsProcessingInformation.
+        Identifies the type of operation being performed by the staged digital wallet operator. The value distinguishes between a Cash-in transaction (coded as \"02\"), where funds are loaded into the digital wallet from a registered payment card, and a Purchase transaction (coded as \"01\"), where the wallet is used to make a payment to a merchant or transfer funds between wallets. This distinction is essential for transaction processing, reporting, and ensuring compliance with the specific rules and requirements associated with each card brand and transaction type. 
+
+        :param wallet_transaction_intent: The wallet_transaction_intent of this Ptsv2paymentsProcessingInformation.
+        :type: float
+        """
+
+        self._wallet_transaction_intent = wallet_transaction_intent
+
+    @property
+    def destination_type(self):
+        """
+        Gets the destination_type of this Ptsv2paymentsProcessingInformation.
+        Identifies the destination/purpose of the cash-in:  • 04: M2M (Same ownership, same portfolio/arrangement) • 05: P2P (For another holder, same wallet/arrangement) • 06: Transfer to another arrangement (same ownership) • 07: Transfer to another arrangement (other ownership) • 08: Transfer to stored value digital wallet. 
+
+        :return: The destination_type of this Ptsv2paymentsProcessingInformation.
+        :rtype: float
+        """
+        return self._destination_type
+
+    @destination_type.setter
+    def destination_type(self, destination_type):
+        """
+        Sets the destination_type of this Ptsv2paymentsProcessingInformation.
+        Identifies the destination/purpose of the cash-in:  • 04: M2M (Same ownership, same portfolio/arrangement) • 05: P2P (For another holder, same wallet/arrangement) • 06: Transfer to another arrangement (same ownership) • 07: Transfer to another arrangement (other ownership) • 08: Transfer to stored value digital wallet. 
+
+        :param destination_type: The destination_type of this Ptsv2paymentsProcessingInformation.
+        :type: float
+        """
+
+        self._destination_type = destination_type
+
+    @property
+    def program_indicators(self):
+        """
+        Gets the program_indicators of this Ptsv2paymentsProcessingInformation.
+
+        :return: The program_indicators of this Ptsv2paymentsProcessingInformation.
+        :rtype: Ptsv2paymentsProcessingInformationProgramIndicators
+        """
+        return self._program_indicators
+
+    @program_indicators.setter
+    def program_indicators(self, program_indicators):
+        """
+        Sets the program_indicators of this Ptsv2paymentsProcessingInformation.
+
+        :param program_indicators: The program_indicators of this Ptsv2paymentsProcessingInformation.
+        :type: Ptsv2paymentsProcessingInformationProgramIndicators
+        """
+
+        self._program_indicators = program_indicators
+
+    @property
+    def inquiry_type(self):
+        """
+        Gets the inquiry_type of this Ptsv2paymentsProcessingInformation.
+        Type of inquiry for Zero dollar transactions. Mastercard is introducing Mastercard One Credential, a single, digitally connected credential that offers cardholders the ability to access multiple payment methods.   This field is used for Product Status Inquiry (PSI), Account Status Inquiry with Product Status Inquiry (ASI with PSI), and Account Status Inquiry with Product Status Inquiry and Probability Indicator.  This field is supported for Zero dollar transactions only.  Possible values: - `01`: Product status inquiry - `02`: Account status inquiry with product status inquiry - `03`: Account status Inquiry with Product Status Inquiry and Probability Indicator  #### Used by **Authorization (Zero dollar transactions)** Optional field. 
+
+        :return: The inquiry_type of this Ptsv2paymentsProcessingInformation.
+        :rtype: str
+        """
+        return self._inquiry_type
+
+    @inquiry_type.setter
+    def inquiry_type(self, inquiry_type):
+        """
+        Sets the inquiry_type of this Ptsv2paymentsProcessingInformation.
+        Type of inquiry for Zero dollar transactions. Mastercard is introducing Mastercard One Credential, a single, digitally connected credential that offers cardholders the ability to access multiple payment methods.   This field is used for Product Status Inquiry (PSI), Account Status Inquiry with Product Status Inquiry (ASI with PSI), and Account Status Inquiry with Product Status Inquiry and Probability Indicator.  This field is supported for Zero dollar transactions only.  Possible values: - `01`: Product status inquiry - `02`: Account status inquiry with product status inquiry - `03`: Account status Inquiry with Product Status Inquiry and Probability Indicator  #### Used by **Authorization (Zero dollar transactions)** Optional field. 
+
+        :param inquiry_type: The inquiry_type of this Ptsv2paymentsProcessingInformation.
+        :type: str
+        """
+
+        self._inquiry_type = inquiry_type
+
+    @property
+    def pre_auth_status(self):
+        """
+        Gets the pre_auth_status of this Ptsv2paymentsProcessingInformation.
+        Outcome of a pre-authorization process. Used when processing payment outside of CyberSource and sent to Decision Manager post-authorisation.  Possible values: Approved, Rejected, Hold. 
+
+        :return: The pre_auth_status of this Ptsv2paymentsProcessingInformation.
+        :rtype: str
+        """
+        return self._pre_auth_status
+
+    @pre_auth_status.setter
+    def pre_auth_status(self, pre_auth_status):
+        """
+        Sets the pre_auth_status of this Ptsv2paymentsProcessingInformation.
+        Outcome of a pre-authorization process. Used when processing payment outside of CyberSource and sent to Decision Manager post-authorisation.  Possible values: Approved, Rejected, Hold. 
+
+        :param pre_auth_status: The pre_auth_status of this Ptsv2paymentsProcessingInformation.
+        :type: str
+        """
+
+        self._pre_auth_status = pre_auth_status
+
+    @property
+    def pre_auth_response_code(self):
+        """
+        Gets the pre_auth_response_code of this Ptsv2paymentsProcessingInformation.
+        Alphanumeric code returned by the issuer or payment gateway during the pre-authorization stage of a transaction. 
+
+        :return: The pre_auth_response_code of this Ptsv2paymentsProcessingInformation.
+        :rtype: str
+        """
+        return self._pre_auth_response_code
+
+    @pre_auth_response_code.setter
+    def pre_auth_response_code(self, pre_auth_response_code):
+        """
+        Sets the pre_auth_response_code of this Ptsv2paymentsProcessingInformation.
+        Alphanumeric code returned by the issuer or payment gateway during the pre-authorization stage of a transaction. 
+
+        :param pre_auth_response_code: The pre_auth_response_code of this Ptsv2paymentsProcessingInformation.
+        :type: str
+        """
+
+        self._pre_auth_response_code = pre_auth_response_code
 
     def to_dict(self):
         """

@@ -46,6 +46,7 @@ class TssV2TransactionsGet200Response(object):
         'installment_information': 'TssV2TransactionsGet200ResponseInstallmentInformation',
         'fraud_marking_information': 'TssV2TransactionsGet200ResponseFraudMarkingInformation',
         'health_care_information': 'Ptsv2paymentsHealthCareInformation',
+        'travel_information': 'TssV2TransactionsGet200ResponseTravelInformation',
         'merchant_defined_information': 'list[Ptsv2paymentsMerchantDefinedInformation]',
         'merchant_information': 'TssV2TransactionsGet200ResponseMerchantInformation',
         'order_information': 'TssV2TransactionsGet200ResponseOrderInformation',
@@ -55,6 +56,7 @@ class TssV2TransactionsGet200Response(object):
         'unscheduled_payment_information': 'Ptsv2paymentsUnscheduledPaymentInformation',
         'processing_information': 'TssV2TransactionsGet200ResponseProcessingInformation',
         'processor_information': 'TssV2TransactionsGet200ResponseProcessorInformation',
+        'acquirer_information': 'TssV2TransactionsGet200ResponseAcquirerInformation',
         'recurring_payment_information': 'TssV2TransactionsGet200ResponseRecurringPaymentInformation',
         'point_of_sale_information': 'TssV2TransactionsGet200ResponsePointOfSaleInformation',
         'risk_information': 'TssV2TransactionsGet200ResponseRiskInformation',
@@ -80,6 +82,7 @@ class TssV2TransactionsGet200Response(object):
         'installment_information': 'installmentInformation',
         'fraud_marking_information': 'fraudMarkingInformation',
         'health_care_information': 'healthCareInformation',
+        'travel_information': 'travelInformation',
         'merchant_defined_information': 'merchantDefinedInformation',
         'merchant_information': 'merchantInformation',
         'order_information': 'orderInformation',
@@ -89,6 +92,7 @@ class TssV2TransactionsGet200Response(object):
         'unscheduled_payment_information': 'unscheduledPaymentInformation',
         'processing_information': 'processingInformation',
         'processor_information': 'processorInformation',
+        'acquirer_information': 'acquirerInformation',
         'recurring_payment_information': 'recurringPaymentInformation',
         'point_of_sale_information': 'pointOfSaleInformation',
         'risk_information': 'riskInformation',
@@ -97,7 +101,7 @@ class TssV2TransactionsGet200Response(object):
         'links': '_links'
     }
 
-    def __init__(self, id=None, root_id=None, reconciliation_id=None, merchant_id=None, submit_time_utc=None, status=None, application_information=None, bank_account_validation=None, buyer_information=None, client_reference_information=None, consumer_authentication_information=None, device_information=None, error_information=None, installment_information=None, fraud_marking_information=None, health_care_information=None, merchant_defined_information=None, merchant_information=None, order_information=None, payment_information=None, payment_insights_information=None, payout_options=None, unscheduled_payment_information=None, processing_information=None, processor_information=None, recurring_payment_information=None, point_of_sale_information=None, risk_information=None, sender_information=None, token_information=None, links=None):
+    def __init__(self, id=None, root_id=None, reconciliation_id=None, merchant_id=None, submit_time_utc=None, status=None, application_information=None, bank_account_validation=None, buyer_information=None, client_reference_information=None, consumer_authentication_information=None, device_information=None, error_information=None, installment_information=None, fraud_marking_information=None, health_care_information=None, travel_information=None, merchant_defined_information=None, merchant_information=None, order_information=None, payment_information=None, payment_insights_information=None, payout_options=None, unscheduled_payment_information=None, processing_information=None, processor_information=None, acquirer_information=None, recurring_payment_information=None, point_of_sale_information=None, risk_information=None, sender_information=None, token_information=None, links=None):
         """
         TssV2TransactionsGet200Response - a model defined in Swagger
         """
@@ -118,6 +122,7 @@ class TssV2TransactionsGet200Response(object):
         self._installment_information = None
         self._fraud_marking_information = None
         self._health_care_information = None
+        self._travel_information = None
         self._merchant_defined_information = None
         self._merchant_information = None
         self._order_information = None
@@ -127,6 +132,7 @@ class TssV2TransactionsGet200Response(object):
         self._unscheduled_payment_information = None
         self._processing_information = None
         self._processor_information = None
+        self._acquirer_information = None
         self._recurring_payment_information = None
         self._point_of_sale_information = None
         self._risk_information = None
@@ -166,6 +172,8 @@ class TssV2TransactionsGet200Response(object):
           self.fraud_marking_information = fraud_marking_information
         if health_care_information is not None:
           self.health_care_information = health_care_information
+        if travel_information is not None:
+          self.travel_information = travel_information
         if merchant_defined_information is not None:
           self.merchant_defined_information = merchant_defined_information
         if merchant_information is not None:
@@ -184,6 +192,8 @@ class TssV2TransactionsGet200Response(object):
           self.processing_information = processing_information
         if processor_information is not None:
           self.processor_information = processor_information
+        if acquirer_information is not None:
+          self.acquirer_information = acquirer_information
         if recurring_payment_information is not None:
           self.recurring_payment_information = recurring_payment_information
         if point_of_sale_information is not None:
@@ -546,6 +556,27 @@ class TssV2TransactionsGet200Response(object):
         self._health_care_information = health_care_information
 
     @property
+    def travel_information(self):
+        """
+        Gets the travel_information of this TssV2TransactionsGet200Response.
+
+        :return: The travel_information of this TssV2TransactionsGet200Response.
+        :rtype: TssV2TransactionsGet200ResponseTravelInformation
+        """
+        return self._travel_information
+
+    @travel_information.setter
+    def travel_information(self, travel_information):
+        """
+        Sets the travel_information of this TssV2TransactionsGet200Response.
+
+        :param travel_information: The travel_information of this TssV2TransactionsGet200Response.
+        :type: TssV2TransactionsGet200ResponseTravelInformation
+        """
+
+        self._travel_information = travel_information
+
+    @property
     def merchant_defined_information(self):
         """
         Gets the merchant_defined_information of this TssV2TransactionsGet200Response.
@@ -735,6 +766,27 @@ class TssV2TransactionsGet200Response(object):
         """
 
         self._processor_information = processor_information
+
+    @property
+    def acquirer_information(self):
+        """
+        Gets the acquirer_information of this TssV2TransactionsGet200Response.
+
+        :return: The acquirer_information of this TssV2TransactionsGet200Response.
+        :rtype: TssV2TransactionsGet200ResponseAcquirerInformation
+        """
+        return self._acquirer_information
+
+    @acquirer_information.setter
+    def acquirer_information(self, acquirer_information):
+        """
+        Sets the acquirer_information of this TssV2TransactionsGet200Response.
+
+        :param acquirer_information: The acquirer_information of this TssV2TransactionsGet200Response.
+        :type: TssV2TransactionsGet200ResponseAcquirerInformation
+        """
+
+        self._acquirer_information = acquirer_information
 
     @property
     def recurring_payment_information(self):

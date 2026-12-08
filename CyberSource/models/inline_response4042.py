@@ -34,7 +34,7 @@ class InlineResponse4042(object):
         'status': 'str',
         'reason': 'str',
         'message': 'str',
-        'details': 'list[InlineResponse4007Details]'
+        'details': 'list[InlineResponse4002Details]'
     }
 
     attribute_map = {
@@ -165,7 +165,7 @@ class InlineResponse4042(object):
         Gets the details of this InlineResponse4042.
 
         :return: The details of this InlineResponse4042.
-        :rtype: list[InlineResponse4007Details]
+        :rtype: list[InlineResponse4002Details]
         """
         return self._details
 
@@ -175,7 +175,7 @@ class InlineResponse4042(object):
         Sets the details of this InlineResponse4042.
 
         :param details: The details of this InlineResponse4042.
-        :type: list[InlineResponse4007Details]
+        :type: list[InlineResponse4002Details]
         """
 
         self._details = details

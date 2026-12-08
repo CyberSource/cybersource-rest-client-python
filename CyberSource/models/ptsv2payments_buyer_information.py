@@ -31,6 +31,7 @@ class Ptsv2paymentsBuyerInformation(object):
     """
     swagger_types = {
         'merchant_customer_id': 'str',
+        'customer_account_id': 'str',
         'date_of_birth': 'str',
         'vat_registration_number': 'str',
         'company_tax_id': 'str',
@@ -40,11 +41,13 @@ class Ptsv2paymentsBuyerInformation(object):
         'language': 'str',
         'note_to_seller': 'str',
         'mobile_phone': 'int',
-        'wallet_id': 'str'
+        'wallet_id': 'str',
+        'loyalty': 'Ptsv2paymentsBuyerInformationLoyalty'
     }
 
     attribute_map = {
         'merchant_customer_id': 'merchantCustomerId',
+        'customer_account_id': 'customerAccountId',
         'date_of_birth': 'dateOfBirth',
         'vat_registration_number': 'vatRegistrationNumber',
         'company_tax_id': 'companyTaxId',
@@ -54,15 +57,17 @@ class Ptsv2paymentsBuyerInformation(object):
         'language': 'language',
         'note_to_seller': 'noteToSeller',
         'mobile_phone': 'mobilePhone',
-        'wallet_id': 'walletId'
+        'wallet_id': 'walletId',
+        'loyalty': 'loyalty'
     }
 
-    def __init__(self, merchant_customer_id=None, date_of_birth=None, vat_registration_number=None, company_tax_id=None, personal_identification=None, hashed_password=None, gender=None, language=None, note_to_seller=None, mobile_phone=None, wallet_id=None):
+    def __init__(self, merchant_customer_id=None, customer_account_id=None, date_of_birth=None, vat_registration_number=None, company_tax_id=None, personal_identification=None, hashed_password=None, gender=None, language=None, note_to_seller=None, mobile_phone=None, wallet_id=None, loyalty=None):
         """
         Ptsv2paymentsBuyerInformation - a model defined in Swagger
         """
 
         self._merchant_customer_id = None
+        self._customer_account_id = None
         self._date_of_birth = None
         self._vat_registration_number = None
         self._company_tax_id = None
@@ -73,9 +78,12 @@ class Ptsv2paymentsBuyerInformation(object):
         self._note_to_seller = None
         self._mobile_phone = None
         self._wallet_id = None
+        self._loyalty = None
 
         if merchant_customer_id is not None:
           self.merchant_customer_id = merchant_customer_id
+        if customer_account_id is not None:
+          self.customer_account_id = customer_account_id
         if date_of_birth is not None:
           self.date_of_birth = date_of_birth
         if vat_registration_number is not None:
@@ -96,6 +104,8 @@ class Ptsv2paymentsBuyerInformation(object):
           self.mobile_phone = mobile_phone
         if wallet_id is not None:
           self.wallet_id = wallet_id
+        if loyalty is not None:
+          self.loyalty = loyalty
 
     @property
     def merchant_customer_id(self):
@@ -119,6 +129,29 @@ class Ptsv2paymentsBuyerInformation(object):
         """
 
         self._merchant_customer_id = merchant_customer_id
+
+    @property
+    def customer_account_id(self):
+        """
+        Gets the customer_account_id of this Ptsv2paymentsBuyerInformation.
+        Your identifier for the customer, used to identify the customer account associated with the transaction. 
+
+        :return: The customer_account_id of this Ptsv2paymentsBuyerInformation.
+        :rtype: str
+        """
+        return self._customer_account_id
+
+    @customer_account_id.setter
+    def customer_account_id(self, customer_account_id):
+        """
+        Sets the customer_account_id of this Ptsv2paymentsBuyerInformation.
+        Your identifier for the customer, used to identify the customer account associated with the transaction. 
+
+        :param customer_account_id: The customer_account_id of this Ptsv2paymentsBuyerInformation.
+        :type: str
+        """
+
+        self._customer_account_id = customer_account_id
 
     @property
     def date_of_birth(self):
@@ -347,6 +380,27 @@ class Ptsv2paymentsBuyerInformation(object):
         """
 
         self._wallet_id = wallet_id
+
+    @property
+    def loyalty(self):
+        """
+        Gets the loyalty of this Ptsv2paymentsBuyerInformation.
+
+        :return: The loyalty of this Ptsv2paymentsBuyerInformation.
+        :rtype: Ptsv2paymentsBuyerInformationLoyalty
+        """
+        return self._loyalty
+
+    @loyalty.setter
+    def loyalty(self, loyalty):
+        """
+        Sets the loyalty of this Ptsv2paymentsBuyerInformation.
+
+        :param loyalty: The loyalty of this Ptsv2paymentsBuyerInformation.
+        :type: Ptsv2paymentsBuyerInformationLoyalty
+        """
+
+        self._loyalty = loyalty
 
     def to_dict(self):
         """

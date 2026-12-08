@@ -32,8 +32,6 @@ try:
 except ImportError:
     raise ImportError('Swagger python client requires urllib3.')
 
-
-
 class RESTResponse(io.IOBase):
     def __init__(self, resp):
         self.urllib3_response = resp
@@ -146,6 +144,12 @@ class RESTClientObject(object):
         keepalive_delay = mconfig.get_MaxKeepAliveDelay()
         keepalive_idle_window = mconfig.get_MaxKeepAliveIdleWindow()
 
+        # Default connect/read timeouts applied to every request so a stalled or
+        # black-holed connection cannot hang indefinitely. A per-request
+        # _request_timeout, when supplied, still takes precedence.
+        self.connect_timeout = mconfig.get_ConnectTimeout()
+        self.read_timeout = mconfig.get_ReadTimeout()
+
         hash_candidates = {}
         hash_candidates['cert_reqs'] = cert_reqs
         hash_candidates['ca_certs'] = ca_certs
@@ -163,13 +167,13 @@ class RESTClientObject(object):
         # https pool manager
         if mconfig.use_proxy and not (proxy_host is None or proxy_host == ''):
             # proxy auth headers
-            proxy_host = proxy_host.replace("https://", "").replace("http://", "")
+            # proxy_host = proxy_host.replace("https://", "").replace("http://", "")
             proxy_port = mconfig.proxy_port
             proxy_username = mconfig.proxy_username
             proxy_password = mconfig.proxy_password
             proxy_auth_headers = None
 
-            proxy = 'http://' + proxy_host + ':' + proxy_port
+            proxy = proxy_host + ':' + proxy_port
 
             hash_candidates['proxy'] = proxy
 
@@ -206,12 +210,30 @@ class RESTClientObject(object):
         post_params = post_params or {}
         headers = headers or {}
 
-        timeout = None
-        if _request_timeout:
-            if isinstance(_request_timeout, (int, ) if PY3 else (int, long)):
+        timeout = urllib3.Timeout(
+            connect=self.connect_timeout,
+            read=self.read_timeout
+        )
+
+        if _request_timeout is not None:
+            if isinstance(_request_timeout, bool):
+                raise ValueError(
+                    "_request_timeout must be a positive number "
+                    "or a (connect, read) tuple"
+                )
+
+            if isinstance(_request_timeout, (int, float) if PY3 else (int, long, float)):
                 timeout = urllib3.Timeout(total=_request_timeout)
             elif isinstance(_request_timeout, tuple) and len(_request_timeout) == 2:
-                timeout = urllib3.Timeout(connect=_request_timeout[0], read=_request_timeout[1])
+                timeout = urllib3.Timeout(
+                    connect=_request_timeout[0],
+                    read=_request_timeout[1]
+                )
+            else:
+                raise ValueError(
+                    "_request_timeout must be a positive number "
+                    "or a (connect, read) tuple"
+                )
 
         if 'Content-Type' not in headers:
             headers['Content-Type'] = 'application/json'

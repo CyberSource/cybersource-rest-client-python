@@ -48,7 +48,7 @@ class EnrollmentApi(object):
     def enroll_card(self, agentic_card_enrollment_request, **kwargs):
         """
         Enroll a card
-        Enroll a card for tokenization during the customer's account registration or when the customer starts a new purchase intent.
+        Enroll a payment card for agentic or e-commerce transactions. This is typically the first step in the Intelligent Commerce payment lifecycle — the agent calls this endpoint to register a consumer's card, creating a tokenized reference that can be used in subsequent purchase instructions and payment credential retrieval. Requires device information, consumer identity, billing details, and payment instrument references. Returns a status of ACTIVE (HTTP 200) if enrollment completes immediately, or PENDING (HTTP 202) with pendingEvents if cardholder authentication is required. A 202 may also return EXPIRED or CANCELLED instead of PENDING — in either case, re-enroll the card rather than retrying the same request. Call this endpoint when a consumer wants to add a new payment card or when setting up a card for agentic payment flows.
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please define a `callback` function
         to be invoked when receiving the response.
@@ -77,7 +77,7 @@ class EnrollmentApi(object):
     def enroll_card_with_http_info(self, agentic_card_enrollment_request, **kwargs):
         """
         Enroll a card
-        Enroll a card for tokenization during the customer's account registration or when the customer starts a new purchase intent.
+        Enroll a payment card for agentic or e-commerce transactions. This is typically the first step in the Intelligent Commerce payment lifecycle — the agent calls this endpoint to register a consumer's card, creating a tokenized reference that can be used in subsequent purchase instructions and payment credential retrieval. Requires device information, consumer identity, billing details, and payment instrument references. Returns a status of ACTIVE (HTTP 200) if enrollment completes immediately, or PENDING (HTTP 202) with pendingEvents if cardholder authentication is required. A 202 may also return EXPIRED or CANCELLED instead of PENDING — in either case, re-enroll the card rather than retrying the same request. Call this endpoint when a consumer wants to add a new payment card or when setting up a card for agentic payment flows.
         This method makes a synchronous HTTP request by default. To make an
         asynchronous HTTP request, please define a `callback` function
         to be invoked when receiving the response.
@@ -129,8 +129,10 @@ class EnrollmentApi(object):
         # HTTP header `Accept`
         header_params['Accept'] = self.api_client.select_header_accept(['application/hal+json;charset=utf-8'])
 
+        local_var_content_type = None
         # HTTP header `Content-Type`
-        header_params['Content-Type'] = self.api_client.select_header_content_type(['application/json;charset=utf-8'])
+        local_var_content_type = self.api_client.select_header_content_type(['application/json;charset=utf-8'])
+        header_params['Content-Type'] = local_var_content_type
 
         body_params = None
         if 'agentic_card_enrollment_request' in params:
@@ -142,14 +144,14 @@ class EnrollmentApi(object):
 
         inbound_mle_status = "mandatory"
         if MLEUtility.check_is_mle_for_api(self.api_client.mconfig, inbound_mle_status, "enroll_card,enroll_card_with_http_info"):
-                body_params = MLEUtility.encrypt_request_payload(self.api_client.mconfig, body_params)
+                body_params = MLEUtility.encrypt_request_payload(self.api_client.mconfig, body_params, local_var_content_type)
         
         isResponseMLEforApi = MLEUtility.check_is_response_mle_for_api(self.api_client.mconfig, "enroll_card,enroll_card_with_http_info")
 
         # Authentication setting
         auth_settings = []
 
-        return self.api_client.call_api(f'/acp/v1/tokens', 'POST',
+        return self.api_client.call_api(f'/icc/v1/tokens', 'POST',
                                         path_params,
                                         query_params,
                                         header_params,

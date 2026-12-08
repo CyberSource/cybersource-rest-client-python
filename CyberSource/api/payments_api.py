@@ -136,10 +136,12 @@ class PaymentsApi(object):
         local_var_files = {}
 
         # HTTP header `Accept`
-        header_params['Accept'] = self.api_client.select_header_accept(['application/hal+json;charset=utf-8'])
+        header_params['Accept'] = self.api_client.select_header_accept(['application/hal+json'])
 
+        local_var_content_type = None
         # HTTP header `Content-Type`
-        header_params['Content-Type'] = self.api_client.select_header_content_type(['application/json;charset=utf-8'])
+        local_var_content_type = self.api_client.select_header_content_type(['application/json', 'application/json; charset=utf-8'])
+        header_params['Content-Type'] = local_var_content_type
 
         body_params = None
         if 'order_payment_request' in params:
@@ -151,7 +153,7 @@ class PaymentsApi(object):
 
         inbound_mle_status = "optional"
         if MLEUtility.check_is_mle_for_api(self.api_client.mconfig, inbound_mle_status, "create_order_request,create_order_request_with_http_info"):
-                body_params = MLEUtility.encrypt_request_payload(self.api_client.mconfig, body_params)
+                body_params = MLEUtility.encrypt_request_payload(self.api_client.mconfig, body_params, local_var_content_type)
         
         isResponseMLEforApi = MLEUtility.check_is_response_mle_for_api(self.api_client.mconfig, "create_order_request,create_order_request_with_http_info")
 
@@ -256,10 +258,12 @@ class PaymentsApi(object):
         local_var_files = {}
 
         # HTTP header `Accept`
-        header_params['Accept'] = self.api_client.select_header_accept(['application/hal+json;charset=utf-8'])
+        header_params['Accept'] = self.api_client.select_header_accept(['application/hal+json'])
 
+        local_var_content_type = None
         # HTTP header `Content-Type`
-        header_params['Content-Type'] = self.api_client.select_header_content_type(['application/json;charset=utf-8'])
+        local_var_content_type = self.api_client.select_header_content_type(['application/json', 'application/json; charset=utf-8'])
+        header_params['Content-Type'] = local_var_content_type
 
         body_params = None
         if 'create_payment_request' in params:
@@ -271,7 +275,7 @@ class PaymentsApi(object):
 
         inbound_mle_status = "optional"
         if MLEUtility.check_is_mle_for_api(self.api_client.mconfig, inbound_mle_status, "create_payment,create_payment_with_http_info"):
-                body_params = MLEUtility.encrypt_request_payload(self.api_client.mconfig, body_params)
+                body_params = MLEUtility.encrypt_request_payload(self.api_client.mconfig, body_params, local_var_content_type)
         
         isResponseMLEforApi = MLEUtility.check_is_response_mle_for_api(self.api_client.mconfig, "create_payment,create_payment_with_http_info")
 
@@ -309,7 +313,7 @@ class PaymentsApi(object):
         :param callback function: The callback function
             for asynchronous request. (optional)
         :param CreateSessionReq create_session_req: (required)
-        :return: PtsV2PaymentsPost201Response2
+        :return: CreateSessionResponse
                  If the method is called asynchronously,
                  returns the request thread.
         """
@@ -338,7 +342,7 @@ class PaymentsApi(object):
         :param callback function: The callback function
             for asynchronous request. (optional)
         :param CreateSessionReq create_session_req: (required)
-        :return: PtsV2PaymentsPost201Response2
+        :return: CreateSessionResponse
                  If the method is called asynchronously,
                  returns the request thread.
         """
@@ -376,10 +380,12 @@ class PaymentsApi(object):
         local_var_files = {}
 
         # HTTP header `Accept`
-        header_params['Accept'] = self.api_client.select_header_accept(['application/hal+json;charset=utf-8'])
+        header_params['Accept'] = self.api_client.select_header_accept(['application/hal+json'])
 
+        local_var_content_type = None
         # HTTP header `Content-Type`
-        header_params['Content-Type'] = self.api_client.select_header_content_type(['application/json;charset=utf-8'])
+        local_var_content_type = self.api_client.select_header_content_type(['application/json', 'application/json; charset=utf-8'])
+        header_params['Content-Type'] = local_var_content_type
 
         body_params = None
         if 'create_session_req' in params:
@@ -391,7 +397,7 @@ class PaymentsApi(object):
 
         inbound_mle_status = "optional"
         if MLEUtility.check_is_mle_for_api(self.api_client.mconfig, inbound_mle_status, "create_session_request,create_session_request_with_http_info"):
-                body_params = MLEUtility.encrypt_request_payload(self.api_client.mconfig, body_params)
+                body_params = MLEUtility.encrypt_request_payload(self.api_client.mconfig, body_params, local_var_content_type)
         
         isResponseMLEforApi = MLEUtility.check_is_response_mle_for_api(self.api_client.mconfig, "create_session_request,create_session_request_with_http_info")
 
@@ -405,7 +411,7 @@ class PaymentsApi(object):
                                         body=body_params,
                                         post_params=form_params,
                                         files=local_var_files,
-                                        response_type='PtsV2PaymentsPost201Response2',
+                                        response_type='CreateSessionResponse',
                                         auth_settings=auth_settings,
                                         callback=params.get('callback'),
                                         _return_http_data_only=params.get('_return_http_data_only'),
@@ -505,10 +511,12 @@ class PaymentsApi(object):
         local_var_files = {}
 
         # HTTP header `Accept`
-        header_params['Accept'] = self.api_client.select_header_accept(['application/hal+json;charset=utf-8'])
+        header_params['Accept'] = self.api_client.select_header_accept(['application/hal+json'])
 
+        local_var_content_type = None
         # HTTP header `Content-Type`
-        header_params['Content-Type'] = self.api_client.select_header_content_type(['application/json;charset=utf-8'])
+        local_var_content_type = self.api_client.select_header_content_type(['application/json', 'application/json; charset=utf-8'])
+        header_params['Content-Type'] = local_var_content_type
 
         body_params = None
         if 'increment_auth_request' in params:
@@ -520,7 +528,7 @@ class PaymentsApi(object):
 
         inbound_mle_status = "optional"
         if MLEUtility.check_is_mle_for_api(self.api_client.mconfig, inbound_mle_status, "increment_auth,increment_auth_with_http_info"):
-                body_params = MLEUtility.encrypt_request_payload(self.api_client.mconfig, body_params)
+                body_params = MLEUtility.encrypt_request_payload(self.api_client.mconfig, body_params, local_var_content_type)
         
         isResponseMLEforApi = MLEUtility.check_is_response_mle_for_api(self.api_client.mconfig, "increment_auth,increment_auth_with_http_info")
 
@@ -559,7 +567,7 @@ class PaymentsApi(object):
             for asynchronous request. (optional)
         :param str id: The payment id whose status needs to be checked and updated. (required)
         :param RefreshPaymentStatusRequest refresh_payment_status_request: (required)
-        :return: PtsV2PaymentsPost201Response1
+        :return: RefreshPaymentStatusResponse
                  If the method is called asynchronously,
                  returns the request thread.
         """
@@ -589,7 +597,7 @@ class PaymentsApi(object):
             for asynchronous request. (optional)
         :param str id: The payment id whose status needs to be checked and updated. (required)
         :param RefreshPaymentStatusRequest refresh_payment_status_request: (required)
-        :return: PtsV2PaymentsPost201Response1
+        :return: RefreshPaymentStatusResponse
                  If the method is called asynchronously,
                  returns the request thread.
         """
@@ -634,10 +642,12 @@ class PaymentsApi(object):
         local_var_files = {}
 
         # HTTP header `Accept`
-        header_params['Accept'] = self.api_client.select_header_accept(['application/hal+json;charset=utf-8'])
+        header_params['Accept'] = self.api_client.select_header_accept(['application/hal+json'])
 
+        local_var_content_type = None
         # HTTP header `Content-Type`
-        header_params['Content-Type'] = self.api_client.select_header_content_type(['application/json;charset=utf-8'])
+        local_var_content_type = self.api_client.select_header_content_type(['application/json', 'application/json; charset=utf-8'])
+        header_params['Content-Type'] = local_var_content_type
 
         body_params = None
         if 'refresh_payment_status_request' in params:
@@ -649,7 +659,7 @@ class PaymentsApi(object):
 
         inbound_mle_status = "optional"
         if MLEUtility.check_is_mle_for_api(self.api_client.mconfig, inbound_mle_status, "refresh_payment_status,refresh_payment_status_with_http_info"):
-                body_params = MLEUtility.encrypt_request_payload(self.api_client.mconfig, body_params)
+                body_params = MLEUtility.encrypt_request_payload(self.api_client.mconfig, body_params, local_var_content_type)
         
         isResponseMLEforApi = MLEUtility.check_is_response_mle_for_api(self.api_client.mconfig, "refresh_payment_status,refresh_payment_status_with_http_info")
 
@@ -663,7 +673,7 @@ class PaymentsApi(object):
                                         body=body_params,
                                         post_params=form_params,
                                         files=local_var_files,
-                                        response_type='PtsV2PaymentsPost201Response1',
+                                        response_type='RefreshPaymentStatusResponse',
                                         auth_settings=auth_settings,
                                         callback=params.get('callback'),
                                         _return_http_data_only=params.get('_return_http_data_only'),
@@ -672,7 +682,7 @@ class PaymentsApi(object):
                                         collection_formats=collection_formats,
                                         isResponseMLEforApi=isResponseMLEforApi)
 
-    def update_session_req(self, create_session_request, id, **kwargs):
+    def update_session_request(self, create_session_request, id, **kwargs):
         """
         Update Alternative Payments Sessions Request
         Update Alternative Payments Sessions Request
@@ -682,27 +692,27 @@ class PaymentsApi(object):
         >>> def callback_function(response):
         >>>     pprint(response)
         >>>
-        >>> thread = api.update_session_req(create_session_request, id, callback=callback_function)
+        >>> thread = api.update_session_request(create_session_request, id, callback=callback_function)
 
         :param callback function: The callback function
             for asynchronous request. (optional)
         :param CreateSessionRequest create_session_request: (required)
         :param str id: The payment ID. This ID is returned from a previous payment request. (required)
-        :return: PtsV2PaymentsPost201Response2
+        :return: CreateSessionResponse
                  If the method is called asynchronously,
                  returns the request thread.
         """
 
-        self.logger.info("CALL TO METHOD `update_session_req` STARTED")
+        self.logger.info("CALL TO METHOD `update_session_request` STARTED")
 
         kwargs['_return_http_data_only'] = True
         if kwargs.get('callback'):
-            return self.update_session_req_with_http_info(create_session_request, id, **kwargs)
+            return self.update_session_request_with_http_info(create_session_request, id, **kwargs)
         else:
-            (data) = self.update_session_req_with_http_info(create_session_request, id, **kwargs)
+            (data) = self.update_session_request_with_http_info(create_session_request, id, **kwargs)
             return data
 
-    def update_session_req_with_http_info(self, create_session_request, id, **kwargs):
+    def update_session_request_with_http_info(self, create_session_request, id, **kwargs):
         """
         Update Alternative Payments Sessions Request
         Update Alternative Payments Sessions Request
@@ -712,13 +722,13 @@ class PaymentsApi(object):
         >>> def callback_function(response):
         >>>     pprint(response)
         >>>
-        >>> thread = api.update_session_req_with_http_info(create_session_request, id, callback=callback_function)
+        >>> thread = api.update_session_request_with_http_info(create_session_request, id, callback=callback_function)
 
         :param callback function: The callback function
             for asynchronous request. (optional)
         :param CreateSessionRequest create_session_request: (required)
         :param str id: The payment ID. This ID is returned from a previous payment request. (required)
-        :return: PtsV2PaymentsPost201Response2
+        :return: CreateSessionResponse
                  If the method is called asynchronously,
                  returns the request thread.
         """
@@ -734,18 +744,18 @@ class PaymentsApi(object):
             if key not in all_params:
                 raise TypeError(
                     "Got an unexpected keyword argument '%s'"
-                    " to method update_session_req" % key
+                    " to method update_session_request" % key
                 )
             params[key] = val
         del params['kwargs']
         # verify the required parameter 'create_session_request' is set
         if ('create_session_request' not in params) or (params['create_session_request'] is None):
-            self.logger.error("InvalidArgumentException : Missing the required parameter `create_session_request` when calling `update_session_req`")
-            raise ValueError("Missing the required parameter `create_session_request` when calling `update_session_req`")
+            self.logger.error("InvalidArgumentException : Missing the required parameter `create_session_request` when calling `update_session_request`")
+            raise ValueError("Missing the required parameter `create_session_request` when calling `update_session_request`")
         # verify the required parameter 'id' is set
         if ('id' not in params) or (params['id'] is None):
-            self.logger.error("InvalidArgumentException : Missing the required parameter `id` when calling `update_session_req`")
-            raise ValueError("Missing the required parameter `id` when calling `update_session_req`")
+            self.logger.error("InvalidArgumentException : Missing the required parameter `id` when calling `update_session_request`")
+            raise ValueError("Missing the required parameter `id` when calling `update_session_request`")
 
 
         collection_formats = {}
@@ -763,10 +773,12 @@ class PaymentsApi(object):
         local_var_files = {}
 
         # HTTP header `Accept`
-        header_params['Accept'] = self.api_client.select_header_accept(['application/hal+json;charset=utf-8'])
+        header_params['Accept'] = self.api_client.select_header_accept(['application/hal+json'])
 
+        local_var_content_type = None
         # HTTP header `Content-Type`
-        header_params['Content-Type'] = self.api_client.select_header_content_type(['application/json;charset=utf-8'])
+        local_var_content_type = self.api_client.select_header_content_type(['application/json', 'application/json; charset=utf-8'])
+        header_params['Content-Type'] = local_var_content_type
 
         body_params = None
         if 'create_session_request' in params:
@@ -777,10 +789,10 @@ class PaymentsApi(object):
             body_params = process_body(body_params)
 
         inbound_mle_status = "optional"
-        if MLEUtility.check_is_mle_for_api(self.api_client.mconfig, inbound_mle_status, "update_session_req,update_session_req_with_http_info"):
-                body_params = MLEUtility.encrypt_request_payload(self.api_client.mconfig, body_params)
+        if MLEUtility.check_is_mle_for_api(self.api_client.mconfig, inbound_mle_status, "update_session_request,update_session_request_with_http_info"):
+                body_params = MLEUtility.encrypt_request_payload(self.api_client.mconfig, body_params, local_var_content_type)
         
-        isResponseMLEforApi = MLEUtility.check_is_response_mle_for_api(self.api_client.mconfig, "update_session_req,update_session_req_with_http_info")
+        isResponseMLEforApi = MLEUtility.check_is_response_mle_for_api(self.api_client.mconfig, "update_session_request,update_session_request_with_http_info")
 
         # Authentication setting
         auth_settings = []
@@ -792,7 +804,7 @@ class PaymentsApi(object):
                                         body=body_params,
                                         post_params=form_params,
                                         files=local_var_files,
-                                        response_type='PtsV2PaymentsPost201Response2',
+                                        response_type='CreateSessionResponse',
                                         auth_settings=auth_settings,
                                         callback=params.get('callback'),
                                         _return_http_data_only=params.get('_return_http_data_only'),

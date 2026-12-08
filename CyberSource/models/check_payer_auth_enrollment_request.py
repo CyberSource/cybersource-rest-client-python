@@ -30,14 +30,14 @@ class CheckPayerAuthEnrollmentRequest(object):
                             and the value is json key in definition.
     """
     swagger_types = {
-        'client_reference_information': 'Riskv1authenticationsetupsClientReferenceInformation',
+        'client_reference_information': 'Riskv1decisionsClientReferenceInformation',
         'order_information': 'Riskv1authenticationsOrderInformation',
         'payment_information': 'Riskv1authenticationsPaymentInformation',
         'processing_information': 'Riskv1authenticationsetupsProcessingInformation',
         'token_information': 'Riskv1authenticationsetupsTokenInformation',
         'buyer_information': 'Riskv1authenticationsBuyerInformation',
         'device_information': 'Riskv1authenticationsDeviceInformation',
-        'merchant_information': 'Riskv1decisionsMerchantInformation',
+        'merchant_information': 'Riskv1authenticationsMerchantInformation',
         'acquirer_information': 'Riskv1decisionsAcquirerInformation',
         'recurring_payment_information': 'Ptsv2paymentsRecurringPaymentInformation',
         'consumer_authentication_information': 'Riskv1decisionsConsumerAuthenticationInformation',
@@ -118,7 +118,7 @@ class CheckPayerAuthEnrollmentRequest(object):
         Gets the client_reference_information of this CheckPayerAuthEnrollmentRequest.
 
         :return: The client_reference_information of this CheckPayerAuthEnrollmentRequest.
-        :rtype: Riskv1authenticationsetupsClientReferenceInformation
+        :rtype: Riskv1decisionsClientReferenceInformation
         """
         return self._client_reference_information
 
@@ -128,7 +128,7 @@ class CheckPayerAuthEnrollmentRequest(object):
         Sets the client_reference_information of this CheckPayerAuthEnrollmentRequest.
 
         :param client_reference_information: The client_reference_information of this CheckPayerAuthEnrollmentRequest.
-        :type: Riskv1authenticationsetupsClientReferenceInformation
+        :type: Riskv1decisionsClientReferenceInformation
         """
 
         self._client_reference_information = client_reference_information
@@ -265,7 +265,7 @@ class CheckPayerAuthEnrollmentRequest(object):
         Gets the merchant_information of this CheckPayerAuthEnrollmentRequest.
 
         :return: The merchant_information of this CheckPayerAuthEnrollmentRequest.
-        :rtype: Riskv1decisionsMerchantInformation
+        :rtype: Riskv1authenticationsMerchantInformation
         """
         return self._merchant_information
 
@@ -275,7 +275,7 @@ class CheckPayerAuthEnrollmentRequest(object):
         Sets the merchant_information of this CheckPayerAuthEnrollmentRequest.
 
         :param merchant_information: The merchant_information of this CheckPayerAuthEnrollmentRequest.
-        :type: Riskv1decisionsMerchantInformation
+        :type: Riskv1authenticationsMerchantInformation
         """
 
         self._merchant_information = merchant_information
